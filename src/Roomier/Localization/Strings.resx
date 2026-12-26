@@ -1,0 +1,1432 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <data name="AppName" xml:space="preserve">
+    <value>Roomier</value>
+  </data>
+  <data name="TitleMain" xml:space="preserve">
+    <value>Roomier</value>
+  </data>
+  <data name="SettingsTitle" xml:space="preserve">
+    <value>Roomier settings</value>
+  </data>
+  <data name="BadgeAdmin" xml:space="preserve">
+    <value>ADMIN</value>
+  </data>
+  <data name="BadgeSafe" xml:space="preserve">
+    <value>SAFE</value>
+  </data>
+  <data name="BadgeYourCall" xml:space="preserve">
+    <value>YOUR CALL</value>
+  </data>
+  <data name="NeedsAdmin" xml:space="preserve">
+    <value>NEEDS ADMIN</value>
+  </data>
+  <data name="Nothing" xml:space="preserve">
+    <value>nothing</value>
+  </data>
+  <data name="NeedsAdminLower" xml:space="preserve">
+    <value>needs admin</value>
+  </data>
+  <data name="UninstallInSteam" xml:space="preserve">
+    <value>Uninstall in Steam</value>
+  </data>
+  <data name="ShowInExplorer" xml:space="preserve">
+    <value>Show in File Explorer</value>
+  </data>
+  <data name="OpenInExplorer" xml:space="preserve">
+    <value>Open in File Explorer</value>
+  </data>
+  <data name="RestartAsAdmin" xml:space="preserve">
+    <value>Restart as admin</value>
+  </data>
+  <data name="RemoveWithWindows" xml:space="preserve">
+    <value>Remove it with Windows</value>
+  </data>
+  <data name="StoragePath" xml:space="preserve">
+    <value>Settings → Storage → Temporary files → Previous Windows installation(s)</value>
+  </data>
+  <data name="TooltipSettings" xml:space="preserve">
+    <value>Settings</value>
+  </data>
+  <data name="Minimize" xml:space="preserve">
+    <value>Minimize</value>
+  </data>
+  <data name="Maximize" xml:space="preserve">
+    <value>Maximize</value>
+  </data>
+  <data name="RestoreWindow" xml:space="preserve">
+    <value>Restore</value>
+  </data>
+  <data name="CloseWindow" xml:space="preserve">
+    <value>Close</value>
+  </data>
+  <data name="ShowDetails" xml:space="preserve">
+    <value>Show details</value>
+  </data>
+  <data name="TooltipUpFolder" xml:space="preserve">
+    <value>Up one folder</value>
+  </data>
+  <data name="HeroTitle" xml:space="preserve">
+    <value>Let's make some room.</value>
+  </data>
+  <data name="HeroSubtitle" xml:space="preserve">
+    <value>Roomier finds what's filling up your PC and tells you, in plain English, what's safe to delete.</value>
+  </data>
+  <data name="ScanMyPc" xml:space="preserve">
+    <value>Scan my PC</value>
+  </data>
+  <data name="ScanHint" xml:space="preserve">
+    <value>Takes a few seconds. Nothing gets deleted until you say so.</value>
+  </data>
+  <data name="Scanning" xml:space="preserve">
+    <value>Looking around your PC…</value>
+  </data>
+  <data name="FoundPrefix" xml:space="preserve">
+    <value>Found </value>
+  </data>
+  <data name="FoundSuffix" xml:space="preserve">
+    <value> you can safely clean so far</value>
+  </data>
+  <data name="WeFound" xml:space="preserve">
+    <value>We found</value>
+  </data>
+  <data name="SafeToClean" xml:space="preserve">
+    <value>safe to clean</value>
+  </data>
+  <data name="TabCleanup" xml:space="preserve">
+    <value>Cleanup</value>
+  </data>
+  <data name="TabSpaceMap" xml:space="preserve">
+    <value>Space map</value>
+  </data>
+  <data name="AdminLockTitle" xml:space="preserve">
+    <value>Windows keeps some of the biggest leftovers locked.</value>
+  </data>
+  <data name="AdminLockHint" xml:space="preserve">
+    <value>Restart Roomier as admin to check Windows Update files too.</value>
+  </data>
+  <data name="CleanAlreadyTitle" xml:space="preserve">
+    <value>Your PC is already squeaky clean ✨</value>
+  </data>
+  <data name="CleanAlreadyHint" xml:space="preserve">
+    <value>Check the Space map tab to see what's actually using your space.</value>
+  </data>
+  <data name="SpaceMapTitle" xml:space="preserve">
+    <value>See exactly what's using your space</value>
+  </data>
+  <data name="SpaceMapHint" xml:space="preserve">
+    <value>Pick a drive and hit Scan. Big drives can take a minute.</value>
+  </data>
+  <data name="MappingDrive" xml:space="preserve">
+    <value>Mapping your drive…</value>
+  </data>
+  <data name="BiggestFiles" xml:space="preserve">
+    <value>Biggest files</value>
+  </data>
+  <data name="BiggestFilesHint" xml:space="preserve">
+    <value>The single files taking up the most room.</value>
+  </data>
+  <data name="SelectedToClean" xml:space="preserve">
+    <value>Selected to clean</value>
+  </data>
+  <data name="ScanAgain" xml:space="preserve">
+    <value>Scan again</value>
+  </data>
+  <data name="CleaningUp" xml:space="preserve">
+    <value>Cleaning up…</value>
+  </data>
+  <data name="InUseSkipped" xml:space="preserve">
+    <value>Files that are in use get skipped, never forced.</value>
+  </data>
+  <data name="YouJustFreed" xml:space="preserve">
+    <value>You just freed</value>
+  </data>
+  <data name="Before" xml:space="preserve">
+    <value>Before</value>
+  </data>
+  <data name="After" xml:space="preserve">
+    <value>After</value>
+  </data>
+  <data name="ShareResult" xml:space="preserve">
+    <value>Share my result</value>
+  </data>
+  <data name="Done" xml:space="preserve">
+    <value>Done</value>
+  </data>
+  <data name="Cancel" xml:space="preserve">
+    <value>Cancel</value>
+  </data>
+  <data name="SettingsSection" xml:space="preserve">
+    <value>Settings</value>
+  </data>
+  <data name="SettingsSectionHint" xml:space="preserve">
+    <value>Choose how Roomier cleans and when it checks in. Everything stays on this PC.</value>
+  </data>
+  <data name="KeepInTray" xml:space="preserve">
+    <value>Keep Roomier in the system tray</value>
+  </data>
+  <data name="KeepInTrayHint" xml:space="preserve">
+    <value>Closing the window keeps checks running. Use Quit Roomier in the tray to exit.</value>
+  </data>
+  <data name="StartWithWindows" xml:space="preserve">
+    <value>Start with Windows</value>
+  </data>
+  <data name="StartWithWindowsHint" xml:space="preserve">
+    <value>Start quietly in the tray when you sign in.</value>
+  </data>
+  <data name="WindowsStartupSettings" xml:space="preserve">
+    <value>Windows startup settings</value>
+  </data>
+  <data name="LowSpaceAlerts" xml:space="preserve">
+    <value>Tell me when my system drive is low</value>
+  </data>
+  <data name="LowSpaceAlertsHint" xml:space="preserve">
+    <value>A quick free-space check. At most one reminder per day.</value>
+  </data>
+  <data name="Below" xml:space="preserve">
+    <value>Below</value>
+  </data>
+  <data name="GbCheckEvery" xml:space="preserve">
+    <value>GB, check every</value>
+  </data>
+  <data name="LowSpaceThresholdName" xml:space="preserve">
+    <value>Low-space alert limit in GB</value>
+  </data>
+  <data name="CheckIntervalName" xml:space="preserve">
+    <value>How often to check</value>
+  </data>
+  <data name="Minutes30" xml:space="preserve">
+    <value>30 minutes</value>
+  </data>
+  <data name="Minutes60" xml:space="preserve">
+    <value>60 minutes</value>
+  </data>
+  <data name="WeeklyCacheCheck" xml:space="preserve">
+    <value>Check for cache buildup weekly</value>
+  </data>
+  <data name="WeeklyCacheHint" xml:space="preserve">
+    <value>Checks temp files and app caches while you're idle and plugged in. Reminds you when at least 1 GB could be cleared. You review and choose what to delete.</value>
+  </data>
+  <data name="PauseForDay" xml:space="preserve">
+    <value>Pause for a day</value>
+  </data>
+  <data name="Resume" xml:space="preserve">
+    <value>Resume</value>
+  </data>
+  <data name="WindowsNotificationSettings" xml:space="preserve">
+    <value>Windows notification settings</value>
+  </data>
+  <data name="SaveSettings" xml:space="preserve">
+    <value>Save settings</value>
+  </data>
+  <data name="IJustFreed" xml:space="preserve">
+    <value>I just freed</value>
+  </data>
+  <data name="ShareTagline" xml:space="preserve">
+    <value>Free · No ads · No account</value>
+  </data>
+  <data name="CatRecycle" xml:space="preserve">
+    <value>Recycle Bin</value>
+  </data>
+  <data name="CatRecycleDesc" xml:space="preserve">
+    <value>Stuff you already deleted. It still takes up space until the bin is emptied.</value>
+  </data>
+  <data name="CatTemp" xml:space="preserve">
+    <value>Temporary files</value>
+  </data>
+  <data name="CatTempDesc" xml:space="preserve">
+    <value>Leftovers apps create while they work and forget to clean up. Only files older than a day.</value>
+  </data>
+  <data name="CatBrowser" xml:space="preserve">
+    <value>Browser cache</value>
+  </data>
+  <data name="CatBrowserDesc" xml:space="preserve">
+    <value>Saved copies of websites. You stay logged in. Sites may just load a little slower the first time.</value>
+  </data>
+  <data name="CatApps" xml:space="preserve">
+    <value>App caches</value>
+  </data>
+  <data name="CatAppsDesc" xml:space="preserve">
+    <value>Cached data from Discord, VS Code, Slack and friends. They rebuild it on their own when needed.</value>
+  </data>
+  <data name="CatShaders" xml:space="preserve">
+    <value>Graphics shader cache</value>
+  </data>
+  <data name="CatShadersDesc" xml:space="preserve">
+    <value>Game graphics your GPU pre-built. Safe to clear. Games rebuild it, but the next launch may stutter a bit.</value>
+  </data>
+  <data name="CatCrash" xml:space="preserve">
+    <value>Crash reports</value>
+  </data>
+  <data name="CatCrashDesc" xml:space="preserve">
+    <value>Reports Windows saves whenever an app crashes. Only useful to developers.</value>
+  </data>
+  <data name="CatWindows" xml:space="preserve">
+    <value>Windows Update leftovers</value>
+  </data>
+  <data name="CatWindowsDesc" xml:space="preserve">
+    <value>Update files Windows already installed but keeps around just in case, plus Windows' own temp files.</value>
+  </data>
+  <data name="CatInstallers" xml:space="preserve">
+    <value>Old installers</value>
+  </data>
+  <data name="CatInstallersDesc" xml:space="preserve">
+    <value>Setup files in your Downloads you've most likely already run. Only ones older than a week.</value>
+  </data>
+  <data name="CatDownloads" xml:space="preserve">
+    <value>Big old downloads</value>
+  </data>
+  <data name="CatDownloadsDesc" xml:space="preserve">
+    <value>Large files in your Downloads you haven't touched in over a month: old videos, ISOs, zips.</value>
+  </data>
+  <data name="CatGames" xml:space="preserve">
+    <value>Games you haven't played</value>
+  </data>
+  <data name="CatGamesDesc" xml:space="preserve">
+    <value>Steam games you haven't opened in 2+ months. Uninstall through Steam. You can always reinstall.</value>
+  </data>
+  <data name="CatWinOld" xml:space="preserve">
+    <value>Previous Windows version</value>
+  </data>
+  <data name="CatWinOldDesc" xml:space="preserve">
+    <value>A backup of your old Windows from the last big update. You only need it if you want to roll back.</value>
+  </data>
+  <data name="UnknownCategory" xml:space="preserve">
+    <value>Unknown category</value>
+  </data>
+  <data name="ItemTempFolder" xml:space="preserve">
+    <value>Your temp folder</value>
+  </data>
+  <data name="ItemFirefox" xml:space="preserve">
+    <value>Firefox</value>
+  </data>
+  <data name="ItemOpera" xml:space="preserve">
+    <value>Opera</value>
+  </data>
+  <data name="ItemDiscord" xml:space="preserve">
+    <value>Discord</value>
+  </data>
+  <data name="ItemSlack" xml:space="preserve">
+    <value>Slack</value>
+  </data>
+  <data name="ItemTeamsClassic" xml:space="preserve">
+    <value>Microsoft Teams (classic)</value>
+  </data>
+  <data name="ItemVsCode" xml:space="preserve">
+    <value>VS Code</value>
+  </data>
+  <data name="ItemSteamBrowser" xml:space="preserve">
+    <value>Steam's web browser</value>
+  </data>
+  <data name="ItemNpm" xml:space="preserve">
+    <value>npm cache</value>
+  </data>
+  <data name="ItemPip" xml:space="preserve">
+    <value>pip cache</value>
+  </data>
+  <data name="ItemYarn" xml:space="preserve">
+    <value>Yarn cache</value>
+  </data>
+  <data name="ItemNuget" xml:space="preserve">
+    <value>NuGet web cache</value>
+  </data>
+  <data name="ItemDirectX" xml:space="preserve">
+    <value>DirectX</value>
+  </data>
+  <data name="ItemNvidia" xml:space="preserve">
+    <value>NVIDIA</value>
+  </data>
+  <data name="ItemSteamGames" xml:space="preserve">
+    <value>Steam games</value>
+  </data>
+  <data name="ItemAppCrashDumps" xml:space="preserve">
+    <value>App crash dumps</value>
+  </data>
+  <data name="ItemWindowsErrorReports" xml:space="preserve">
+    <value>Windows error reports</value>
+  </data>
+  <data name="ItemDownloadedUpdates" xml:space="preserve">
+    <value>Downloaded updates</value>
+  </data>
+  <data name="ItemDeliveryOptimization" xml:space="preserve">
+    <value>Delivery Optimization</value>
+  </data>
+  <data name="ItemWindowsTemp" xml:space="preserve">
+    <value>Windows temp folder</value>
+  </data>
+  <data name="ItemSystemCrashDumps" xml:space="preserve">
+    <value>System crash dumps</value>
+  </data>
+  <data name="WindowsLocksNote" xml:space="preserve">
+    <value>Windows locks these. Restart Roomier as admin to check them.</value>
+  </data>
+  <data name="RunningNote" xml:space="preserve">
+    <value>{0} is running now. Some files are locked — close it to clean everything.</value>
+  </data>
+  <data name="CheckingStep" xml:space="preserve">
+    <value>Checking {0}…</value>
+  </data>
+  <data name="ScanProblem" xml:space="preserve">
+    <value>The scan hit a problem: </value>
+  </data>
+  <data name="PlusMore" xml:space="preserve">
+    <value>Plus {0} more that's worth a look. That part is your call.</value>
+  </data>
+  <data name="EverythingFound" xml:space="preserve">
+    <value>That's everything we found.</value>
+  </data>
+  <data name="CleanUpAmount" xml:space="preserve">
+    <value>Clean up {0}</value>
+  </data>
+  <data name="PickSomething" xml:space="preserve">
+    <value>Pick something to clean</value>
+  </data>
+  <data name="DeleteTheseForGood" xml:space="preserve">
+    <value>Delete these for good?</value>
+  </data>
+  <data name="PickedFiles" xml:space="preserve">
+    <value>You picked {0} {1}</value>
+  </data>
+  <data name="DeleteWarning" xml:space="preserve">
+    <value>They'll be deleted permanently, not moved to the Recycle Bin, so make sure you don't need them.</value>
+  </data>
+  <data name="DeletePermanently" xml:space="preserve">
+    <value>Delete permanently</value>
+  </data>
+  <data name="GettingStarted" xml:space="preserve">
+    <value>Getting started…</value>
+  </data>
+  <data name="CleaningStopped" xml:space="preserve">
+    <value>Cleaning stopped: </value>
+  </data>
+  <data name="CleaningCategory" xml:space="preserve">
+    <value>Cleaning {0}…</value>
+  </data>
+  <data name="AdminButtonHint" xml:space="preserve">
+    <value>That button restarts Roomier with admin rights.</value>
+  </data>
+  <data name="NoAdminWorries" xml:space="preserve">
+    <value>No worries, Roomier keeps working without admin.</value>
+  </data>
+  <data name="LocalDisk" xml:space="preserve">
+    <value>Local Disk</value>
+  </data>
+  <data name="FreeOf" xml:space="preserve">
+    <value>free of {0}</value>
+  </data>
+  <data name="AlmostFull" xml:space="preserve">
+    <value>Almost full</value>
+  </data>
+  <data name="GettingFull" xml:space="preserve">
+    <value>Getting full</value>
+  </data>
+  <data name="LookingGood" xml:space="preserve">
+    <value>Looking good</value>
+  </data>
+  <data name="Rescan" xml:space="preserve">
+    <value>Rescan</value>
+  </data>
+  <data name="Scan" xml:space="preserve">
+    <value>Scan</value>
+  </data>
+  <data name="Starting" xml:space="preserve">
+    <value>Starting…</value>
+  </data>
+  <data name="CantMapDrive" xml:space="preserve">
+    <value>Couldn't map that drive: </value>
+  </data>
+  <data name="DockerDisk" xml:space="preserve">
+    <value>Docker's disk. Manage it in Docker.</value>
+  </data>
+  <data name="WslDisk" xml:space="preserve">
+    <value>{0} (WSL) disk</value>
+  </data>
+  <data name="HyperVCheckpoint" xml:space="preserve">
+    <value>Hyper-V checkpoint. Remove it in Hyper-V Manager.</value>
+  </data>
+  <data name="LockedSystemFiles" xml:space="preserve">
+    <value>Locked system files Roomier can't look inside</value>
+  </data>
+  <data name="ColumnName" xml:space="preserve">
+    <value>Name</value>
+  </data>
+  <data name="ColumnSize" xml:space="preserve">
+    <value>Size</value>
+  </data>
+  <data name="ColumnPercent" xml:space="preserve">
+    <value>% of parent</value>
+  </data>
+  <data name="ColumnFiles" xml:space="preserve">
+    <value>Files</value>
+  </data>
+  <data name="TabFolders" xml:space="preserve">
+    <value>Folders</value>
+  </data>
+  <data name="SmallerFiles" xml:space="preserve">
+    <value>Smaller files ({0})</value>
+  </data>
+  <data name="DiskMap" xml:space="preserve">
+    <value>Disk map</value>
+  </data>
+  <data name="DiskMapHint" xml:space="preserve">
+    <value>Double-click to zoom in or open a file, Backspace to go up</value>
+  </data>
+  <data name="HighlightKind" xml:space="preserve">
+    <value>Show only this type</value>
+  </data>
+  <data name="MovedToBin" xml:space="preserve">
+    <value>Moved to the Recycle Bin: {0}</value>
+  </data>
+  <data name="CantRecycle" xml:space="preserve">
+    <value>Couldn't move {0} to the Recycle Bin. It may be in use.</value>
+  </data>
+  <data name="KindVideo" xml:space="preserve">
+    <value>Video</value>
+  </data>
+  <data name="KindImage" xml:space="preserve">
+    <value>Images</value>
+  </data>
+  <data name="KindAudio" xml:space="preserve">
+    <value>Audio</value>
+  </data>
+  <data name="KindArchive" xml:space="preserve">
+    <value>Archives</value>
+  </data>
+  <data name="KindApp" xml:space="preserve">
+    <value>Programs</value>
+  </data>
+  <data name="KindDocument" xml:space="preserve">
+    <value>Documents</value>
+  </data>
+  <data name="KindCode" xml:space="preserve">
+    <value>Code</value>
+  </data>
+  <data name="KindData" xml:space="preserve">
+    <value>Data</value>
+  </data>
+  <data name="KindOther" xml:space="preserve">
+    <value>Other</value>
+  </data>
+  <data name="Today" xml:space="preserve">
+    <value>today</value>
+  </data>
+  <data name="Yesterday" xml:space="preserve">
+    <value>yesterday</value>
+  </data>
+  <data name="YearAgo" xml:space="preserve">
+    <value>a year ago</value>
+  </data>
+  <data name="DownloadedAgo" xml:space="preserve">
+    <value>Downloaded {0}</value>
+  </data>
+  <data name="UntouchedFor" xml:space="preserve">
+    <value>Last used {0}</value>
+  </data>
+  <data name="LastPlayed" xml:space="preserve">
+    <value>Last played {0}</value>
+  </data>
+  <data name="NeverPlayed" xml:space="preserve">
+    <value>Never played</value>
+  </data>
+  <data name="ItemsCountOne" xml:space="preserve">
+    <value>item</value>
+  </data>
+  <data name="ItemsCountFew" xml:space="preserve">
+    <value>items</value>
+  </data>
+  <data name="ItemsCountMany" xml:space="preserve">
+    <value>items</value>
+  </data>
+  <data name="FilesCountOne" xml:space="preserve">
+    <value>file</value>
+  </data>
+  <data name="FilesCountFew" xml:space="preserve">
+    <value>files</value>
+  </data>
+  <data name="FilesCountMany" xml:space="preserve">
+    <value>files</value>
+  </data>
+  <data name="AllDone" xml:space="preserve">
+    <value>All done</value>
+  </data>
+  <data name="CantReadSettings" xml:space="preserve">
+    <value>Couldn't read your saved settings. Background checks are off until you save them again.</value>
+  </data>
+  <data name="CantReadStartup" xml:space="preserve">
+    <value>Couldn't read the startup setting: </value>
+  </data>
+  <data name="WindowsManagesStartup" xml:space="preserve">
+    <value>Windows manages startup for this app. Change that setting in Windows first.</value>
+  </data>
+  <data name="RemindersPausedUntil" xml:space="preserve">
+    <value>Reminders paused until {0}.</value>
+  </data>
+  <data name="RemindersFollowWindows" xml:space="preserve">
+    <value>Reminders follow your Windows notification settings.</value>
+  </data>
+  <data name="ThresholdRange" xml:space="preserve">
+    <value>Choose a free-space threshold from 1 to 500 GB.</value>
+  </data>
+  <data name="WindowsDeniedStartup" xml:space="preserve">
+    <value>Windows didn't allow the startup change.</value>
+  </data>
+  <data name="CantSaveSettings" xml:space="preserve">
+    <value>Couldn't save settings: </value>
+  </data>
+  <data name="NotificationsUnavailable" xml:space="preserve">
+    <value>Windows notifications aren't available: </value>
+  </data>
+  <data name="CantSendNotification" xml:space="preserve">
+    <value>Couldn't send a Windows notification: </value>
+  </data>
+  <data name="NotificationReview" xml:space="preserve">
+    <value>Review</value>
+  </data>
+  <data name="NotificationTomorrow" xml:space="preserve">
+    <value>Tomorrow</value>
+  </data>
+  <data name="NotificationTurnOff" xml:space="preserve">
+    <value>Turn off</value>
+  </data>
+  <data name="WeeklyTitle" xml:space="preserve">
+    <value>Roomier found {0} of cleanup candidates</value>
+  </data>
+  <data name="WeeklyBody" xml:space="preserve">
+    <value>Temporary files and app caches have built up. Review them when you're ready.</value>
+  </data>
+  <data name="BackgroundCheckFailed" xml:space="preserve">
+    <value>Roomier background check: </value>
+  </data>
+  <data name="StartupDisabledByWindows" xml:space="preserve">
+    <value>Windows has disabled Roomier at startup. You can enable it in Windows Startup apps.</value>
+  </data>
+  <data name="CantFindExecutable" xml:space="preserve">
+    <value>Can't find Roomier's executable.</value>
+  </data>
+  <data name="RunExecutable" xml:space="preserve">
+    <value>Run the Roomier executable to enable startup.</value>
+  </data>
+  <data name="MoveToShorterPath" xml:space="preserve">
+    <value>Move Roomier to a shorter folder path before enabling startup.</value>
+  </data>
+  <data name="OrganizationControls" xml:space="preserve">
+    <value>Your organization controls this startup setting.</value>
+  </data>
+  <data name="SnagTitle" xml:space="preserve">
+    <value>Roomier hit a snag</value>
+  </data>
+  <data name="AlreadyOpening" xml:space="preserve">
+    <value>Roomier is already opening. Try again in a moment.</value>
+  </data>
+  <data name="OnMyPc" xml:space="preserve">
+    <value>on my PC</value>
+  </data>
+  <data name="OnMyDrive" xml:space="preserve">
+    <value>on my {0} drive</value>
+  </data>
+  <data name="CantMakeImage" xml:space="preserve">
+    <value>Couldn't make the image: </value>
+  </data>
+  <data name="ScanReportTitle" xml:space="preserve">
+    <value>Roomier scan report</value>
+  </data>
+  <data name="AndWord" xml:space="preserve">
+    <value>and</value>
+  </data>
+  <data name="InUseSkippedMessage" xml:space="preserve">
+    <value>{0} was in use by open apps, so we left it alone. Close them and scan again to grab it.</value>
+  </data>
+  <data name="FreeBytes" xml:space="preserve">
+    <value>{0} free</value>
+  </data>
+  <data name="UsedAmount" xml:space="preserve">
+    <value>{0} used</value>
+  </data>
+  <data name="DriveNowFree" xml:space="preserve">
+    <value>Your {0} drive now has {1} free.</value>
+  </data>
+  <data name="MoreItems" xml:space="preserve">
+    <value>+ Show {0} more (included when the box is ticked)</value>
+  </data>
+  <data name="ShowFewerItems" xml:space="preserve">
+    <value>Show less</value>
+  </data>
+  <data name="AppVersion" xml:space="preserve">
+    <value>Roomier {0}</value>
+  </data>
+  <data name="StartupCheckHint" xml:space="preserve">
+    <value> Check Windows Startup apps to confirm its current setting.</value>
+  </data>
+  <data name="LowSpaceTitle" xml:space="preserve">
+    <value>Your {0} drive is getting full</value>
+  </data>
+  <data name="LowSpaceBody" xml:space="preserve">
+    <value>{0} remaining. Open Roomier to see what you can clear.</value>
+  </data>
+  <data name="CopiedToast" xml:space="preserve">
+    <value>Copied! Paste it anywhere. Also saved to Pictures\Roomier.</value>
+  </data>
+  <data name="AgoDays" xml:space="preserve">
+    <value>{0} days ago</value>
+  </data>
+  <data name="AgoWeeks" xml:space="preserve">
+    <value>{0} weeks ago</value>
+  </data>
+  <data name="AgoMonths" xml:space="preserve">
+    <value>{0} months ago</value>
+  </data>
+  <data name="AgoYears" xml:space="preserve">
+    <value>{0} years ago</value>
+  </data>
+  <data name="DriveLabel" xml:space="preserve">
+    <value>{0} drive</value>
+  </data>
+  <data name="PercentFull" xml:space="preserve">
+    <value>{0}% full</value>
+  </data>
+  <data name="TrayOpen" xml:space="preserve">
+    <value>Open Roomier</value>
+  </data>
+  <data name="TrayScanNow" xml:space="preserve">
+    <value>Scan now</value>
+  </data>
+  <data name="TrayPauseReminders" xml:space="preserve">
+    <value>Pause reminders until tomorrow</value>
+  </data>
+  <data name="TrayResumeReminders" xml:space="preserve">
+    <value>Resume reminders</value>
+  </data>
+  <data name="TraySettings" xml:space="preserve">
+    <value>Settings</value>
+  </data>
+  <data name="TrayQuit" xml:space="preserve">
+    <value>Quit Roomier</value>
+  </data>
+  <data name="DemoSettingsNote" xml:space="preserve">
+    <value>Demo settings are temporary. Startup and Windows notifications are disabled.</value>
+  </data>
+  <data name="OpenNormallyToChange" xml:space="preserve">
+    <value>Open Roomier normally to change background and startup settings.</value>
+  </data>
+  <data name="CantSaveReminders" xml:space="preserve">
+    <value>Couldn't save your reminder settings: </value>
+  </data>
+  <data name="FinishBeforeClosing" xml:space="preserve">
+    <value>Let the cleanup finish before closing Roomier.</value>
+  </data>
+  <data name="FinishBeforeQuitting" xml:space="preserve">
+    <value>Let the cleanup finish before quitting Roomier.</value>
+  </data>
+  <data name="StartupNeedsExe" xml:space="preserve">
+    <value>Run the Roomier executable to enable startup.</value>
+  </data>
+  <data name="AgoYearsOne" xml:space="preserve">
+    <value>{0} years ago</value>
+  </data>
+  <data name="AgoYearsFew" xml:space="preserve">
+    <value>{0} years ago</value>
+  </data>
+  <data name="StepShaders" xml:space="preserve">
+    <value>Shader cache</value>
+  </data>
+  <data name="StepWindows" xml:space="preserve">
+    <value>Windows Update</value>
+  </data>
+  <data name="StepDownloads" xml:space="preserve">
+    <value>Big downloads</value>
+  </data>
+  <data name="StepGames" xml:space="preserve">
+    <value>Unplayed games</value>
+  </data>
+  <data name="StepWinOld" xml:space="preserve">
+    <value>Old Windows</value>
+  </data>
+  <data name="AgoDaysOne" xml:space="preserve">
+    <value>{0} days ago</value>
+  </data>
+  <data name="AgoDaysFew" xml:space="preserve">
+    <value>{0} days ago</value>
+  </data>
+  <data name="RecycleDownloads" xml:space="preserve">
+    <value>Send files from Downloads to the Recycle Bin</value>
+  </data>
+  <data name="RecycleDownloadsHint" xml:space="preserve">
+    <value>Old installers and big downloads go to the Recycle Bin instead of being deleted, so you can get them back. The space is freed once you empty the bin. Caches are always deleted, since apps rebuild them.</value>
+  </data>
+  <data name="PickedFromDownloads" xml:space="preserve">
+    <value>You picked {0} {1} from your Downloads ({2}). </value>
+  </data>
+  <data name="PickedToDelete" xml:space="preserve">
+    <value>You picked {0} {1} to delete ({2}). </value>
+  </data>
+  <data name="MoveToBinTitle" xml:space="preserve">
+    <value>Move these to the Recycle Bin?</value>
+  </data>
+  <data name="MoveToBinWarning" xml:space="preserve">
+    <value>You can restore them from the Recycle Bin if you change your mind. The space is freed once you empty it.</value>
+  </data>
+  <data name="MoveToBin" xml:space="preserve">
+    <value>Move to Recycle Bin</value>
+  </data>
+  <data name="RecycledMessage" xml:space="preserve">
+    <value>{0} went to the Recycle Bin. Empty it when you're sure, to free that space too.</value>
+  </data>
+  <data name="StepHibernation" xml:space="preserve">
+    <value>Hibernation file</value>
+  </data>
+  <data name="CatHibernation" xml:space="preserve">
+    <value>Hibernation file</value>
+  </data>
+  <data name="CatHibernationDesc" xml:space="preserve">
+    <value>A hidden file as big as your memory that Windows keeps for hibernation and Fast Startup. If you never hibernate, turning it off gives the space back.</value>
+  </data>
+  <data name="TurnOffHibernation" xml:space="preserve">
+    <value>Turn off hibernation</value>
+  </data>
+  <data name="HibernationHint" xml:space="preserve">
+    <value>Asks for admin once. Fast Startup turns off too. You can turn it back on in Settings.</value>
+  </data>
+  <data name="HibernationConfirmTitle" xml:space="preserve">
+    <value>Turn off hibernation?</value>
+  </data>
+  <data name="HibernationConfirmBody" xml:space="preserve">
+    <value>Windows will remove the hibernation file and free {0}. Hibernate and Fast Startup won't be available until you turn it back on in Roomier's Settings. Nothing else changes.</value>
+  </data>
+  <data name="HibernationOff" xml:space="preserve">
+    <value>Hibernation is off. Freed {0}. You can turn it back on in Settings.</value>
+  </data>
+  <data name="HibernationUnchanged" xml:space="preserve">
+    <value>Hibernation wasn't changed.</value>
+  </data>
+  <data name="SettingsHibernation" xml:space="preserve">
+    <value>Hibernation is off</value>
+  </data>
+  <data name="HibernationIsOffHint" xml:space="preserve">
+    <value>Hibernate and Fast Startup aren't available. Turning hibernation back on uses about as much space as your memory.</value>
+  </data>
+  <data name="TurnOnHibernation" xml:space="preserve">
+    <value>Turn hibernation back on</value>
+  </data>
+  <data name="HibernationOnAgain" xml:space="preserve">
+    <value>Hibernation is back on.</value>
+  </data>
+  <data name="StepLeftovers" xml:space="preserve">
+    <value>Uninstalled app leftovers</value>
+  </data>
+  <data name="CatLeftovers" xml:space="preserve">
+    <value>Leftovers from uninstalled apps</value>
+  </data>
+  <data name="CatLeftoversDesc" xml:space="preserve">
+    <value>Folders in AppData that don't match anything installed and haven't changed in 3+ months. Check each one: some apps leave saves or settings behind on purpose.</value>
+  </data>
+  <data name="LeftoverDetail" xml:space="preserve">
+    <value>In {0} · last changed {1}</value>
+  </data>
+  <data name="CopyPath" xml:space="preserve">
+    <value>Copy path</value>
+  </data>
+  <data name="PathCopied" xml:space="preserve">
+    <value>Path copied</value>
+  </data>
+  <data name="OpenThisFolder" xml:space="preserve">
+    <value>Open this folder in File Explorer</value>
+  </data>
+  <data name="CopyThisPath" xml:space="preserve">
+    <value>Copy this folder's path</value>
+  </data>
+  <data name="ExportReport" xml:space="preserve">
+    <value>Export report</value>
+  </data>
+  <data name="ExportReportHint" xml:space="preserve">
+    <value>Save a text list of the biggest folders and files, with full paths</value>
+  </data>
+  <data name="ReportSaved" xml:space="preserve">
+    <value>Report saved</value>
+  </data>
+  <data name="CantSaveReport" xml:space="preserve">
+    <value>Couldn't save the report: </value>
+  </data>
+  <data name="ReportTitle" xml:space="preserve">
+    <value>Roomier space report</value>
+  </data>
+  <data name="ReportFolders" xml:space="preserve">
+    <value>Largest folders</value>
+  </data>
+  <data name="ReportFiles" xml:space="preserve">
+    <value>Largest files</value>
+  </data>
+  <data name="LifetimeFreed" xml:space="preserve">
+    <value>Roomier has freed {0} on this PC so far.</value>
+  </data>
+  <data name="UpdateAvailable" xml:space="preserve">
+    <value>Roomier {0} is out. Get the new version</value>
+  </data>
+  <data name="CheckForUpdates" xml:space="preserve">
+    <value>Tell me when there's a new version</value>
+  </data>
+  <data name="CheckForUpdatesHint" xml:space="preserve">
+    <value>When Roomier opens, it asks GitHub for the latest version number. Nothing is downloaded or installed, and nothing about your PC is sent.</value>
+  </data>
+  <data name="TabDeepClean" xml:space="preserve">
+    <value>Deep Clean</value>
+  </data>
+  <data name="DeepApply" xml:space="preserve">
+    <value>Apply</value>
+  </data>
+  <data name="DeepSelected" xml:space="preserve">
+    <value>Selected: {0} · {1}</value>
+  </data>
+  <data name="DeepMeasuring" xml:space="preserve">
+    <value>Checking sizes…</value>
+  </data>
+  <data name="DeepCleaning" xml:space="preserve">
+    <value>Cleaning…</value>
+  </data>
+  <data name="DeepAlreadyClean" xml:space="preserve">
+    <value>Clean</value>
+  </data>
+  <data name="DeepSizeUnknown" xml:space="preserve">
+    <value>Size needs admin</value>
+  </data>
+  <data name="DeepNeedsAdmin" xml:space="preserve">
+    <value>Windows will ask for admin rights</value>
+  </data>
+  <data name="DeepConfirmTitle" xml:space="preserve">
+    <value>Clean the selected items?</value>
+  </data>
+  <data name="DeepConfirmBody" xml:space="preserve">
+    <value>This can't be undone. Files in use are skipped.</value>
+  </data>
+  <data name="DeepConfirmAdmin" xml:space="preserve">
+    <value>Windows will ask for admin rights for some items.</value>
+  </data>
+  <data name="DeepDone" xml:space="preserve">
+    <value>Done, {0} freed.</value>
+  </data>
+  <data name="DeepDeclined" xml:space="preserve">
+    <value>Items that need admin rights were skipped.</value>
+  </data>
+  <data name="DeepGroupCaches" xml:space="preserve">
+    <value>App caches</value>
+  </data>
+  <data name="DeepGroupCachesHint" xml:space="preserve">
+    <value>Rebuilt automatically. Close the apps first to clean more.</value>
+  </data>
+  <data name="DeepGroupWindows" xml:space="preserve">
+    <value>Windows</value>
+  </data>
+  <data name="DeepGroupWindowsHint" xml:space="preserve">
+    <value>Temporary files and logs that only an administrator can clean.</value>
+  </data>
+  <data name="DeepGroupHistory" xml:space="preserve">
+    <value>Activity history</value>
+  </data>
+  <data name="DeepGroupHistoryHint" xml:space="preserve">
+    <value>Frees almost no space. This is about privacy.</value>
+  </data>
+  <data name="DeepTemp" xml:space="preserve">
+    <value>Temporary files</value>
+  </data>
+  <data name="DeepTempDesc" xml:space="preserve">
+    <value>Your Temp folder. Files newer than a day are kept.</value>
+  </data>
+  <data name="DeepBrowsers" xml:space="preserve">
+    <value>Browser caches</value>
+  </data>
+  <data name="DeepBrowsersDesc" xml:space="preserve">
+    <value>Chrome, Edge, Brave, Vivaldi, Yandex, Opera, Firefox and others. Passwords, cookies and history are kept.</value>
+  </data>
+  <data name="DeepShaders" xml:space="preserve">
+    <value>Graphics shader caches</value>
+  </data>
+  <data name="DeepShadersDesc" xml:space="preserve">
+    <value>DirectX, NVIDIA and AMD. Games may stutter or load longer the first time.</value>
+  </data>
+  <data name="DeepSteam" xml:space="preserve">
+    <value>Steam cache and logs</value>
+  </data>
+  <data name="DeepSteamDesc" xml:space="preserve">
+    <value>Library covers, avatars, web cache, logs and crash dumps. Games and saves aren't touched.</value>
+  </data>
+  <data name="DeepApps" xml:space="preserve">
+    <value>Discord and Origin</value>
+  </data>
+  <data name="DeepAppsDesc" xml:space="preserve">
+    <value>Cached images and pages. You stay signed in.</value>
+  </data>
+  <data name="DeepInternet" xml:space="preserve">
+    <value>Windows internet cache</value>
+  </data>
+  <data name="DeepInternetDesc" xml:space="preserve">
+    <value>Web files saved by Windows apps, and downloaded certificate lists.</value>
+  </data>
+  <data name="DeepThumbnails" xml:space="preserve">
+    <value>Thumbnails and icons</value>
+  </data>
+  <data name="DeepThumbnailsDesc" xml:space="preserve">
+    <value>File Explorer redraws them, so folders with photos open slower at first.</value>
+  </data>
+  <data name="DeepAppLogs" xml:space="preserve">
+    <value>App logs</value>
+  </data>
+  <data name="DeepAppLogsDesc" xml:space="preserve">
+    <value>.NET usage logs, traces and crash reports.</value>
+  </data>
+  <data name="DeepWindowsTemp" xml:space="preserve">
+    <value>Windows temp folder</value>
+  </data>
+  <data name="DeepWindowsTempDesc" xml:space="preserve">
+    <value>C:\Windows\Temp. Files newer than a day are kept.</value>
+  </data>
+  <data name="DeepUpdates" xml:space="preserve">
+    <value>Downloaded updates</value>
+  </data>
+  <data name="DeepUpdatesDesc" xml:space="preserve">
+    <value>Windows Update downloads again whatever it still needs.</value>
+  </data>
+  <data name="DeepDelivery" xml:space="preserve">
+    <value>Delivery Optimization</value>
+  </data>
+  <data name="DeepDeliveryDesc" xml:space="preserve">
+    <value>Update files kept to share with other PCs, and their logs.</value>
+  </data>
+  <data name="DeepWindowsLogs" xml:space="preserve">
+    <value>Windows log files</value>
+  </data>
+  <data name="DeepWindowsLogsDesc" xml:space="preserve">
+    <value>Setup, update and component logs. Only useful when looking into a problem.</value>
+  </data>
+  <data name="DeepDumps" xml:space="preserve">
+    <value>System crash dumps</value>
+  </data>
+  <data name="DeepDumpsDesc" xml:space="preserve">
+    <value>Leave this off if you're looking into blue screens.</value>
+  </data>
+  <data name="DeepDrivers" xml:space="preserve">
+    <value>Driver installer leftovers</value>
+  </data>
+  <data name="DeepDriversDesc" xml:space="preserve">
+    <value>Unpacked files in C:\AMD, C:\NVIDIA and C:\Intel. Installed drivers aren't touched.</value>
+  </data>
+  <data name="DeepPrefetch" xml:space="preserve">
+    <value>Prefetch</value>
+  </data>
+  <data name="DeepPrefetchDesc" xml:space="preserve">
+    <value>Usually best left alone: apps start slower until Windows rebuilds it.</value>
+  </data>
+  <data name="DeepEventLogs" xml:space="preserve">
+    <value>Event logs</value>
+  </data>
+  <data name="DeepEventLogsDesc" xml:space="preserve">
+    <value>Application, System and PowerShell. Past errors can't be looked up afterwards. The Security log is kept.</value>
+  </data>
+  <data name="DeepRecent" xml:space="preserve">
+    <value>Recent files</value>
+  </data>
+  <data name="DeepRecentDesc" xml:space="preserve">
+    <value>The list of recently opened files. The files and pinned items stay.</value>
+  </data>
+  <data name="DeepRunSearch" xml:space="preserve">
+    <value>Run and search history</value>
+  </data>
+  <data name="DeepRunSearchDesc" xml:space="preserve">
+    <value>Commands typed in Win+R and searches in File Explorer.</value>
+  </data>
+  <data name="DeepAppUsage" xml:space="preserve">
+    <value>App launch history</value>
+  </data>
+  <data name="DeepAppUsageDesc" xml:space="preserve">
+    <value>Launch counts, cached app names and compatibility records. Resets the most used apps in Start.</value>
+  </data>
+  <data name="DeepDoneNoSpace" xml:space="preserve">
+    <value>Done.</value>
+  </data>
+  <data name="DeepTiles" xml:space="preserve">
+    <value>Live tile cache</value>
+  </data>
+  <data name="DeepTilesDesc" xml:space="preserve">
+    <value>For Start in Windows 10. Tiles are rebuilt after you sign in again.</value>
+  </data>
+  <data name="DeepDiagnostics" xml:space="preserve">
+    <value>Diagnostic files</value>
+  </data>
+  <data name="DeepDiagnosticsDesc" xml:space="preserve">
+    <value>Windows setup logs and recorded traces (.etl). Only useful when looking into a problem.</value>
+  </data>
+  <data name="DeepWindowsSetup" xml:space="preserve">
+    <value>Windows setup leftovers</value>
+  </data>
+  <data name="DeepWindowsSetupDesc" xml:space="preserve">
+    <value>Leave this off during an upgrade, or if you may want to go back to the previous version of Windows.</value>
+  </data>
+  <data name="TabFastSearch" xml:space="preserve">
+    <value>Fast Search</value>
+  </data>
+  <data name="SearchPlaceholder" xml:space="preserve">
+    <value>Search files and folders</value>
+  </data>
+  <data name="SearchRegex" xml:space="preserve">
+    <value>RegEx</value>
+  </data>
+  <data name="SearchRegexHint" xml:space="preserve">
+    <value>Treat the text as a regular expression</value>
+  </data>
+  <data name="SearchMatchPath" xml:space="preserve">
+    <value>Match Path</value>
+  </data>
+  <data name="SearchMatchPathHint" xml:space="preserve">
+    <value>Search the whole path, not only the name</value>
+  </data>
+  <data name="SearchMatchCase" xml:space="preserve">
+    <value>Match Case</value>
+  </data>
+  <data name="SearchMatchCaseHint" xml:space="preserve">
+    <value>Tell capital and small letters apart</value>
+  </data>
+  <data name="ColumnPath" xml:space="preserve">
+    <value>Path</value>
+  </data>
+  <data name="ColumnModified" xml:space="preserve">
+    <value>Date modified</value>
+  </data>
+  <data name="SearchOpen" xml:space="preserve">
+    <value>Open file</value>
+  </data>
+  <data name="SearchOpenFolder" xml:space="preserve">
+    <value>Open folder in File Explorer</value>
+  </data>
+  <data name="SearchFolderWarning" xml:space="preserve">
+    <value>This is a folder. Everything inside it goes too.</value>
+  </data>
+  <data name="SearchFound" xml:space="preserve">
+    <value>Found: {0}</value>
+  </data>
+  <data name="SearchFoundMany" xml:space="preserve">
+    <value>Found: {0}. Showing the first {1}.</value>
+  </data>
+  <data name="SearchNothing" xml:space="preserve">
+    <value>Nothing found</value>
+  </data>
+  <data name="SearchNotInstalled" xml:space="preserve">
+    <value>Everything isn't installed</value>
+  </data>
+  <data name="SearchNotInstalledHint" xml:space="preserve">
+    <value>Fast Search uses Everything, a free app by voidtools that finds files instantly. Install it, then try again.</value>
+  </data>
+  <data name="SearchNotRunning" xml:space="preserve">
+    <value>Everything isn't running</value>
+  </data>
+  <data name="SearchNotRunningHint" xml:space="preserve">
+    <value>Fast Search needs it running in the background. Start it and the search continues by itself.</value>
+  </data>
+  <data name="SearchNotResponding" xml:space="preserve">
+    <value>Everything isn't responding</value>
+  </data>
+  <data name="SearchNotRespondingHint" xml:space="preserve">
+    <value>It may still be indexing your drives or busy with a big search. Results will appear when it's done.</value>
+  </data>
+  <data name="SearchStart" xml:space="preserve">
+    <value>Start Everything</value>
+  </data>
+  <data name="SearchDownload" xml:space="preserve">
+    <value>Get Everything</value>
+  </data>
+  <data name="SearchRetry" xml:space="preserve">
+    <value>Try again</value>
+  </data>
+  <data name="SearchLive" xml:space="preserve">
+    <value>Updates live</value>
+  </data>
+  <data name="SearchHideFuture" xml:space="preserve">
+    <value>Hide future dates</value>
+  </data>
+  <data name="SearchHideFutureHint" xml:space="preserve">
+    <value>Leave out files with a wrong date, like 2080 or 2147, so the newest ones are on top</value>
+  </data>
+  <data name="TabTools" xml:space="preserve">
+    <value>Tools</value>
+  </data>
+  <data name="ToolFind" xml:space="preserve">
+    <value>Find</value>
+  </data>
+  <data name="ToolStop" xml:space="preserve">
+    <value>Stop</value>
+  </data>
+  <data name="ToolRefresh" xml:space="preserve">
+    <value>Refresh</value>
+  </data>
+  <data name="ToolWorking" xml:space="preserve">
+    <value>Working…</value>
+  </data>
+  <data name="ToolStopped" xml:space="preserve">
+    <value>Stopped</value>
+  </data>
+  <data name="ToolNothing" xml:space="preserve">
+    <value>Nothing found</value>
+  </data>
+  <data name="ToolNoFolder" xml:space="preserve">
+    <value>That folder doesn't exist</value>
+  </data>
+  <data name="ToolPickFolder" xml:space="preserve">
+    <value>Choose a folder</value>
+  </data>
+  <data name="ToolPickFile" xml:space="preserve">
+    <value>Choose a file</value>
+  </data>
+  <data name="ToolTickAll" xml:space="preserve">
+    <value>Tick all extra copies</value>
+  </data>
+  <data name="ToolRemoved" xml:space="preserve">
+    <value>Removed: {0} · {1}.</value>
+  </data>
+  <data name="ToolNotRemoved" xml:space="preserve">
+    <value>Skipped: {0}, in use or changed.</value>
+  </data>
+  <data name="ToolDuplicates" xml:space="preserve">
+    <value>Duplicate files</value>
+  </data>
+  <data name="ToolDuplicatesHint" xml:space="preserve">
+    <value>Finds files with exactly the same content. One copy always stays. Program and project folders are skipped.</value>
+  </data>
+  <data name="DupByContent" xml:space="preserve">
+    <value>All duplicates from 1 MB</value>
+  </data>
+  <data name="DupByName" xml:space="preserve">
+    <value>Copies like (1), (2)</value>
+  </data>
+  <data name="DupCompared" xml:space="preserve">
+    <value>{0} compared</value>
+  </data>
+  <data name="DupExtra" xml:space="preserve">
+    <value>{0} extra</value>
+  </data>
+  <data name="DupKeepOne" xml:space="preserve">
+    <value>One copy has to stay</value>
+  </data>
+  <data name="ToolDownloads" xml:space="preserve">
+    <value>Downloads</value>
+  </data>
+  <data name="ToolDownloadsHint" xml:space="preserve">
+    <value>What's lying in Downloads, by type or by age. Telegram's downloads are listed file by file.</value>
+  </data>
+  <data name="DownByType" xml:space="preserve">
+    <value>By type</value>
+  </data>
+  <data name="DownByAge" xml:space="preserve">
+    <value>By age</value>
+  </data>
+  <data name="DownWeek" xml:space="preserve">
+    <value>This week</value>
+  </data>
+  <data name="DownMonth" xml:space="preserve">
+    <value>This month</value>
+  </data>
+  <data name="DownHalfYear" xml:space="preserve">
+    <value>Up to half a year</value>
+  </data>
+  <data name="DownOlder" xml:space="preserve">
+    <value>Older</value>
+  </data>
+  <data name="ToolDev" xml:space="preserve">
+    <value>Developer caches</value>
+  </data>
+  <data name="ToolDevHint" xml:space="preserve">
+    <value>Shared tool caches, and build folders of the projects in the folder below. Tools download or build them again.</value>
+  </data>
+  <data name="DevShared" xml:space="preserve">
+    <value>Shared caches</value>
+  </data>
+  <data name="DevProjects" xml:space="preserve">
+    <value>Build folders in projects</value>
+  </data>
+  <data name="DevModels" xml:space="preserve">
+    <value>AI models: downloaded again only when you ask</value>
+  </data>
+  <data name="DevTouched" xml:space="preserve">
+    <value>project changed {0}</value>
+  </data>
+  <data name="ToolPrograms" xml:space="preserve">
+    <value>Programs</value>
+  </data>
+  <data name="ToolProgramsHint" xml:space="preserve">
+    <value>Starts the program's own uninstaller, then looks for folders it left behind.</value>
+  </data>
+  <data name="ProgInstalled" xml:space="preserve">
+    <value>Installed</value>
+  </data>
+  <data name="ProgUninstall" xml:space="preserve">
+    <value>Uninstall</value>
+  </data>
+  <data name="ProgConfirm" xml:space="preserve">
+    <value>Uninstall {0}?</value>
+  </data>
+  <data name="ProgConfirmBody" xml:space="preserve">
+    <value>The program's own uninstaller will open.</value>
+  </data>
+  <data name="ProgLeftovers" xml:space="preserve">
+    <value>Left behind by {0}</value>
+  </data>
+  <data name="ProgLeftoversConfirm" xml:space="preserve">
+    <value>Move these leftovers to the Recycle Bin?</value>
+  </data>
+  <data name="ProgGone" xml:space="preserve">
+    <value>{0} is gone, nothing left behind</value>
+  </data>
+  <data name="ToolGrowth" xml:space="preserve">
+    <value>What grew</value>
+  </data>
+  <data name="ToolGrowthHint" xml:space="preserve">
+    <value>Compares folder sizes with an earlier scan. Every scan here and in Space map is remembered on this PC for two months.</value>
+  </data>
+  <data name="GrowFirst" xml:space="preserve">
+    <value>First scan saved. Come back later and scan again to see what changed.</value>
+  </data>
+  <data name="GrowSince" xml:space="preserve">
+    <value>Since {0}</value>
+  </data>
+  <data name="GrowGrew" xml:space="preserve">
+    <value>Grew</value>
+  </data>
+  <data name="GrowShrank" xml:space="preserve">
+    <value>Shrank</value>
+  </data>
+  <data name="GrowSame" xml:space="preserve">
+    <value>No folder changed by 50 MB or more</value>
+  </data>
+  <data name="ToolActivity" xml:space="preserve">
+    <value>What's writing to disk</value>
+  </data>
+  <data name="ToolActivityHint" xml:space="preserve">
+    <value>Shows live which program writes which file. Windows asks for admin rights, because only an administrator may see this.</value>
+  </data>
+  <data name="ActStart" xml:space="preserve">
+    <value>Start</value>
+  </data>
+  <data name="ActWaiting" xml:space="preserve">
+    <value>Waiting for files…</value>
+  </data>
+  <data name="ActListening" xml:space="preserve">
+    <value>Files so far: {0}</value>
+  </data>
+  <data name="ToolStartup" xml:space="preserve">
+    <value>Startup</value>
+  </data>
+  <data name="ToolStartupHint" xml:space="preserve">
+    <value>Programs that start with Windows. Turning one off is the same as in Task Manager and deletes nothing.</value>
+  </data>
+  <data name="StartMine" xml:space="preserve">
+    <value>Just for you</value>
+  </data>
+  <data name="StartEveryone" xml:space="preserve">
+    <value>For all users: changed in Windows Settings</value>
+  </data>
+  <data name="StartOff" xml:space="preserve">
+    <value>Off</value>
+  </data>
+  <data name="StartSettings" xml:space="preserve">
+    <value>Settings</value>
+  </data>
+  <data name="ToolLocks" xml:space="preserve">
+    <value>Who's using a file</value>
+  </data>
+  <data name="ToolLocksHint" xml:space="preserve">
+    <value>Shows which program has a file or folder open, when it can't be deleted or moved.</value>
+  </data>
+  <data name="LockPick" xml:space="preserve">
+    <value>Choose a file or folder first</value>
+  </data>
+  <data name="LockFree" xml:space="preserve">
+    <value>No program is using it</value>
+  </data>
+  <data name="LockClose" xml:space="preserve">
+    <value>Close it</value>
+  </data>
+  <data name="LockNoWindow" xml:space="preserve">
+    <value>{0} has no window to close. End it in Task Manager if you're sure.</value>
+  </data>
+  <data name="LockStillOpen" xml:space="preserve">
+    <value>{0} is still open. It may be asking to save something.</value>
+  </data>
+  <data name="TabOverview" xml:space="preserve">
+    <value>Overview</value>
+  </data>
+  <data name="OverMore" xml:space="preserve">
+    <value>More</value>
+  </data>
+  <data name="OverNothing" xml:space="preserve">
+    <value>Nothing here</value>
+  </data>
+  <data name="OverSystem" xml:space="preserve">
+    <value>System, locked</value>
+  </data>
+  <data name="OverCache" xml:space="preserve">
+    <value>Caches and temp files</value>
+  </data>
+  <data name="OverCacheHint" xml:space="preserve">
+    <value>Safe to clean, apps make them again</value>
+  </data>
+  <data name="OverBigHint" xml:space="preserve">
+    <value>Files from 100 MB up</value>
+  </data>
+  <data name="OverDownloadsHint" xml:space="preserve">
+    <value>Everything in your Downloads folder</value>
+  </data>
+  <data name="OverProgramsHint" xml:space="preserve">
+    <value>Sizes as the installers report them</value>
+  </data>
+  <data name="OverBinHint" xml:space="preserve">
+    <value>Still takes up space until emptied</value>
+  </data>
+  <data name="OverEmptyBin" xml:space="preserve">
+    <value>Empty</value>
+  </data>
+  <data name="OverEmptyBinConfirm" xml:space="preserve">
+    <value>Empty the Recycle Bin?</value>
+  </data>
+  <data name="OverCopies" xml:space="preserve">
+    <value>Extra copies</value>
+  </data>
+  <data name="OverCopiesHint" xml:space="preserve">
+    <value>Like (1) and (2), with the same content</value>
+  </data>
+  <data name="ToolBigFiles" xml:space="preserve">
+    <value>Big files</value>
+  </data>
+  <data name="ToolBigFilesHint" xml:space="preserve">
+    <value>The biggest files on the drive picked on Overview or Space map. Look before you delete: some belong to programs.</value>
+  </data>
+  <data name="BigFrom" xml:space="preserve">
+    <value>From {0}</value>
+  </data>
+  <data name="BigAllTypes" xml:space="preserve">
+    <value>All types</value>
+  </data>
+  <data name="ToolBin" xml:space="preserve">
+    <value>Recycle Bin</value>
+  </data>
+  <data name="ToolBinHint" xml:space="preserve">
+    <value>What's in the Recycle Bin. Put single items back, or delete them for good.</value>
+  </data>
+  <data name="BinTickAll" xml:space="preserve">
+    <value>Tick all</value>
+  </data>
+  <data name="BinDeleted" xml:space="preserve">
+    <value>deleted {0}</value>
+  </data>
+  <data name="BinRestore" xml:space="preserve">
+    <value>Restore</value>
+  </data>
+  <data name="BinEmpty" xml:space="preserve">
+    <value>The Recycle Bin is empty</value>
+  </data>
+  <data name="BinRestored" xml:space="preserve">
+    <value>Restored: {0}</value>
+  </data>
+  <data name="BinOccupied" xml:space="preserve">
+    <value>Can't restore {0}: there's already something with that name</value>
+  </data>
+</root>

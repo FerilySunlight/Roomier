@@ -1,5 +1,5 @@
 name: Bug report
-description: Something in Roomy didn't work the way it should
+description: Something in Roomier didn't work the way it should
 labels: [bug]
 body:
   - type: textarea
@@ -16,9 +16,9 @@ body:
   - type: input
     id: version
     attributes:
-      label: Roomy version
+      label: Roomier version
       description: Shown at the bottom of the Settings window.
-      placeholder: "0.1.2"
+      placeholder: "1.0.0"
     validations:
       required: true
   - type: dropdown
@@ -34,11 +34,10 @@ body:
   - type: dropdown
     id: install
     attributes:
-      label: How did you install Roomy?
+      label: How did you install Roomier?
       options:
-        - Installer (Roomy-Setup.exe)
-        - Portable (Roomy-portable.exe)
-        - Microsoft Store
+        - Installer (Roomier-Setup.exe)
+        - Portable (Roomier-portable.exe)
         - Built from source
   - type: textarea
     id: extra

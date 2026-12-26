@@ -1,5 +1,5 @@
 name: Suggest something to clean
-description: A cache or junk folder Roomy should know about
+description: A cache or junk folder Roomier should know about
 labels: [enhancement]
 body:
   - type: input

@@ -18,5 +18,5 @@ jobs:
       - uses: actions/setup-dotnet@v4
         with:
           dotnet-version: 10.0.x
-      - run: dotnet build src/Roomy -c Release
-      - run: dotnet test tests/Roomy.Tests -c Release
+      - run: dotnet build src/Roomier -c Release
+      - run: dotnet test tests/Roomier.Tests -c Release

@@ -1,0 +1,44 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0-windows10.0.19041.0</TargetFramework>
+    <UseWPF>true</UseWPF>
+    <UseWindowsForms>true</UseWindowsForms>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <RootNamespace>Roomier</RootNamespace>
+    <AssemblyName>Roomier</AssemblyName>
+    <Version>1.0.0</Version>
+    <Product>Roomier</Product>
+    <Company>GrazySmash</Company>
+    <Authors>GrazySmash, krezio</Authors>
+    <Description>Find out what's filling up your PC and free up space safely.</Description>
+    <Copyright>© 2026 krezio (Roomy), GrazySmash (Roomier)</Copyright>
+    <RepositoryUrl>https://github.com/GrazySmash/Roomier</RepositoryUrl>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+    <SatelliteResourceLanguages>en;ru;zh-Hans;vi;pt-BR</SatelliteResourceLanguages>
+    <!-- WPF owns DPI awareness; Windows Forms is only used for the tray icon. -->
+    <NoWarn>$(NoWarn);SYSLIB1054;CA1416;WFO0003</NoWarn>
+    <!-- .NET marks apps CET-compatible by default. On Windows 10 builds without the matching update
+         (special user-mode APCs), the runtime then refuses to start with error 0x80131506. See issue #9. -->
+    <CETCompat>false</CETCompat>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.Diagnostics.Tracing.TraceEvent" Version="4.0.2" />
+    <Using Remove="System.Windows.Forms" />
+    <Using Remove="System.Drawing" />
+    <PackageReference Include="EverythingSearchClient" Version="0.9.0.148" />
+    <PackageReference Include="Microsoft.Toolkit.Uwp.Notifications" Version="7.1.3" />
+  </ItemGroup>
+
+  <PropertyGroup Condition="Exists('Assets\roomier.ico')">
+    <ApplicationIcon>Assets\roomier.ico</ApplicationIcon>
+  </PropertyGroup>
+
+  <ItemGroup Condition="Exists('Assets\roomier.ico')">
+    <Resource Include="Assets\roomier.ico" />
+  </ItemGroup>
+
+</Project>

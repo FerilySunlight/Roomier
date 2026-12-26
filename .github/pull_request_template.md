@@ -6,7 +6,7 @@
 
 <!-- Be specific. What did you click, scan or clean, and what happened? -->
 
-- [ ] I built Roomy and used the part I changed on a real Windows PC
-- [ ] `dotnet test tests/Roomy.Tests -c Release` passes
+- [ ] I built Roomier and used the part I changed on a real Windows PC
+- [ ] `dotnet test tests/Roomier.Tests -c Release` passes
 - [ ] This doesn't change what gets deleted, or that was agreed in an issue first
 - [ ] If anything behaves differently now, I've described it above

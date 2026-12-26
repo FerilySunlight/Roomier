@@ -1,0 +1,1432 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <data name="AppName" xml:space="preserve">
+    <value>Roomier</value>
+  </data>
+  <data name="TitleMain" xml:space="preserve">
+    <value>Roomier</value>
+  </data>
+  <data name="SettingsTitle" xml:space="preserve">
+    <value>Cài đặt Roomier</value>
+  </data>
+  <data name="BadgeAdmin" xml:space="preserve">
+    <value>ADMIN</value>
+  </data>
+  <data name="BadgeSafe" xml:space="preserve">
+    <value>AN TOÀN</value>
+  </data>
+  <data name="BadgeYourCall" xml:space="preserve">
+    <value>TÙY BẠN CHỌN</value>
+  </data>
+  <data name="NeedsAdmin" xml:space="preserve">
+    <value>CẦN ADMIN</value>
+  </data>
+  <data name="Nothing" xml:space="preserve">
+    <value>không có</value>
+  </data>
+  <data name="NeedsAdminLower" xml:space="preserve">
+    <value>cần admin</value>
+  </data>
+  <data name="UninstallInSteam" xml:space="preserve">
+    <value>Gỡ cài đặt trong Steam</value>
+  </data>
+  <data name="ShowInExplorer" xml:space="preserve">
+    <value>Hiện trong File Explorer</value>
+  </data>
+  <data name="OpenInExplorer" xml:space="preserve">
+    <value>Mở trong File Explorer</value>
+  </data>
+  <data name="RestartAsAdmin" xml:space="preserve">
+    <value>Khởi động lại với quyền admin</value>
+  </data>
+  <data name="RemoveWithWindows" xml:space="preserve">
+    <value>Xóa bằng Windows</value>
+  </data>
+  <data name="StoragePath" xml:space="preserve">
+    <value>Cài đặt → Lưu trữ → Tệp tạm thời → Các bản cài đặt Windows trước đó</value>
+  </data>
+  <data name="TooltipSettings" xml:space="preserve">
+    <value>Cài đặt</value>
+  </data>
+  <data name="Minimize" xml:space="preserve">
+    <value>Thu nhỏ</value>
+  </data>
+  <data name="Maximize" xml:space="preserve">
+    <value>Phóng to</value>
+  </data>
+  <data name="RestoreWindow" xml:space="preserve">
+    <value>Khôi phục</value>
+  </data>
+  <data name="CloseWindow" xml:space="preserve">
+    <value>Đóng</value>
+  </data>
+  <data name="ShowDetails" xml:space="preserve">
+    <value>Hiện chi tiết</value>
+  </data>
+  <data name="TooltipUpFolder" xml:space="preserve">
+    <value>Lên một thư mục</value>
+  </data>
+  <data name="HeroTitle" xml:space="preserve">
+    <value>Giải phóng thêm dung lượng nhé.</value>
+  </data>
+  <data name="HeroSubtitle" xml:space="preserve">
+    <value>Roomier giúp bạn xem gì đang chiếm chỗ trên máy và chỉ rõ mục nào an toàn để xóa.</value>
+  </data>
+  <data name="ScanMyPc" xml:space="preserve">
+    <value>Quét máy tính</value>
+  </data>
+  <data name="ScanHint" xml:space="preserve">
+    <value>Chỉ mất vài giây. Không có gì bị xóa cho đến khi bạn đồng ý.</value>
+  </data>
+  <data name="Scanning" xml:space="preserve">
+    <value>Đang quét máy tính của bạn…</value>
+  </data>
+  <data name="FoundPrefix" xml:space="preserve">
+    <value>Đã tìm thấy </value>
+  </data>
+  <data name="FoundSuffix" xml:space="preserve">
+    <value> có thể dọn an toàn</value>
+  </data>
+  <data name="WeFound" xml:space="preserve">
+    <value>Tìm thấy</value>
+  </data>
+  <data name="SafeToClean" xml:space="preserve">
+    <value>có thể dọn an toàn</value>
+  </data>
+  <data name="TabCleanup" xml:space="preserve">
+    <value>Dọn dẹp</value>
+  </data>
+  <data name="TabSpaceMap" xml:space="preserve">
+    <value>Bản đồ dung lượng</value>
+  </data>
+  <data name="AdminLockTitle" xml:space="preserve">
+    <value>Windows đang khóa một số tệp thừa nặng nhất.</value>
+  </data>
+  <data name="AdminLockHint" xml:space="preserve">
+    <value>Khởi động lại Roomier với quyền admin để kiểm tra thêm các tệp Windows Update.</value>
+  </data>
+  <data name="CleanAlreadyTitle" xml:space="preserve">
+    <value>Máy tính của bạn đã sạch bong rồi ✨</value>
+  </data>
+  <data name="CleanAlreadyHint" xml:space="preserve">
+    <value>Xem tab Bản đồ dung lượng để biết gì đang chiếm chỗ trên máy.</value>
+  </data>
+  <data name="SpaceMapTitle" xml:space="preserve">
+    <value>Xem rõ những gì đang chiếm dung lượng</value>
+  </data>
+  <data name="SpaceMapHint" xml:space="preserve">
+    <value>Chọn ổ đĩa rồi nhấn Quét. Ổ lớn có thể mất khoảng 1 phút.</value>
+  </data>
+  <data name="MappingDrive" xml:space="preserve">
+    <value>Đang lập bản đồ ổ đĩa…</value>
+  </data>
+  <data name="BiggestFiles" xml:space="preserve">
+    <value>Tệp lớn nhất</value>
+  </data>
+  <data name="BiggestFilesHint" xml:space="preserve">
+    <value>Những tệp đơn lẻ chiếm nhiều chỗ nhất.</value>
+  </data>
+  <data name="SelectedToClean" xml:space="preserve">
+    <value>Đã chọn để dọn</value>
+  </data>
+  <data name="ScanAgain" xml:space="preserve">
+    <value>Quét lại</value>
+  </data>
+  <data name="CleaningUp" xml:space="preserve">
+    <value>Đang dọn dẹp…</value>
+  </data>
+  <data name="InUseSkipped" xml:space="preserve">
+    <value>Tệp đang mở sẽ được bỏ qua, không ép xóa.</value>
+  </data>
+  <data name="YouJustFreed" xml:space="preserve">
+    <value>Bạn vừa giải phóng</value>
+  </data>
+  <data name="Before" xml:space="preserve">
+    <value>Trước</value>
+  </data>
+  <data name="After" xml:space="preserve">
+    <value>Sau</value>
+  </data>
+  <data name="ShareResult" xml:space="preserve">
+    <value>Chia sẻ kết quả</value>
+  </data>
+  <data name="Done" xml:space="preserve">
+    <value>Xong</value>
+  </data>
+  <data name="Cancel" xml:space="preserve">
+    <value>Hủy</value>
+  </data>
+  <data name="SettingsSection" xml:space="preserve">
+    <value>Cài đặt</value>
+  </data>
+  <data name="SettingsSectionHint" xml:space="preserve">
+    <value>Chọn cách Roomier dọn dẹp và lịch kiểm tra nền. Mọi thứ đều chỉ lưu trên máy này.</value>
+  </data>
+  <data name="KeepInTray" xml:space="preserve">
+    <value>Giữ Roomier ở khay hệ thống</value>
+  </data>
+  <data name="KeepInTrayHint" xml:space="preserve">
+    <value>Đóng cửa sổ vẫn giữ kiểm tra nền chạy. Chọn Thoát Roomier ở khay hệ thống để thoát hẳn.</value>
+  </data>
+  <data name="StartWithWindows" xml:space="preserve">
+    <value>Khởi động cùng Windows</value>
+  </data>
+  <data name="StartWithWindowsHint" xml:space="preserve">
+    <value>Tự chạy âm thầm ở khay hệ thống khi bạn đăng nhập.</value>
+  </data>
+  <data name="WindowsStartupSettings" xml:space="preserve">
+    <value>Cài đặt khởi động Windows</value>
+  </data>
+  <data name="LowSpaceAlerts" xml:space="preserve">
+    <value>Báo khi ổ hệ thống sắp đầy</value>
+  </data>
+  <data name="LowSpaceAlertsHint" xml:space="preserve">
+    <value>Kiểm tra nhanh dung lượng trống. Tối đa một lần nhắc mỗi ngày.</value>
+  </data>
+  <data name="Below" xml:space="preserve">
+    <value>Dưới</value>
+  </data>
+  <data name="GbCheckEvery" xml:space="preserve">
+    <value>GB, kiểm tra mỗi</value>
+  </data>
+  <data name="LowSpaceThresholdName" xml:space="preserve">
+    <value>Ngưỡng cảnh báo dung lượng thấp (GB)</value>
+  </data>
+  <data name="CheckIntervalName" xml:space="preserve">
+    <value>Tần suất kiểm tra</value>
+  </data>
+  <data name="Minutes30" xml:space="preserve">
+    <value>30 phút</value>
+  </data>
+  <data name="Minutes60" xml:space="preserve">
+    <value>60 phút</value>
+  </data>
+  <data name="WeeklyCacheCheck" xml:space="preserve">
+    <value>Kiểm tra cache tích tụ hàng tuần</value>
+  </data>
+  <data name="WeeklyCacheHint" xml:space="preserve">
+    <value>Kiểm tra tệp tạm và cache ứng dụng khi máy rảnh và cắm nguồn. Chỉ nhắc khi có từ 1 GB trở lên. Bạn luôn tự xem và chọn mục cần xóa.</value>
+  </data>
+  <data name="PauseForDay" xml:space="preserve">
+    <value>Tạm dừng 1 ngày</value>
+  </data>
+  <data name="Resume" xml:space="preserve">
+    <value>Tiếp tục</value>
+  </data>
+  <data name="WindowsNotificationSettings" xml:space="preserve">
+    <value>Cài đặt thông báo Windows</value>
+  </data>
+  <data name="SaveSettings" xml:space="preserve">
+    <value>Lưu cài đặt</value>
+  </data>
+  <data name="IJustFreed" xml:space="preserve">
+    <value>Tôi vừa giải phóng</value>
+  </data>
+  <data name="ShareTagline" xml:space="preserve">
+    <value>Miễn phí · Không quảng cáo · Không cần tài khoản</value>
+  </data>
+  <data name="CatRecycle" xml:space="preserve">
+    <value>Thùng rác</value>
+  </data>
+  <data name="CatRecycleDesc" xml:space="preserve">
+    <value>Tệp bạn đã xóa nhưng vẫn chiếm chỗ cho đến khi dọn Thùng rác.</value>
+  </data>
+  <data name="CatTemp" xml:space="preserve">
+    <value>Tệp tạm</value>
+  </data>
+  <data name="CatTempDesc" xml:space="preserve">
+    <value>Tệp thừa do ứng dụng tạo ra khi chạy rồi quên dọn. Chỉ tính tệp cũ hơn 1 ngày.</value>
+  </data>
+  <data name="CatBrowser" xml:space="preserve">
+    <value>Cache trình duyệt</value>
+  </data>
+  <data name="CatBrowserDesc" xml:space="preserve">
+    <value>Bản lưu tạm của trang web. Không bị đăng xuất, web chỉ tải chậm hơn chút ở lần mở đầu.</value>
+  </data>
+  <data name="CatApps" xml:space="preserve">
+    <value>Cache ứng dụng</value>
+  </data>
+  <data name="CatAppsDesc" xml:space="preserve">
+    <value>Dữ liệu cache của Discord, VS Code, Slack và các ứng dụng khác. Chúng sẽ tự tạo lại khi cần.</value>
+  </data>
+  <data name="CatShaders" xml:space="preserve">
+    <value>Cache shader đồ họa</value>
+  </data>
+  <data name="CatShadersDesc" xml:space="preserve">
+    <value>Dữ liệu đồ họa game do GPU dựng sẵn. Dọn an toàn — game sẽ tự tạo lại, nhưng lần mở tiếp theo có thể hơi khựng nhẹ.</value>
+  </data>
+  <data name="CatCrash" xml:space="preserve">
+    <value>Báo cáo lỗi ứng dụng</value>
+  </data>
+  <data name="CatCrashDesc" xml:space="preserve">
+    <value>Báo cáo Windows lưu lại khi ứng dụng bị treo. Chỉ hữu ích cho lập trình viên.</value>
+  </data>
+  <data name="CatWindows" xml:space="preserve">
+    <value>Tệp thừa Windows Update</value>
+  </data>
+  <data name="CatWindowsDesc" xml:space="preserve">
+    <value>Tệp cập nhật Windows đã cài nhưng vẫn giữ dự phòng, cùng tệp tạm của Windows.</value>
+  </data>
+  <data name="CatInstallers" xml:space="preserve">
+    <value>Bộ cài cũ</value>
+  </data>
+  <data name="CatInstallersDesc" xml:space="preserve">
+    <value>Bộ cài trong Downloads có lẽ bạn đã cài xong. Chỉ hiện tệp cũ hơn 1 tuần.</value>
+  </data>
+  <data name="CatDownloads" xml:space="preserve">
+    <value>Tệp tải về lớn và cũ</value>
+  </data>
+  <data name="CatDownloadsDesc" xml:space="preserve">
+    <value>Tệp nặng trong Downloads hơn 1 tháng chưa mở: video cũ, ISO, zip.</value>
+  </data>
+  <data name="CatGames" xml:space="preserve">
+    <value>Game lâu chưa chơi</value>
+  </data>
+  <data name="CatGamesDesc" xml:space="preserve">
+    <value>Game Steam hơn 2 tháng chưa mở. Gỡ qua Steam, lúc nào cũng cài lại được.</value>
+  </data>
+  <data name="CatWinOld" xml:space="preserve">
+    <value>Phiên bản Windows cũ</value>
+  </data>
+  <data name="CatWinOldDesc" xml:space="preserve">
+    <value>Bản sao lưu Windows từ lần cập nhật lớn trước. Chỉ cần nếu bạn muốn quay lại bản cũ.</value>
+  </data>
+  <data name="UnknownCategory" xml:space="preserve">
+    <value>Danh mục không xác định</value>
+  </data>
+  <data name="ItemTempFolder" xml:space="preserve">
+    <value>Thư mục tạm của bạn</value>
+  </data>
+  <data name="ItemFirefox" xml:space="preserve">
+    <value>Firefox</value>
+  </data>
+  <data name="ItemOpera" xml:space="preserve">
+    <value>Opera</value>
+  </data>
+  <data name="ItemDiscord" xml:space="preserve">
+    <value>Discord</value>
+  </data>
+  <data name="ItemSlack" xml:space="preserve">
+    <value>Slack</value>
+  </data>
+  <data name="ItemTeamsClassic" xml:space="preserve">
+    <value>Microsoft Teams (classic)</value>
+  </data>
+  <data name="ItemVsCode" xml:space="preserve">
+    <value>VS Code</value>
+  </data>
+  <data name="ItemSteamBrowser" xml:space="preserve">
+    <value>Trình duyệt web của Steam</value>
+  </data>
+  <data name="ItemNpm" xml:space="preserve">
+    <value>npm cache</value>
+  </data>
+  <data name="ItemPip" xml:space="preserve">
+    <value>pip cache</value>
+  </data>
+  <data name="ItemYarn" xml:space="preserve">
+    <value>Yarn cache</value>
+  </data>
+  <data name="ItemNuget" xml:space="preserve">
+    <value>NuGet web cache</value>
+  </data>
+  <data name="ItemDirectX" xml:space="preserve">
+    <value>DirectX</value>
+  </data>
+  <data name="ItemNvidia" xml:space="preserve">
+    <value>NVIDIA</value>
+  </data>
+  <data name="ItemSteamGames" xml:space="preserve">
+    <value>Game Steam</value>
+  </data>
+  <data name="ItemAppCrashDumps" xml:space="preserve">
+    <value>Tệp dump lỗi ứng dụng</value>
+  </data>
+  <data name="ItemWindowsErrorReports" xml:space="preserve">
+    <value>Báo cáo lỗi Windows</value>
+  </data>
+  <data name="ItemDownloadedUpdates" xml:space="preserve">
+    <value>Bản cập nhật đã tải về</value>
+  </data>
+  <data name="ItemDeliveryOptimization" xml:space="preserve">
+    <value>Delivery Optimization</value>
+  </data>
+  <data name="ItemWindowsTemp" xml:space="preserve">
+    <value>Thư mục tạm của Windows</value>
+  </data>
+  <data name="ItemSystemCrashDumps" xml:space="preserve">
+    <value>Tệp dump lỗi hệ thống</value>
+  </data>
+  <data name="WindowsLocksNote" xml:space="preserve">
+    <value>Windows đang khóa các mục này. Khởi động lại Roomier với quyền admin để kiểm tra.</value>
+  </data>
+  <data name="RunningNote" xml:space="preserve">
+    <value>{0} đang chạy nên vài tệp bị khóa — hãy đóng lại để dọn sạch.</value>
+  </data>
+  <data name="CheckingStep" xml:space="preserve">
+    <value>Đang kiểm tra {0}…</value>
+  </data>
+  <data name="ScanProblem" xml:space="preserve">
+    <value>Quá trình quét gặp sự cố: </value>
+  </data>
+  <data name="PlusMore" xml:space="preserve">
+    <value>Thêm {0} đáng xem qua — phần này tùy bạn chọn.</value>
+  </data>
+  <data name="EverythingFound" xml:space="preserve">
+    <value>Đó là tất cả mục tìm thấy.</value>
+  </data>
+  <data name="CleanUpAmount" xml:space="preserve">
+    <value>Dọn {0}</value>
+  </data>
+  <data name="PickSomething" xml:space="preserve">
+    <value>Chọn mục cần dọn</value>
+  </data>
+  <data name="DeleteTheseForGood" xml:space="preserve">
+    <value>Xóa vĩnh viễn các mục này?</value>
+  </data>
+  <data name="PickedFiles" xml:space="preserve">
+    <value>Bạn đã chọn {0} {1}</value>
+  </data>
+  <data name="DeleteWarning" xml:space="preserve">
+    <value>Các tệp này sẽ bị xóa vĩnh viễn, không vào Thùng rác. Hãy chắc chắn bạn không còn cần nữa.</value>
+  </data>
+  <data name="DeletePermanently" xml:space="preserve">
+    <value>Xóa vĩnh viễn</value>
+  </data>
+  <data name="GettingStarted" xml:space="preserve">
+    <value>Đang bắt đầu…</value>
+  </data>
+  <data name="CleaningStopped" xml:space="preserve">
+    <value>Quá trình dọn đã dừng: </value>
+  </data>
+  <data name="CleaningCategory" xml:space="preserve">
+    <value>Đang dọn {0}…</value>
+  </data>
+  <data name="AdminButtonHint" xml:space="preserve">
+    <value>Nút này sẽ khởi động lại Roomier với quyền admin.</value>
+  </data>
+  <data name="NoAdminWorries" xml:space="preserve">
+    <value>Không sao đâu, Roomier vẫn hoạt động bình thường không cần quyền admin.</value>
+  </data>
+  <data name="LocalDisk" xml:space="preserve">
+    <value>Ổ đĩa cục bộ</value>
+  </data>
+  <data name="FreeOf" xml:space="preserve">
+    <value>trống / {0}</value>
+  </data>
+  <data name="AlmostFull" xml:space="preserve">
+    <value>Gần đầy</value>
+  </data>
+  <data name="GettingFull" xml:space="preserve">
+    <value>Sắp đầy</value>
+  </data>
+  <data name="LookingGood" xml:space="preserve">
+    <value>Còn thoáng</value>
+  </data>
+  <data name="Rescan" xml:space="preserve">
+    <value>Quét lại</value>
+  </data>
+  <data name="Scan" xml:space="preserve">
+    <value>Quét</value>
+  </data>
+  <data name="Starting" xml:space="preserve">
+    <value>Đang bắt đầu…</value>
+  </data>
+  <data name="CantMapDrive" xml:space="preserve">
+    <value>Không thể lập bản đồ ổ đĩa: </value>
+  </data>
+  <data name="DockerDisk" xml:space="preserve">
+    <value>Đĩa của Docker. Quản lý trong Docker.</value>
+  </data>
+  <data name="WslDisk" xml:space="preserve">
+    <value>Đĩa {0} (WSL)</value>
+  </data>
+  <data name="HyperVCheckpoint" xml:space="preserve">
+    <value>Điểm kiểm tra Hyper-V. Xóa trong Trình quản lý Hyper-V.</value>
+  </data>
+  <data name="LockedSystemFiles" xml:space="preserve">
+    <value>Tệp hệ thống bị khóa (không thể xem)</value>
+  </data>
+  <data name="ColumnName" xml:space="preserve">
+    <value>Tên</value>
+  </data>
+  <data name="ColumnSize" xml:space="preserve">
+    <value>Kích thước</value>
+  </data>
+  <data name="ColumnPercent" xml:space="preserve">
+    <value>% thư mục mẹ</value>
+  </data>
+  <data name="ColumnFiles" xml:space="preserve">
+    <value>Số tệp</value>
+  </data>
+  <data name="TabFolders" xml:space="preserve">
+    <value>Thư mục</value>
+  </data>
+  <data name="SmallerFiles" xml:space="preserve">
+    <value>Các tệp nhỏ ({0})</value>
+  </data>
+  <data name="DiskMap" xml:space="preserve">
+    <value>Bản đồ ổ đĩa</value>
+  </data>
+  <data name="DiskMapHint" xml:space="preserve">
+    <value>Nhấp đúp để vào thư mục hoặc mở tệp, Backspace để quay lên</value>
+  </data>
+  <data name="HighlightKind" xml:space="preserve">
+    <value>Chỉ hiện loại này</value>
+  </data>
+  <data name="MovedToBin" xml:space="preserve">
+    <value>Đã chuyển vào Thùng rác: {0}</value>
+  </data>
+  <data name="CantRecycle" xml:space="preserve">
+    <value>Không thể chuyển {0} vào Thùng rác. Có thể mục này đang được sử dụng.</value>
+  </data>
+  <data name="KindVideo" xml:space="preserve">
+    <value>Video</value>
+  </data>
+  <data name="KindImage" xml:space="preserve">
+    <value>Hình ảnh</value>
+  </data>
+  <data name="KindAudio" xml:space="preserve">
+    <value>Âm thanh</value>
+  </data>
+  <data name="KindArchive" xml:space="preserve">
+    <value>Tệp nén</value>
+  </data>
+  <data name="KindApp" xml:space="preserve">
+    <value>Chương trình</value>
+  </data>
+  <data name="KindDocument" xml:space="preserve">
+    <value>Tài liệu</value>
+  </data>
+  <data name="KindCode" xml:space="preserve">
+    <value>Mã nguồn</value>
+  </data>
+  <data name="KindData" xml:space="preserve">
+    <value>Dữ liệu</value>
+  </data>
+  <data name="KindOther" xml:space="preserve">
+    <value>Khác</value>
+  </data>
+  <data name="Today" xml:space="preserve">
+    <value>hôm nay</value>
+  </data>
+  <data name="Yesterday" xml:space="preserve">
+    <value>hôm qua</value>
+  </data>
+  <data name="YearAgo" xml:space="preserve">
+    <value>1 năm trước</value>
+  </data>
+  <data name="DownloadedAgo" xml:space="preserve">
+    <value>Tải về {0}</value>
+  </data>
+  <data name="UntouchedFor" xml:space="preserve">
+    <value>Chưa đụng tới từ {0}</value>
+  </data>
+  <data name="LastPlayed" xml:space="preserve">
+    <value>Chơi lần cuối {0}</value>
+  </data>
+  <data name="NeverPlayed" xml:space="preserve">
+    <value>Chưa từng chơi</value>
+  </data>
+  <data name="ItemsCountOne" xml:space="preserve">
+    <value>mục</value>
+  </data>
+  <data name="ItemsCountFew" xml:space="preserve">
+    <value>mục</value>
+  </data>
+  <data name="ItemsCountMany" xml:space="preserve">
+    <value>mục</value>
+  </data>
+  <data name="FilesCountOne" xml:space="preserve">
+    <value>tệp</value>
+  </data>
+  <data name="FilesCountFew" xml:space="preserve">
+    <value>tệp</value>
+  </data>
+  <data name="FilesCountMany" xml:space="preserve">
+    <value>tệp</value>
+  </data>
+  <data name="AllDone" xml:space="preserve">
+    <value>Hoàn tất</value>
+  </data>
+  <data name="CantReadSettings" xml:space="preserve">
+    <value>Không đọc được cài đặt đã lưu. Kiểm tra nền sẽ tắt cho đến khi bạn lưu lại.</value>
+  </data>
+  <data name="CantReadStartup" xml:space="preserve">
+    <value>Không đọc được cài đặt khởi động: </value>
+  </data>
+  <data name="WindowsManagesStartup" xml:space="preserve">
+    <value>Windows đang quản lý tự khởi động của ứng dụng này. Hãy đổi trong cài đặt Windows trước.</value>
+  </data>
+  <data name="RemindersPausedUntil" xml:space="preserve">
+    <value>Đã tạm dừng nhắc nhở đến {0}.</value>
+  </data>
+  <data name="RemindersFollowWindows" xml:space="preserve">
+    <value>Lời nhắc tuân theo cài đặt thông báo của Windows.</value>
+  </data>
+  <data name="ThresholdRange" xml:space="preserve">
+    <value>Hãy chọn ngưỡng dung lượng trống từ 1 đến 500 GB.</value>
+  </data>
+  <data name="WindowsDeniedStartup" xml:space="preserve">
+    <value>Windows không cho phép thay đổi cài đặt khởi động.</value>
+  </data>
+  <data name="CantSaveSettings" xml:space="preserve">
+    <value>Không lưu được cài đặt: </value>
+  </data>
+  <data name="NotificationsUnavailable" xml:space="preserve">
+    <value>Thông báo Windows hiện không khả dụng: </value>
+  </data>
+  <data name="CantSendNotification" xml:space="preserve">
+    <value>Không gửi được thông báo Windows: </value>
+  </data>
+  <data name="NotificationReview" xml:space="preserve">
+    <value>Xem ngay</value>
+  </data>
+  <data name="NotificationTomorrow" xml:space="preserve">
+    <value>Để ngày mai</value>
+  </data>
+  <data name="NotificationTurnOff" xml:space="preserve">
+    <value>Tắt</value>
+  </data>
+  <data name="WeeklyTitle" xml:space="preserve">
+    <value>Roomier tìm thấy {0} có thể dọn</value>
+  </data>
+  <data name="WeeklyBody" xml:space="preserve">
+    <value>Tệp tạm và cache ứng dụng đã tích tụ khá nhiều. Hãy xem qua khi bạn rảnh.</value>
+  </data>
+  <data name="BackgroundCheckFailed" xml:space="preserve">
+    <value>Kiểm tra nền Roomier: </value>
+  </data>
+  <data name="StartupDisabledByWindows" xml:space="preserve">
+    <value>Windows đã tắt tự khởi động cho Roomier. Bạn có thể bật lại trong Startup apps của Windows.</value>
+  </data>
+  <data name="CantFindExecutable" xml:space="preserve">
+    <value>Không tìm thấy tệp thực thi của Roomier.</value>
+  </data>
+  <data name="RunExecutable" xml:space="preserve">
+    <value>Hãy chạy tệp thực thi Roomier để bật tự khởi động.</value>
+  </data>
+  <data name="MoveToShorterPath" xml:space="preserve">
+    <value>Hãy di chuyển Roomier sang thư mục có đường dẫn ngắn hơn trước khi bật tự khởi động.</value>
+  </data>
+  <data name="OrganizationControls" xml:space="preserve">
+    <value>Tổ chức của bạn đang quản lý cài đặt khởi động này.</value>
+  </data>
+  <data name="SnagTitle" xml:space="preserve">
+    <value>Roomier gặp trục trặc</value>
+  </data>
+  <data name="AlreadyOpening" xml:space="preserve">
+    <value>Roomier đang được mở. Hãy thử lại sau giây lát.</value>
+  </data>
+  <data name="OnMyPc" xml:space="preserve">
+    <value>trên máy tính</value>
+  </data>
+  <data name="OnMyDrive" xml:space="preserve">
+    <value>trên ổ {0}</value>
+  </data>
+  <data name="CantMakeImage" xml:space="preserve">
+    <value>Không tạo được ảnh: </value>
+  </data>
+  <data name="ScanReportTitle" xml:space="preserve">
+    <value>Báo cáo quét Roomier</value>
+  </data>
+  <data name="AndWord" xml:space="preserve">
+    <value>và</value>
+  </data>
+  <data name="InUseSkippedMessage" xml:space="preserve">
+    <value>{0} đang được ứng dụng khác sử dụng nên đã bỏ qua. Hãy đóng chúng rồi quét lại để dọn nốt.</value>
+  </data>
+  <data name="FreeBytes" xml:space="preserve">
+    <value>{0} trống</value>
+  </data>
+  <data name="UsedAmount" xml:space="preserve">
+    <value>Đã dùng {0}</value>
+  </data>
+  <data name="DriveNowFree" xml:space="preserve">
+    <value>Ổ {0} của bạn hiện còn {1} trống.</value>
+  </data>
+  <data name="MoreItems" xml:space="preserve">
+    <value>+ Hiện thêm {0} mục (đã gồm khi đánh dấu)</value>
+  </data>
+  <data name="ShowFewerItems" xml:space="preserve">
+    <value>Thu gọn</value>
+  </data>
+  <data name="AppVersion" xml:space="preserve">
+    <value>Roomier {0}</value>
+  </data>
+  <data name="StartupCheckHint" xml:space="preserve">
+    <value> Hãy kiểm tra mục Startup apps trong Windows để xác nhận trạng thái hiện tại.</value>
+  </data>
+  <data name="LowSpaceTitle" xml:space="preserve">
+    <value>Ổ {0} của bạn sắp đầy</value>
+  </data>
+  <data name="LowSpaceBody" xml:space="preserve">
+    <value>Chỉ còn {0}. Mở Roomier để xem bạn có thể dọn gì nhé.</value>
+  </data>
+  <data name="CopiedToast" xml:space="preserve">
+    <value>Đã sao chép! Dán ở đâu cũng được, ảnh cũng đã lưu vào Pictures\Roomier.</value>
+  </data>
+  <data name="AgoDays" xml:space="preserve">
+    <value>{0} ngày trước</value>
+  </data>
+  <data name="AgoWeeks" xml:space="preserve">
+    <value>{0} tuần trước</value>
+  </data>
+  <data name="AgoMonths" xml:space="preserve">
+    <value>{0} tháng trước</value>
+  </data>
+  <data name="AgoYears" xml:space="preserve">
+    <value>{0} năm trước</value>
+  </data>
+  <data name="DriveLabel" xml:space="preserve">
+    <value>Ổ đĩa {0}</value>
+  </data>
+  <data name="PercentFull" xml:space="preserve">
+    <value>Đã dùng {0}%</value>
+  </data>
+  <data name="TrayOpen" xml:space="preserve">
+    <value>Mở Roomier</value>
+  </data>
+  <data name="TrayScanNow" xml:space="preserve">
+    <value>Quét ngay</value>
+  </data>
+  <data name="TrayPauseReminders" xml:space="preserve">
+    <value>Tạm dừng nhắc đến ngày mai</value>
+  </data>
+  <data name="TrayResumeReminders" xml:space="preserve">
+    <value>Bật lại lời nhắc</value>
+  </data>
+  <data name="TraySettings" xml:space="preserve">
+    <value>Cài đặt</value>
+  </data>
+  <data name="TrayQuit" xml:space="preserve">
+    <value>Thoát Roomier</value>
+  </data>
+  <data name="DemoSettingsNote" xml:space="preserve">
+    <value>Cài đặt chế độ demo chỉ là tạm thời. Tự khởi động và thông báo Windows đang tắt.</value>
+  </data>
+  <data name="OpenNormallyToChange" xml:space="preserve">
+    <value>Hãy mở Roomier ở chế độ thường để đổi cài đặt nền và tự khởi động.</value>
+  </data>
+  <data name="CantSaveReminders" xml:space="preserve">
+    <value>Không lưu được cài đặt nhắc nhở: </value>
+  </data>
+  <data name="FinishBeforeClosing" xml:space="preserve">
+    <value>Hãy đợi dọn xong trước khi đóng Roomier.</value>
+  </data>
+  <data name="FinishBeforeQuitting" xml:space="preserve">
+    <value>Hãy đợi dọn xong trước khi thoát Roomier.</value>
+  </data>
+  <data name="StartupNeedsExe" xml:space="preserve">
+    <value>Hãy chạy tệp thực thi Roomier để bật tự khởi động.</value>
+  </data>
+  <data name="AgoYearsOne" xml:space="preserve">
+    <value>{0} năm trước</value>
+  </data>
+  <data name="AgoYearsFew" xml:space="preserve">
+    <value>{0} năm trước</value>
+  </data>
+  <data name="StepShaders" xml:space="preserve">
+    <value>Cache shader</value>
+  </data>
+  <data name="StepWindows" xml:space="preserve">
+    <value>Windows Update</value>
+  </data>
+  <data name="StepDownloads" xml:space="preserve">
+    <value>Tệp tải về lớn</value>
+  </data>
+  <data name="StepGames" xml:space="preserve">
+    <value>Game lâu chưa chơi</value>
+  </data>
+  <data name="StepWinOld" xml:space="preserve">
+    <value>Windows cũ</value>
+  </data>
+  <data name="AgoDaysOne" xml:space="preserve">
+    <value>{0} ngày trước</value>
+  </data>
+  <data name="AgoDaysFew" xml:space="preserve">
+    <value>{0} ngày trước</value>
+  </data>
+  <data name="RecycleDownloads" xml:space="preserve">
+    <value>Chuyển tệp từ Downloads vào Thùng rác</value>
+  </data>
+  <data name="RecycleDownloadsHint" xml:space="preserve">
+    <value>Bộ cài cũ và tệp tải về lớn sẽ vào Thùng rác để bạn có thể khôi phục; dung lượng chỉ trống khi dọn Thùng rác. Cache luôn xóa hẳn vì ứng dụng tự tạo lại.</value>
+  </data>
+  <data name="PickedFromDownloads" xml:space="preserve">
+    <value>Bạn đã chọn {0} {1} từ Downloads ({2}). </value>
+  </data>
+  <data name="PickedToDelete" xml:space="preserve">
+    <value>Bạn đã chọn {0} {1} để xóa ({2}). </value>
+  </data>
+  <data name="MoveToBinTitle" xml:space="preserve">
+    <value>Chuyển các mục này vào Thùng rác?</value>
+  </data>
+  <data name="MoveToBinWarning" xml:space="preserve">
+    <value>Bạn có thể khôi phục từ Thùng rác nếu đổi ý. Dung lượng chỉ trống khi bạn dọn Thùng rác.</value>
+  </data>
+  <data name="MoveToBin" xml:space="preserve">
+    <value>Chuyển vào Thùng rác</value>
+  </data>
+  <data name="RecycledMessage" xml:space="preserve">
+    <value>Đã chuyển {0} vào Thùng rác. Khi chắc không cần nữa, hãy dọn Thùng rác để lấy lại chỗ trống.</value>
+  </data>
+  <data name="StepHibernation" xml:space="preserve">
+    <value>Tệp ngủ đông</value>
+  </data>
+  <data name="CatHibernation" xml:space="preserve">
+    <value>Tệp ngủ đông</value>
+  </data>
+  <data name="CatHibernationDesc" xml:space="preserve">
+    <value>Tệp ẩn nặng tương đương RAM mà Windows dùng cho ngủ đông và Fast Startup. Nếu không dùng ngủ đông, tắt đi sẽ lấy lại được chỗ này.</value>
+  </data>
+  <data name="TurnOffHibernation" xml:space="preserve">
+    <value>Tắt chế độ ngủ đông</value>
+  </data>
+  <data name="HibernationHint" xml:space="preserve">
+    <value>Cần quyền admin một lần. Fast Startup cũng sẽ tắt. Bạn có thể bật lại trong Cài đặt.</value>
+  </data>
+  <data name="HibernationConfirmTitle" xml:space="preserve">
+    <value>Tắt chế độ ngủ đông?</value>
+  </data>
+  <data name="HibernationConfirmBody" xml:space="preserve">
+    <value>Windows sẽ xóa tệp ngủ đông để giải phóng {0}. Ngủ đông và Fast Startup sẽ tạm tắt đến khi bạn bật lại trong Cài đặt Roomier. Mọi thứ khác giữ nguyên.</value>
+  </data>
+  <data name="HibernationOff" xml:space="preserve">
+    <value>Đã tắt chế độ ngủ đông và giải phóng {0}. Bạn có thể bật lại trong Cài đặt.</value>
+  </data>
+  <data name="HibernationUnchanged" xml:space="preserve">
+    <value>Chế độ ngủ đông không thay đổi.</value>
+  </data>
+  <data name="SettingsHibernation" xml:space="preserve">
+    <value>Chế độ ngủ đông đang tắt</value>
+  </data>
+  <data name="HibernationIsOffHint" xml:space="preserve">
+    <value>Ngủ đông và Fast Startup hiện không khả dụng. Bật lại sẽ chiếm khoảng dung lượng tương đương RAM của máy.</value>
+  </data>
+  <data name="TurnOnHibernation" xml:space="preserve">
+    <value>Bật lại chế độ ngủ đông</value>
+  </data>
+  <data name="HibernationOnAgain" xml:space="preserve">
+    <value>Đã bật lại chế độ ngủ đông.</value>
+  </data>
+  <data name="StepLeftovers" xml:space="preserve">
+    <value>Thư mục thừa ứng dụng đã gỡ</value>
+  </data>
+  <data name="CatLeftovers" xml:space="preserve">
+    <value>Thư mục thừa từ ứng dụng đã gỡ</value>
+  </data>
+  <data name="CatLeftoversDesc" xml:space="preserve">
+    <value>Thư mục trong AppData không thuộc ứng dụng nào đang cài và hơn 3 tháng không đổi. Hãy xem kỹ vì vài ứng dụng cố tình giữ lại tệp lưu hoặc cài đặt.</value>
+  </data>
+  <data name="LeftoverDetail" xml:space="preserve">
+    <value>Trong {0} · không đổi từ {1}</value>
+  </data>
+  <data name="CopyPath" xml:space="preserve">
+    <value>Sao chép đường dẫn</value>
+  </data>
+  <data name="PathCopied" xml:space="preserve">
+    <value>Đã sao chép đường dẫn</value>
+  </data>
+  <data name="OpenThisFolder" xml:space="preserve">
+    <value>Mở thư mục này trong File Explorer</value>
+  </data>
+  <data name="CopyThisPath" xml:space="preserve">
+    <value>Sao chép đường dẫn thư mục này</value>
+  </data>
+  <data name="ExportReport" xml:space="preserve">
+    <value>Xuất báo cáo</value>
+  </data>
+  <data name="ExportReportHint" xml:space="preserve">
+    <value>Lưu tệp văn bản liệt kê thư mục và tệp lớn nhất kèm đường dẫn đầy đủ</value>
+  </data>
+  <data name="ReportSaved" xml:space="preserve">
+    <value>Đã lưu báo cáo</value>
+  </data>
+  <data name="CantSaveReport" xml:space="preserve">
+    <value>Không lưu được báo cáo: </value>
+  </data>
+  <data name="ReportTitle" xml:space="preserve">
+    <value>Báo cáo dung lượng Roomier</value>
+  </data>
+  <data name="ReportFolders" xml:space="preserve">
+    <value>Thư mục lớn nhất</value>
+  </data>
+  <data name="ReportFiles" xml:space="preserve">
+    <value>Tệp lớn nhất</value>
+  </data>
+  <data name="LifetimeFreed" xml:space="preserve">
+    <value>Roomier đã giải phóng {0} trên máy này.</value>
+  </data>
+  <data name="UpdateAvailable" xml:space="preserve">
+    <value>Đã có Roomier {0}. Tải phiên bản mới</value>
+  </data>
+  <data name="CheckForUpdates" xml:space="preserve">
+    <value>Báo cho tôi khi có phiên bản mới</value>
+  </data>
+  <data name="CheckForUpdatesHint" xml:space="preserve">
+    <value>Khi mở, Roomier hỏi GitHub số phiên bản mới nhất. Không tải hay cài đặt gì, và không gửi thông tin nào về máy của bạn.</value>
+  </data>
+  <data name="TabDeepClean" xml:space="preserve">
+    <value>Dọn sâu</value>
+  </data>
+  <data name="DeepApply" xml:space="preserve">
+    <value>Áp dụng</value>
+  </data>
+  <data name="DeepSelected" xml:space="preserve">
+    <value>Đã chọn: {0} · {1}</value>
+  </data>
+  <data name="DeepMeasuring" xml:space="preserve">
+    <value>Đang tính dung lượng…</value>
+  </data>
+  <data name="DeepCleaning" xml:space="preserve">
+    <value>Đang dọn…</value>
+  </data>
+  <data name="DeepAlreadyClean" xml:space="preserve">
+    <value>Đã sạch</value>
+  </data>
+  <data name="DeepSizeUnknown" xml:space="preserve">
+    <value>Cần quyền admin</value>
+  </data>
+  <data name="DeepNeedsAdmin" xml:space="preserve">
+    <value>Windows sẽ hỏi quyền quản trị</value>
+  </data>
+  <data name="DeepConfirmTitle" xml:space="preserve">
+    <value>Dọn các mục đã chọn?</value>
+  </data>
+  <data name="DeepConfirmBody" xml:space="preserve">
+    <value>Không thể hoàn tác. Các tệp đang dùng sẽ được bỏ qua.</value>
+  </data>
+  <data name="DeepConfirmAdmin" xml:space="preserve">
+    <value>Windows sẽ hỏi quyền quản trị cho một số mục.</value>
+  </data>
+  <data name="DeepDone" xml:space="preserve">
+    <value>Xong, đã giải phóng {0}.</value>
+  </data>
+  <data name="DeepDeclined" xml:space="preserve">
+    <value>Đã bỏ qua các mục cần quyền quản trị.</value>
+  </data>
+  <data name="DeepGroupCaches" xml:space="preserve">
+    <value>Bộ nhớ đệm ứng dụng</value>
+  </data>
+  <data name="DeepGroupCachesHint" xml:space="preserve">
+    <value>Tự tạo lại. Hãy đóng ứng dụng trước để dọn được nhiều hơn.</value>
+  </data>
+  <data name="DeepGroupWindows" xml:space="preserve">
+    <value>Windows</value>
+  </data>
+  <data name="DeepGroupWindowsHint" xml:space="preserve">
+    <value>Tệp tạm và nhật ký chỉ quản trị viên mới dọn được.</value>
+  </data>
+  <data name="DeepGroupHistory" xml:space="preserve">
+    <value>Lịch sử hoạt động</value>
+  </data>
+  <data name="DeepGroupHistoryHint" xml:space="preserve">
+    <value>Hầu như không giải phóng dung lượng, chủ yếu vì quyền riêng tư.</value>
+  </data>
+  <data name="DeepTemp" xml:space="preserve">
+    <value>Tệp tạm</value>
+  </data>
+  <data name="DeepTempDesc" xml:space="preserve">
+    <value>Thư mục Temp của bạn. Giữ lại tệp mới hơn một ngày.</value>
+  </data>
+  <data name="DeepBrowsers" xml:space="preserve">
+    <value>Bộ nhớ đệm trình duyệt</value>
+  </data>
+  <data name="DeepBrowsersDesc" xml:space="preserve">
+    <value>Chrome, Edge, Brave, Vivaldi, Yandex, Opera, Firefox và các trình duyệt khác. Giữ mật khẩu, cookie và lịch sử.</value>
+  </data>
+  <data name="DeepShaders" xml:space="preserve">
+    <value>Bộ nhớ đệm shader</value>
+  </data>
+  <data name="DeepShadersDesc" xml:space="preserve">
+    <value>DirectX, NVIDIA và AMD. Trò chơi có thể giật hoặc tải lâu hơn ở lần đầu.</value>
+  </data>
+  <data name="DeepSteam" xml:space="preserve">
+    <value>Bộ nhớ đệm và nhật ký Steam</value>
+  </data>
+  <data name="DeepSteamDesc" xml:space="preserve">
+    <value>Ảnh bìa, ảnh đại diện, bộ nhớ đệm web, nhật ký và tệp lỗi. Không đụng đến trò chơi và bản lưu.</value>
+  </data>
+  <data name="DeepApps" xml:space="preserve">
+    <value>Discord và Origin</value>
+  </data>
+  <data name="DeepAppsDesc" xml:space="preserve">
+    <value>Hình ảnh và trang đã lưu đệm. Bạn vẫn đăng nhập.</value>
+  </data>
+  <data name="DeepInternet" xml:space="preserve">
+    <value>Bộ nhớ đệm internet của Windows</value>
+  </data>
+  <data name="DeepInternetDesc" xml:space="preserve">
+    <value>Tệp web do ứng dụng Windows lưu và danh sách chứng chỉ đã tải.</value>
+  </data>
+  <data name="DeepThumbnails" xml:space="preserve">
+    <value>Hình thu nhỏ và biểu tượng</value>
+  </data>
+  <data name="DeepThumbnailsDesc" xml:space="preserve">
+    <value>File Explorer sẽ tạo lại nên ban đầu thư mục ảnh mở chậm hơn.</value>
+  </data>
+  <data name="DeepAppLogs" xml:space="preserve">
+    <value>Nhật ký ứng dụng</value>
+  </data>
+  <data name="DeepAppLogsDesc" xml:space="preserve">
+    <value>Nhật ký .NET, dấu vết và báo cáo lỗi.</value>
+  </data>
+  <data name="DeepWindowsTemp" xml:space="preserve">
+    <value>Thư mục tạm của Windows</value>
+  </data>
+  <data name="DeepWindowsTempDesc" xml:space="preserve">
+    <value>C:\Windows\Temp. Giữ lại tệp mới hơn một ngày.</value>
+  </data>
+  <data name="DeepUpdates" xml:space="preserve">
+    <value>Bản cập nhật đã tải</value>
+  </data>
+  <data name="DeepUpdatesDesc" xml:space="preserve">
+    <value>Windows Update sẽ tải lại những gì còn cần.</value>
+  </data>
+  <data name="DeepDelivery" xml:space="preserve">
+    <value>Tối ưu hóa phân phối</value>
+  </data>
+  <data name="DeepDeliveryDesc" xml:space="preserve">
+    <value>Tệp cập nhật giữ lại để chia sẻ với PC khác và nhật ký.</value>
+  </data>
+  <data name="DeepWindowsLogs" xml:space="preserve">
+    <value>Tệp nhật ký Windows</value>
+  </data>
+  <data name="DeepWindowsLogsDesc" xml:space="preserve">
+    <value>Nhật ký cài đặt, cập nhật và thành phần. Chỉ hữu ích khi tìm lỗi.</value>
+  </data>
+  <data name="DeepDumps" xml:space="preserve">
+    <value>Tệp kết xuất lỗi hệ thống</value>
+  </data>
+  <data name="DeepDumpsDesc" xml:space="preserve">
+    <value>Đừng chọn nếu bạn đang tìm nguyên nhân màn hình xanh.</value>
+  </data>
+  <data name="DeepDrivers" xml:space="preserve">
+    <value>Tệp cài driver còn lại</value>
+  </data>
+  <data name="DeepDriversDesc" xml:space="preserve">
+    <value>Tệp giải nén trong C:\AMD, C:\NVIDIA và C:\Intel. Không đụng đến driver đã cài.</value>
+  </data>
+  <data name="DeepPrefetch" xml:space="preserve">
+    <value>Prefetch</value>
+  </data>
+  <data name="DeepPrefetchDesc" xml:space="preserve">
+    <value>Thường nên giữ: ứng dụng mở chậm hơn cho đến khi Windows tạo lại.</value>
+  </data>
+  <data name="DeepEventLogs" xml:space="preserve">
+    <value>Nhật ký sự kiện</value>
+  </data>
+  <data name="DeepEventLogsDesc" xml:space="preserve">
+    <value>Application, System và PowerShell. Sau đó không thể xem lại lỗi cũ. Giữ nhật ký Security.</value>
+  </data>
+  <data name="DeepRecent" xml:space="preserve">
+    <value>Tệp gần đây</value>
+  </data>
+  <data name="DeepRecentDesc" xml:space="preserve">
+    <value>Danh sách tệp mở gần đây. Giữ nguyên tệp và mục đã ghim.</value>
+  </data>
+  <data name="DeepRunSearch" xml:space="preserve">
+    <value>Lịch sử Run và tìm kiếm</value>
+  </data>
+  <data name="DeepRunSearchDesc" xml:space="preserve">
+    <value>Lệnh đã gõ trong Win+R và nội dung tìm trong File Explorer.</value>
+  </data>
+  <data name="DeepAppUsage" xml:space="preserve">
+    <value>Lịch sử mở ứng dụng</value>
+  </data>
+  <data name="DeepAppUsageDesc" xml:space="preserve">
+    <value>Số lần mở, tên ứng dụng đã lưu và bản ghi tương thích. Đặt lại ứng dụng hay dùng trong Start.</value>
+  </data>
+  <data name="DeepDoneNoSpace" xml:space="preserve">
+    <value>Xong.</value>
+  </data>
+  <data name="DeepTiles" xml:space="preserve">
+    <value>Bộ nhớ đệm ô động</value>
+  </data>
+  <data name="DeepTilesDesc" xml:space="preserve">
+    <value>Dành cho Start của Windows 10. Các ô được tạo lại sau khi đăng nhập lại.</value>
+  </data>
+  <data name="DeepDiagnostics" xml:space="preserve">
+    <value>Tệp chẩn đoán</value>
+  </data>
+  <data name="DeepDiagnosticsDesc" xml:space="preserve">
+    <value>Nhật ký cài đặt Windows và dấu vết đã ghi (.etl). Chỉ hữu ích khi tìm lỗi.</value>
+  </data>
+  <data name="DeepWindowsSetup" xml:space="preserve">
+    <value>Tệp cài đặt Windows còn lại</value>
+  </data>
+  <data name="DeepWindowsSetupDesc" xml:space="preserve">
+    <value>Đừng chọn khi đang nâng cấp hoặc nếu bạn có thể muốn quay lại phiên bản Windows trước.</value>
+  </data>
+  <data name="TabFastSearch" xml:space="preserve">
+    <value>Tìm nhanh</value>
+  </data>
+  <data name="SearchPlaceholder" xml:space="preserve">
+    <value>Tìm tệp và thư mục</value>
+  </data>
+  <data name="SearchRegex" xml:space="preserve">
+    <value>RegEx</value>
+  </data>
+  <data name="SearchRegexHint" xml:space="preserve">
+    <value>Xem nội dung là biểu thức chính quy</value>
+  </data>
+  <data name="SearchMatchPath" xml:space="preserve">
+    <value>Khớp đường dẫn</value>
+  </data>
+  <data name="SearchMatchPathHint" xml:space="preserve">
+    <value>Tìm trong cả đường dẫn, không chỉ tên</value>
+  </data>
+  <data name="SearchMatchCase" xml:space="preserve">
+    <value>Phân biệt hoa thường</value>
+  </data>
+  <data name="SearchMatchCaseHint" xml:space="preserve">
+    <value>Phân biệt chữ hoa và chữ thường</value>
+  </data>
+  <data name="ColumnPath" xml:space="preserve">
+    <value>Đường dẫn</value>
+  </data>
+  <data name="ColumnModified" xml:space="preserve">
+    <value>Ngày sửa đổi</value>
+  </data>
+  <data name="SearchOpen" xml:space="preserve">
+    <value>Mở tệp</value>
+  </data>
+  <data name="SearchOpenFolder" xml:space="preserve">
+    <value>Mở thư mục trong File Explorer</value>
+  </data>
+  <data name="SearchFolderWarning" xml:space="preserve">
+    <value>Đây là thư mục. Mọi thứ bên trong cũng sẽ được chuyển.</value>
+  </data>
+  <data name="SearchFound" xml:space="preserve">
+    <value>Tìm thấy: {0}</value>
+  </data>
+  <data name="SearchFoundMany" xml:space="preserve">
+    <value>Tìm thấy: {0}. Hiện {1} mục đầu.</value>
+  </data>
+  <data name="SearchNothing" xml:space="preserve">
+    <value>Không tìm thấy gì</value>
+  </data>
+  <data name="SearchNotInstalled" xml:space="preserve">
+    <value>Chưa cài Everything</value>
+  </data>
+  <data name="SearchNotInstalledHint" xml:space="preserve">
+    <value>Tìm nhanh dùng Everything, ứng dụng miễn phí của voidtools giúp tìm tệp tức thì. Hãy cài đặt rồi thử lại.</value>
+  </data>
+  <data name="SearchNotRunning" xml:space="preserve">
+    <value>Everything chưa chạy</value>
+  </data>
+  <data name="SearchNotRunningHint" xml:space="preserve">
+    <value>Tìm nhanh cần ứng dụng này chạy nền. Hãy mở nó và việc tìm kiếm sẽ tự tiếp tục.</value>
+  </data>
+  <data name="SearchNotResponding" xml:space="preserve">
+    <value>Everything không phản hồi</value>
+  </data>
+  <data name="SearchNotRespondingHint" xml:space="preserve">
+    <value>Có thể nó đang lập chỉ mục ổ đĩa hoặc bận tìm kiếm lớn. Kết quả sẽ hiện khi xong.</value>
+  </data>
+  <data name="SearchStart" xml:space="preserve">
+    <value>Mở Everything</value>
+  </data>
+  <data name="SearchDownload" xml:space="preserve">
+    <value>Tải Everything</value>
+  </data>
+  <data name="SearchRetry" xml:space="preserve">
+    <value>Thử lại</value>
+  </data>
+  <data name="SearchLive" xml:space="preserve">
+    <value>Cập nhật trực tiếp</value>
+  </data>
+  <data name="SearchHideFuture" xml:space="preserve">
+    <value>Ẩn ngày tương lai</value>
+  </data>
+  <data name="SearchHideFutureHint" xml:space="preserve">
+    <value>Ẩn các tệp có ngày sai, như 2080 hoặc 2147, để tệp mới nhất ở trên cùng</value>
+  </data>
+  <data name="TabTools" xml:space="preserve">
+    <value>Tools</value>
+  </data>
+  <data name="ToolFind" xml:space="preserve">
+    <value>Find</value>
+  </data>
+  <data name="ToolStop" xml:space="preserve">
+    <value>Stop</value>
+  </data>
+  <data name="ToolRefresh" xml:space="preserve">
+    <value>Refresh</value>
+  </data>
+  <data name="ToolWorking" xml:space="preserve">
+    <value>Working…</value>
+  </data>
+  <data name="ToolStopped" xml:space="preserve">
+    <value>Stopped</value>
+  </data>
+  <data name="ToolNothing" xml:space="preserve">
+    <value>Nothing found</value>
+  </data>
+  <data name="ToolNoFolder" xml:space="preserve">
+    <value>That folder doesn't exist</value>
+  </data>
+  <data name="ToolPickFolder" xml:space="preserve">
+    <value>Choose a folder</value>
+  </data>
+  <data name="ToolPickFile" xml:space="preserve">
+    <value>Choose a file</value>
+  </data>
+  <data name="ToolTickAll" xml:space="preserve">
+    <value>Tick all extra copies</value>
+  </data>
+  <data name="ToolRemoved" xml:space="preserve">
+    <value>Removed: {0} · {1}.</value>
+  </data>
+  <data name="ToolNotRemoved" xml:space="preserve">
+    <value>Skipped: {0}, in use or changed.</value>
+  </data>
+  <data name="ToolDuplicates" xml:space="preserve">
+    <value>Duplicate files</value>
+  </data>
+  <data name="ToolDuplicatesHint" xml:space="preserve">
+    <value>Finds files with exactly the same content. One copy always stays. Program and project folders are skipped.</value>
+  </data>
+  <data name="DupByContent" xml:space="preserve">
+    <value>All duplicates from 1 MB</value>
+  </data>
+  <data name="DupByName" xml:space="preserve">
+    <value>Copies like (1), (2)</value>
+  </data>
+  <data name="DupCompared" xml:space="preserve">
+    <value>{0} compared</value>
+  </data>
+  <data name="DupExtra" xml:space="preserve">
+    <value>{0} extra</value>
+  </data>
+  <data name="DupKeepOne" xml:space="preserve">
+    <value>One copy has to stay</value>
+  </data>
+  <data name="ToolDownloads" xml:space="preserve">
+    <value>Downloads</value>
+  </data>
+  <data name="ToolDownloadsHint" xml:space="preserve">
+    <value>What's lying in Downloads, by type or by age. Telegram's downloads are listed file by file.</value>
+  </data>
+  <data name="DownByType" xml:space="preserve">
+    <value>By type</value>
+  </data>
+  <data name="DownByAge" xml:space="preserve">
+    <value>By age</value>
+  </data>
+  <data name="DownWeek" xml:space="preserve">
+    <value>This week</value>
+  </data>
+  <data name="DownMonth" xml:space="preserve">
+    <value>This month</value>
+  </data>
+  <data name="DownHalfYear" xml:space="preserve">
+    <value>Up to half a year</value>
+  </data>
+  <data name="DownOlder" xml:space="preserve">
+    <value>Older</value>
+  </data>
+  <data name="ToolDev" xml:space="preserve">
+    <value>Developer caches</value>
+  </data>
+  <data name="ToolDevHint" xml:space="preserve">
+    <value>Shared tool caches, and build folders of the projects in the folder below. Tools download or build them again.</value>
+  </data>
+  <data name="DevShared" xml:space="preserve">
+    <value>Shared caches</value>
+  </data>
+  <data name="DevProjects" xml:space="preserve">
+    <value>Build folders in projects</value>
+  </data>
+  <data name="DevModels" xml:space="preserve">
+    <value>AI models: downloaded again only when you ask</value>
+  </data>
+  <data name="DevTouched" xml:space="preserve">
+    <value>project changed {0}</value>
+  </data>
+  <data name="ToolPrograms" xml:space="preserve">
+    <value>Programs</value>
+  </data>
+  <data name="ToolProgramsHint" xml:space="preserve">
+    <value>Starts the program's own uninstaller, then looks for folders it left behind.</value>
+  </data>
+  <data name="ProgInstalled" xml:space="preserve">
+    <value>Installed</value>
+  </data>
+  <data name="ProgUninstall" xml:space="preserve">
+    <value>Uninstall</value>
+  </data>
+  <data name="ProgConfirm" xml:space="preserve">
+    <value>Uninstall {0}?</value>
+  </data>
+  <data name="ProgConfirmBody" xml:space="preserve">
+    <value>The program's own uninstaller will open.</value>
+  </data>
+  <data name="ProgLeftovers" xml:space="preserve">
+    <value>Left behind by {0}</value>
+  </data>
+  <data name="ProgLeftoversConfirm" xml:space="preserve">
+    <value>Move these leftovers to the Recycle Bin?</value>
+  </data>
+  <data name="ProgGone" xml:space="preserve">
+    <value>{0} is gone, nothing left behind</value>
+  </data>
+  <data name="ToolGrowth" xml:space="preserve">
+    <value>What grew</value>
+  </data>
+  <data name="ToolGrowthHint" xml:space="preserve">
+    <value>Compares folder sizes with an earlier scan. Every scan here and in Space map is remembered on this PC for two months.</value>
+  </data>
+  <data name="GrowFirst" xml:space="preserve">
+    <value>First scan saved. Come back later and scan again to see what changed.</value>
+  </data>
+  <data name="GrowSince" xml:space="preserve">
+    <value>Since {0}</value>
+  </data>
+  <data name="GrowGrew" xml:space="preserve">
+    <value>Grew</value>
+  </data>
+  <data name="GrowShrank" xml:space="preserve">
+    <value>Shrank</value>
+  </data>
+  <data name="GrowSame" xml:space="preserve">
+    <value>No folder changed by 50 MB or more</value>
+  </data>
+  <data name="ToolActivity" xml:space="preserve">
+    <value>What's writing to disk</value>
+  </data>
+  <data name="ToolActivityHint" xml:space="preserve">
+    <value>Shows live which program writes which file. Windows asks for admin rights, because only an administrator may see this.</value>
+  </data>
+  <data name="ActStart" xml:space="preserve">
+    <value>Start</value>
+  </data>
+  <data name="ActWaiting" xml:space="preserve">
+    <value>Waiting for files…</value>
+  </data>
+  <data name="ActListening" xml:space="preserve">
+    <value>Files so far: {0}</value>
+  </data>
+  <data name="ToolStartup" xml:space="preserve">
+    <value>Startup</value>
+  </data>
+  <data name="ToolStartupHint" xml:space="preserve">
+    <value>Programs that start with Windows. Turning one off is the same as in Task Manager and deletes nothing.</value>
+  </data>
+  <data name="StartMine" xml:space="preserve">
+    <value>Just for you</value>
+  </data>
+  <data name="StartEveryone" xml:space="preserve">
+    <value>For all users: changed in Windows Settings</value>
+  </data>
+  <data name="StartOff" xml:space="preserve">
+    <value>Off</value>
+  </data>
+  <data name="StartSettings" xml:space="preserve">
+    <value>Settings</value>
+  </data>
+  <data name="ToolLocks" xml:space="preserve">
+    <value>Who's using a file</value>
+  </data>
+  <data name="ToolLocksHint" xml:space="preserve">
+    <value>Shows which program has a file or folder open, when it can't be deleted or moved.</value>
+  </data>
+  <data name="LockPick" xml:space="preserve">
+    <value>Choose a file or folder first</value>
+  </data>
+  <data name="LockFree" xml:space="preserve">
+    <value>No program is using it</value>
+  </data>
+  <data name="LockClose" xml:space="preserve">
+    <value>Close it</value>
+  </data>
+  <data name="LockNoWindow" xml:space="preserve">
+    <value>{0} has no window to close. End it in Task Manager if you're sure.</value>
+  </data>
+  <data name="LockStillOpen" xml:space="preserve">
+    <value>{0} is still open. It may be asking to save something.</value>
+  </data>
+  <data name="TabOverview" xml:space="preserve">
+    <value>Overview</value>
+  </data>
+  <data name="OverMore" xml:space="preserve">
+    <value>More</value>
+  </data>
+  <data name="OverNothing" xml:space="preserve">
+    <value>Nothing here</value>
+  </data>
+  <data name="OverSystem" xml:space="preserve">
+    <value>System, locked</value>
+  </data>
+  <data name="OverCache" xml:space="preserve">
+    <value>Caches and temp files</value>
+  </data>
+  <data name="OverCacheHint" xml:space="preserve">
+    <value>Safe to clean, apps make them again</value>
+  </data>
+  <data name="OverBigHint" xml:space="preserve">
+    <value>Files from 100 MB up</value>
+  </data>
+  <data name="OverDownloadsHint" xml:space="preserve">
+    <value>Everything in your Downloads folder</value>
+  </data>
+  <data name="OverProgramsHint" xml:space="preserve">
+    <value>Sizes as the installers report them</value>
+  </data>
+  <data name="OverBinHint" xml:space="preserve">
+    <value>Still takes up space until emptied</value>
+  </data>
+  <data name="OverEmptyBin" xml:space="preserve">
+    <value>Empty</value>
+  </data>
+  <data name="OverEmptyBinConfirm" xml:space="preserve">
+    <value>Empty the Recycle Bin?</value>
+  </data>
+  <data name="OverCopies" xml:space="preserve">
+    <value>Extra copies</value>
+  </data>
+  <data name="OverCopiesHint" xml:space="preserve">
+    <value>Like (1) and (2), with the same content</value>
+  </data>
+  <data name="ToolBigFiles" xml:space="preserve">
+    <value>Big files</value>
+  </data>
+  <data name="ToolBigFilesHint" xml:space="preserve">
+    <value>The biggest files on the drive picked on Overview or Space map. Look before you delete: some belong to programs.</value>
+  </data>
+  <data name="BigFrom" xml:space="preserve">
+    <value>From {0}</value>
+  </data>
+  <data name="BigAllTypes" xml:space="preserve">
+    <value>All types</value>
+  </data>
+  <data name="ToolBin" xml:space="preserve">
+    <value>Recycle Bin</value>
+  </data>
+  <data name="ToolBinHint" xml:space="preserve">
+    <value>What's in the Recycle Bin. Put single items back, or delete them for good.</value>
+  </data>
+  <data name="BinTickAll" xml:space="preserve">
+    <value>Tick all</value>
+  </data>
+  <data name="BinDeleted" xml:space="preserve">
+    <value>deleted {0}</value>
+  </data>
+  <data name="BinRestore" xml:space="preserve">
+    <value>Restore</value>
+  </data>
+  <data name="BinEmpty" xml:space="preserve">
+    <value>The Recycle Bin is empty</value>
+  </data>
+  <data name="BinRestored" xml:space="preserve">
+    <value>Restored: {0}</value>
+  </data>
+  <data name="BinOccupied" xml:space="preserve">
+    <value>Can't restore {0}: there's already something with that name</value>
+  </data>
+</root>

@@ -1,15 +1,18 @@
 # Changelog
 
-## Unreleased
+Roomier is an unofficial fork of [Roomy](https://github.com/krezio/roomy) by krezio. Everything up to 0.1.9 is Roomy's own changelog.
 
+## 1.0.0
+
+- **Roomier.** New name and icon. Settings, the all-time total and scan history are copied from Roomy on the first start; both apps can be installed side by side.
 - **New Overview tab,** shown first after a scan: the drive by type of file, and cards for caches, big files, Downloads, programs, the Recycle Bin and extra copies.
 - **Big files and Recycle Bin tools.** List every big file by size and type, and restore or delete single items from the Recycle Bin.
 - **New Tools tab** with eight utilities: *Duplicate files* (by content, or copies like (1) and (2)), *Downloads* by type or age, *Developer caches*, *Programs* with a search for what they leave behind, *What grew* since an earlier scan, *What's writing to disk*, *Startup* and *Who's using a file*.
 - **Fast Search and Tools open from the home screen,** without a scan.
-- **New Fast Search tab.** A live list of every file, newest first, so a screenshot or an export shows up the moment it is saved. Finds files and folders as you type, with RegEx, Match Path and Match Case. *Hide future dates* leaves out files with a wrong date like 2147, which would otherwise always be on top. It uses [Everything](https://www.voidtools.com/), which has to be installed and running; Roomy tells you if it isn't. Right-click a result to open it, show its folder, copy its path or move it to the Recycle Bin.
+- **New Fast Search tab.** A live list of every file, newest first, so a screenshot or an export shows up the moment it is saved. Finds files and folders as you type, with RegEx, Match Path and Match Case. *Hide future dates* leaves out files with a wrong date like 2147, which would otherwise always be on top. It uses [Everything](https://www.voidtools.com/), which has to be installed and running; Roomier tells you if it isn't. Right-click a result to open it, show its folder, copy its path or move it to the Recycle Bin.
 - **New Deep Clean tab.** Pick exactly what to clear: app caches, Windows logs and leftovers, and activity history such as recent files. Each item says what it does. Items that need admin rights are marked, and Windows only asks for them if you tick one.
 - **Space map is now a full disk analyzer.** A folder tree with size, share of the parent folder and file count sits next to a treemap colored by file type. Selecting something in one selects it in the other, and double-clicking zooms into a folder or opens a file.
-- **Move files and folders to the Recycle Bin from the Space map** with a right-click or the Delete key. Roomy asks first, and Windows' own files and protected folders are never offered.
+- **Move files and folders to the Recycle Bin from the Space map** with a right-click or the Delete key. Roomier asks first, and Windows' own files and protected folders are never offered.
 
 ## 0.1.9
 

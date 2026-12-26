@@ -1,0 +1,1432 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <data name="AppName" xml:space="preserve">
+    <value>Roomier</value>
+  </data>
+  <data name="TitleMain" xml:space="preserve">
+    <value>Roomier</value>
+  </data>
+  <data name="SettingsTitle" xml:space="preserve">
+    <value>Настройки Roomier</value>
+  </data>
+  <data name="BadgeAdmin" xml:space="preserve">
+    <value>АДМИН</value>
+  </data>
+  <data name="BadgeSafe" xml:space="preserve">
+    <value>БЕЗОПАСНО</value>
+  </data>
+  <data name="BadgeYourCall" xml:space="preserve">
+    <value>НА ВАШЕ УСМОТРЕНИЕ</value>
+  </data>
+  <data name="NeedsAdmin" xml:space="preserve">
+    <value>НУЖЕН АДМИН</value>
+  </data>
+  <data name="Nothing" xml:space="preserve">
+    <value>ничего</value>
+  </data>
+  <data name="NeedsAdminLower" xml:space="preserve">
+    <value>нужен админ</value>
+  </data>
+  <data name="UninstallInSteam" xml:space="preserve">
+    <value>Удалить через Steam</value>
+  </data>
+  <data name="ShowInExplorer" xml:space="preserve">
+    <value>Показать в Проводнике</value>
+  </data>
+  <data name="OpenInExplorer" xml:space="preserve">
+    <value>Открыть в Проводнике</value>
+  </data>
+  <data name="RestartAsAdmin" xml:space="preserve">
+    <value>Перезапустить от имени администратора</value>
+  </data>
+  <data name="RemoveWithWindows" xml:space="preserve">
+    <value>Удалить средствами Windows</value>
+  </data>
+  <data name="StoragePath" xml:space="preserve">
+    <value>Параметры → Система → Память → Временные файлы → Предыдущие установки Windows</value>
+  </data>
+  <data name="TooltipSettings" xml:space="preserve">
+    <value>Настройки</value>
+  </data>
+  <data name="Minimize" xml:space="preserve">
+    <value>Свернуть</value>
+  </data>
+  <data name="Maximize" xml:space="preserve">
+    <value>Развернуть</value>
+  </data>
+  <data name="RestoreWindow" xml:space="preserve">
+    <value>Свернуть в окно</value>
+  </data>
+  <data name="CloseWindow" xml:space="preserve">
+    <value>Закрыть</value>
+  </data>
+  <data name="ShowDetails" xml:space="preserve">
+    <value>Показать подробности</value>
+  </data>
+  <data name="TooltipUpFolder" xml:space="preserve">
+    <value>На уровень выше</value>
+  </data>
+  <data name="HeroTitle" xml:space="preserve">
+    <value>Освободим немного места.</value>
+  </data>
+  <data name="HeroSubtitle" xml:space="preserve">
+    <value>Roomier находит, что занимает место на ПК, и объясняет простыми словами, что можно удалить безопасно.</value>
+  </data>
+  <data name="ScanMyPc" xml:space="preserve">
+    <value>Сканировать ПК</value>
+  </data>
+  <data name="ScanHint" xml:space="preserve">
+    <value>Займёт несколько секунд. Ничего не удалится без вашего согласия.</value>
+  </data>
+  <data name="Scanning" xml:space="preserve">
+    <value>Осматриваем ПК…</value>
+  </data>
+  <data name="FoundPrefix" xml:space="preserve">
+    <value>Нашли </value>
+  </data>
+  <data name="FoundSuffix" xml:space="preserve">
+    <value> — столько можно безопасно очистить</value>
+  </data>
+  <data name="WeFound" xml:space="preserve">
+    <value>Нашли</value>
+  </data>
+  <data name="SafeToClean" xml:space="preserve">
+    <value>можно безопасно очистить</value>
+  </data>
+  <data name="TabCleanup" xml:space="preserve">
+    <value>Очистка</value>
+  </data>
+  <data name="TabSpaceMap" xml:space="preserve">
+    <value>Карта места</value>
+  </data>
+  <data name="AdminLockTitle" xml:space="preserve">
+    <value>Windows не даёт очистить самые крупные остатки.</value>
+  </data>
+  <data name="AdminLockHint" xml:space="preserve">
+    <value>Перезапустите Roomier от имени администратора, чтобы проверить и файлы Windows Update.</value>
+  </data>
+  <data name="CleanAlreadyTitle" xml:space="preserve">
+    <value>На ПК уже идеально чисто ✨</value>
+  </data>
+  <data name="CleanAlreadyHint" xml:space="preserve">
+    <value>Откройте «Карту места», чтобы увидеть, что занимает место на самом деле.</value>
+  </data>
+  <data name="SpaceMapTitle" xml:space="preserve">
+    <value>Посмотрите, что именно занимает место</value>
+  </data>
+  <data name="SpaceMapHint" xml:space="preserve">
+    <value>Выберите диск и нажмите «Скан». Большие диски могут занять минуту.</value>
+  </data>
+  <data name="MappingDrive" xml:space="preserve">
+    <value>Строим карту диска…</value>
+  </data>
+  <data name="BiggestFiles" xml:space="preserve">
+    <value>Самые большие файлы</value>
+  </data>
+  <data name="BiggestFilesHint" xml:space="preserve">
+    <value>Отдельные файлы, которые занимают больше всего места.</value>
+  </data>
+  <data name="SelectedToClean" xml:space="preserve">
+    <value>Выбрано для очистки</value>
+  </data>
+  <data name="ScanAgain" xml:space="preserve">
+    <value>Сканировать снова</value>
+  </data>
+  <data name="CleaningUp" xml:space="preserve">
+    <value>Очищаем…</value>
+  </data>
+  <data name="InUseSkipped" xml:space="preserve">
+    <value>Занятые файлы пропускаются и не удаляются принудительно.</value>
+  </data>
+  <data name="YouJustFreed" xml:space="preserve">
+    <value>Вы освободили</value>
+  </data>
+  <data name="Before" xml:space="preserve">
+    <value>Было</value>
+  </data>
+  <data name="After" xml:space="preserve">
+    <value>Стало</value>
+  </data>
+  <data name="ShareResult" xml:space="preserve">
+    <value>Поделиться результатом</value>
+  </data>
+  <data name="Done" xml:space="preserve">
+    <value>Готово</value>
+  </data>
+  <data name="Cancel" xml:space="preserve">
+    <value>Отмена</value>
+  </data>
+  <data name="SettingsSection" xml:space="preserve">
+    <value>Настройки</value>
+  </data>
+  <data name="SettingsSectionHint" xml:space="preserve">
+    <value>Выберите, как Roomier очищает и когда проверяет ПК. Все данные остаются на этом компьютере.</value>
+  </data>
+  <data name="KeepInTray" xml:space="preserve">
+    <value>Оставлять Roomier в системном трее</value>
+  </data>
+  <data name="KeepInTrayHint" xml:space="preserve">
+    <value>При закрытии окна проверки продолжаются. Чтобы выйти, используйте «Выйти» в трее.</value>
+  </data>
+  <data name="StartWithWindows" xml:space="preserve">
+    <value>Запускать с Windows</value>
+  </data>
+  <data name="StartWithWindowsHint" xml:space="preserve">
+    <value>Тихо запускаться в трее при входе в систему.</value>
+  </data>
+  <data name="WindowsStartupSettings" xml:space="preserve">
+    <value>Настройки автозапуска Windows</value>
+  </data>
+  <data name="LowSpaceAlerts" xml:space="preserve">
+    <value>Сообщать, когда на системном диске мало места</value>
+  </data>
+  <data name="LowSpaceAlertsHint" xml:space="preserve">
+    <value>Быстрая проверка свободного места. Не больше одного напоминания в день.</value>
+  </data>
+  <data name="Below" xml:space="preserve">
+    <value>Меньше</value>
+  </data>
+  <data name="GbCheckEvery" xml:space="preserve">
+    <value>ГБ, проверять каждые</value>
+  </data>
+  <data name="LowSpaceThresholdName" xml:space="preserve">
+    <value>Порог предупреждения о нехватке места, ГБ</value>
+  </data>
+  <data name="CheckIntervalName" xml:space="preserve">
+    <value>Как часто проверять</value>
+  </data>
+  <data name="Minutes30" xml:space="preserve">
+    <value>30 минут</value>
+  </data>
+  <data name="Minutes60" xml:space="preserve">
+    <value>60 минут</value>
+  </data>
+  <data name="WeeklyCacheCheck" xml:space="preserve">
+    <value>Проверять накопление кэша раз в неделю</value>
+  </data>
+  <data name="WeeklyCacheHint" xml:space="preserve">
+    <value>Проверяет временные файлы и кэши приложений, когда вы не работаете и ПК подключён к сети. Напомнит, если можно освободить хотя бы 1 ГБ. Решаете и удаляете вы.</value>
+  </data>
+  <data name="PauseForDay" xml:space="preserve">
+    <value>Пауза на день</value>
+  </data>
+  <data name="Resume" xml:space="preserve">
+    <value>Продолжить</value>
+  </data>
+  <data name="WindowsNotificationSettings" xml:space="preserve">
+    <value>Настройки уведомлений Windows</value>
+  </data>
+  <data name="SaveSettings" xml:space="preserve">
+    <value>Сохранить</value>
+  </data>
+  <data name="IJustFreed" xml:space="preserve">
+    <value>Я только что освободил(а)</value>
+  </data>
+  <data name="ShareTagline" xml:space="preserve">
+    <value>Бесплатно · Без рекламы · Без аккаунта</value>
+  </data>
+  <data name="CatRecycle" xml:space="preserve">
+    <value>Корзина</value>
+  </data>
+  <data name="CatRecycleDesc" xml:space="preserve">
+    <value>То, что вы уже удалили. Оно занимает место, пока корзина не очищена.</value>
+  </data>
+  <data name="CatTemp" xml:space="preserve">
+    <value>Временные файлы</value>
+  </data>
+  <data name="CatTempDesc" xml:space="preserve">
+    <value>Мусор, который приложения создают во время работы и забывают убрать. Только файлы старше суток.</value>
+  </data>
+  <data name="CatBrowser" xml:space="preserve">
+    <value>Кэш браузеров</value>
+  </data>
+  <data name="CatBrowserDesc" xml:space="preserve">
+    <value>Сохранённые копии сайтов. Вы остаётесь в аккаунтах. Сайты могут в первый раз загружаться чуть медленнее.</value>
+  </data>
+  <data name="CatApps" xml:space="preserve">
+    <value>Кэши приложений</value>
+  </data>
+  <data name="CatAppsDesc" xml:space="preserve">
+    <value>Кэш Discord, VS Code, Slack и других. Приложения сами восстановят его при необходимости.</value>
+  </data>
+  <data name="CatShaders" xml:space="preserve">
+    <value>Кэш графических шейдеров</value>
+  </data>
+  <data name="CatShadersDesc" xml:space="preserve">
+    <value>Графика игр, заранее собранная видеокартой. Очищать безопасно. Игры восстановят её, но первый запуск может подтормаживать.</value>
+  </data>
+  <data name="CatCrash" xml:space="preserve">
+    <value>Отчёты о сбоях</value>
+  </data>
+  <data name="CatCrashDesc" xml:space="preserve">
+    <value>Отчёты, которые Windows сохраняет при падении приложений. Нужны только разработчикам.</value>
+  </data>
+  <data name="CatWindows" xml:space="preserve">
+    <value>Остатки Windows Update</value>
+  </data>
+  <data name="CatWindowsDesc" xml:space="preserve">
+    <value>Файлы обновлений, которые Windows уже установила, но хранит на всякий случай, плюс собственные временные файлы Windows.</value>
+  </data>
+  <data name="CatInstallers" xml:space="preserve">
+    <value>Старые установщики</value>
+  </data>
+  <data name="CatInstallersDesc" xml:space="preserve">
+    <value>Установочные файлы в «Загрузках», которые вы, скорее всего, уже запустили. Только старше недели.</value>
+  </data>
+  <data name="CatDownloads" xml:space="preserve">
+    <value>Крупные старые загрузки</value>
+  </data>
+  <data name="CatDownloadsDesc" xml:space="preserve">
+    <value>Большие файлы в «Загрузках», которых вы не касались больше месяца: старые видео, ISO, архивы.</value>
+  </data>
+  <data name="CatGames" xml:space="preserve">
+    <value>Игры, в которые вы не играли</value>
+  </data>
+  <data name="CatGamesDesc" xml:space="preserve">
+    <value>Игры Steam, которые вы не открывали 2+ месяца. Удаление — через Steam. Установить можно снова.</value>
+  </data>
+  <data name="CatWinOld" xml:space="preserve">
+    <value>Предыдущая версия Windows</value>
+  </data>
+  <data name="CatWinOldDesc" xml:space="preserve">
+    <value>Резервная копия старой Windows после крупного обновления. Нужна, только если хотите откатиться.</value>
+  </data>
+  <data name="UnknownCategory" xml:space="preserve">
+    <value>Неизвестная категория</value>
+  </data>
+  <data name="ItemTempFolder" xml:space="preserve">
+    <value>Временная папка</value>
+  </data>
+  <data name="ItemFirefox" xml:space="preserve">
+    <value>Firefox</value>
+  </data>
+  <data name="ItemOpera" xml:space="preserve">
+    <value>Opera</value>
+  </data>
+  <data name="ItemDiscord" xml:space="preserve">
+    <value>Discord</value>
+  </data>
+  <data name="ItemSlack" xml:space="preserve">
+    <value>Slack</value>
+  </data>
+  <data name="ItemTeamsClassic" xml:space="preserve">
+    <value>Microsoft Teams (классический)</value>
+  </data>
+  <data name="ItemVsCode" xml:space="preserve">
+    <value>VS Code</value>
+  </data>
+  <data name="ItemSteamBrowser" xml:space="preserve">
+    <value>Браузер Steam</value>
+  </data>
+  <data name="ItemNpm" xml:space="preserve">
+    <value>Кэш npm</value>
+  </data>
+  <data name="ItemPip" xml:space="preserve">
+    <value>Кэш pip</value>
+  </data>
+  <data name="ItemYarn" xml:space="preserve">
+    <value>Кэш Yarn</value>
+  </data>
+  <data name="ItemNuget" xml:space="preserve">
+    <value>Веб-кэш NuGet</value>
+  </data>
+  <data name="ItemDirectX" xml:space="preserve">
+    <value>DirectX</value>
+  </data>
+  <data name="ItemNvidia" xml:space="preserve">
+    <value>NVIDIA</value>
+  </data>
+  <data name="ItemSteamGames" xml:space="preserve">
+    <value>Игры Steam</value>
+  </data>
+  <data name="ItemAppCrashDumps" xml:space="preserve">
+    <value>Дампы падений приложений</value>
+  </data>
+  <data name="ItemWindowsErrorReports" xml:space="preserve">
+    <value>Отчёты об ошибках Windows</value>
+  </data>
+  <data name="ItemDownloadedUpdates" xml:space="preserve">
+    <value>Скачанные обновления</value>
+  </data>
+  <data name="ItemDeliveryOptimization" xml:space="preserve">
+    <value>Оптимизация доставки</value>
+  </data>
+  <data name="ItemWindowsTemp" xml:space="preserve">
+    <value>Временная папка Windows</value>
+  </data>
+  <data name="ItemSystemCrashDumps" xml:space="preserve">
+    <value>Системные дампы падений</value>
+  </data>
+  <data name="WindowsLocksNote" xml:space="preserve">
+    <value>Windows блокирует эти файлы. Перезапустите Roomier от имени администратора, чтобы их проверить.</value>
+  </data>
+  <data name="RunningNote" xml:space="preserve">
+    <value>Сейчас запущено: {0}. Часть файлов заблокирована — закройте, чтобы очистить всё.</value>
+  </data>
+  <data name="CheckingStep" xml:space="preserve">
+    <value>Проверяем: {0}…</value>
+  </data>
+  <data name="ScanProblem" xml:space="preserve">
+    <value>При сканировании возникла проблема: </value>
+  </data>
+  <data name="PlusMore" xml:space="preserve">
+    <value>Плюс ещё {0} — стоит посмотреть. Это на ваше усмотрение.</value>
+  </data>
+  <data name="EverythingFound" xml:space="preserve">
+    <value>Это всё, что мы нашли.</value>
+  </data>
+  <data name="CleanUpAmount" xml:space="preserve">
+    <value>Очистить {0}</value>
+  </data>
+  <data name="PickSomething" xml:space="preserve">
+    <value>Выберите, что очистить</value>
+  </data>
+  <data name="DeleteTheseForGood" xml:space="preserve">
+    <value>Удалить это навсегда?</value>
+  </data>
+  <data name="PickedFiles" xml:space="preserve">
+    <value>Вы выбрали {0} {1}</value>
+  </data>
+  <data name="DeleteWarning" xml:space="preserve">
+    <value>Они будут удалены безвозвратно, минуя корзину — убедитесь, что они больше не нужны.</value>
+  </data>
+  <data name="DeletePermanently" xml:space="preserve">
+    <value>Удалить безвозвратно</value>
+  </data>
+  <data name="GettingStarted" xml:space="preserve">
+    <value>Начинаем…</value>
+  </data>
+  <data name="CleaningStopped" xml:space="preserve">
+    <value>Очистка остановлена: </value>
+  </data>
+  <data name="CleaningCategory" xml:space="preserve">
+    <value>Очищаем: {0}…</value>
+  </data>
+  <data name="AdminButtonHint" xml:space="preserve">
+    <value>Эта кнопка перезапускает Roomier с правами администратора.</value>
+  </data>
+  <data name="NoAdminWorries" xml:space="preserve">
+    <value>Не страшно — Roomier работает и без прав администратора.</value>
+  </data>
+  <data name="LocalDisk" xml:space="preserve">
+    <value>Локальный диск</value>
+  </data>
+  <data name="FreeOf" xml:space="preserve">
+    <value>свободно из {0}</value>
+  </data>
+  <data name="AlmostFull" xml:space="preserve">
+    <value>Почти заполнен</value>
+  </data>
+  <data name="GettingFull" xml:space="preserve">
+    <value>Заполняется</value>
+  </data>
+  <data name="LookingGood" xml:space="preserve">
+    <value>Всё хорошо</value>
+  </data>
+  <data name="Rescan" xml:space="preserve">
+    <value>Пересканировать</value>
+  </data>
+  <data name="Scan" xml:space="preserve">
+    <value>Скан</value>
+  </data>
+  <data name="Starting" xml:space="preserve">
+    <value>Запуск…</value>
+  </data>
+  <data name="CantMapDrive" xml:space="preserve">
+    <value>Не удалось построить карту диска: </value>
+  </data>
+  <data name="DockerDisk" xml:space="preserve">
+    <value>Диск Docker. Управляйте им в Docker.</value>
+  </data>
+  <data name="WslDisk" xml:space="preserve">
+    <value>Диск {0} (WSL)</value>
+  </data>
+  <data name="HyperVCheckpoint" xml:space="preserve">
+    <value>Контрольная точка Hyper-V. Удаляется в диспетчере Hyper-V.</value>
+  </data>
+  <data name="LockedSystemFiles" xml:space="preserve">
+    <value>Заблокированные системные файлы — Roomier не может заглянуть внутрь</value>
+  </data>
+  <data name="ColumnName" xml:space="preserve">
+    <value>Имя</value>
+  </data>
+  <data name="ColumnSize" xml:space="preserve">
+    <value>Размер</value>
+  </data>
+  <data name="ColumnPercent" xml:space="preserve">
+    <value>% от папки</value>
+  </data>
+  <data name="ColumnFiles" xml:space="preserve">
+    <value>Файлов</value>
+  </data>
+  <data name="TabFolders" xml:space="preserve">
+    <value>Папки</value>
+  </data>
+  <data name="SmallerFiles" xml:space="preserve">
+    <value>Мелкие файлы ({0})</value>
+  </data>
+  <data name="DiskMap" xml:space="preserve">
+    <value>Карта диска</value>
+  </data>
+  <data name="DiskMapHint" xml:space="preserve">
+    <value>Двойной щелчок — внутрь папки или открыть файл, Backspace — назад</value>
+  </data>
+  <data name="HighlightKind" xml:space="preserve">
+    <value>Показать только этот тип</value>
+  </data>
+  <data name="MovedToBin" xml:space="preserve">
+    <value>Перемещено в корзину: {0}</value>
+  </data>
+  <data name="CantRecycle" xml:space="preserve">
+    <value>Не удалось переместить {0} в корзину. Возможно, объект используется.</value>
+  </data>
+  <data name="KindVideo" xml:space="preserve">
+    <value>Видео</value>
+  </data>
+  <data name="KindImage" xml:space="preserve">
+    <value>Изображения</value>
+  </data>
+  <data name="KindAudio" xml:space="preserve">
+    <value>Аудио</value>
+  </data>
+  <data name="KindArchive" xml:space="preserve">
+    <value>Архивы</value>
+  </data>
+  <data name="KindApp" xml:space="preserve">
+    <value>Программы</value>
+  </data>
+  <data name="KindDocument" xml:space="preserve">
+    <value>Документы</value>
+  </data>
+  <data name="KindCode" xml:space="preserve">
+    <value>Код</value>
+  </data>
+  <data name="KindData" xml:space="preserve">
+    <value>Данные</value>
+  </data>
+  <data name="KindOther" xml:space="preserve">
+    <value>Другое</value>
+  </data>
+  <data name="Today" xml:space="preserve">
+    <value>сегодня</value>
+  </data>
+  <data name="Yesterday" xml:space="preserve">
+    <value>вчера</value>
+  </data>
+  <data name="YearAgo" xml:space="preserve">
+    <value>год назад</value>
+  </data>
+  <data name="DownloadedAgo" xml:space="preserve">
+    <value>Скачано {0}</value>
+  </data>
+  <data name="UntouchedFor" xml:space="preserve">
+    <value>Последнее использование: {0}</value>
+  </data>
+  <data name="LastPlayed" xml:space="preserve">
+    <value>Последний запуск: {0}</value>
+  </data>
+  <data name="NeverPlayed" xml:space="preserve">
+    <value>Никогда не запускалась</value>
+  </data>
+  <data name="ItemsCountOne" xml:space="preserve">
+    <value>элемент</value>
+  </data>
+  <data name="ItemsCountFew" xml:space="preserve">
+    <value>элемента</value>
+  </data>
+  <data name="ItemsCountMany" xml:space="preserve">
+    <value>элементов</value>
+  </data>
+  <data name="FilesCountOne" xml:space="preserve">
+    <value>файл</value>
+  </data>
+  <data name="FilesCountFew" xml:space="preserve">
+    <value>файла</value>
+  </data>
+  <data name="FilesCountMany" xml:space="preserve">
+    <value>файлов</value>
+  </data>
+  <data name="AllDone" xml:space="preserve">
+    <value>Готово</value>
+  </data>
+  <data name="CantReadSettings" xml:space="preserve">
+    <value>Не удалось прочитать сохранённые настройки. Фоновые проверки выключены, пока вы не сохраните настройки снова.</value>
+  </data>
+  <data name="CantReadStartup" xml:space="preserve">
+    <value>Не удалось прочитать настройку автозапуска: </value>
+  </data>
+  <data name="WindowsManagesStartup" xml:space="preserve">
+    <value>Автозапуском этого приложения управляет Windows. Сначала измените настройку в Windows.</value>
+  </data>
+  <data name="RemindersPausedUntil" xml:space="preserve">
+    <value>Напоминания приостановлены до {0}.</value>
+  </data>
+  <data name="RemindersFollowWindows" xml:space="preserve">
+    <value>Напоминания подчиняются настройкам уведомлений Windows.</value>
+  </data>
+  <data name="ThresholdRange" xml:space="preserve">
+    <value>Выберите порог свободного места от 1 до 500 ГБ.</value>
+  </data>
+  <data name="WindowsDeniedStartup" xml:space="preserve">
+    <value>Windows не разрешила изменить автозапуск.</value>
+  </data>
+  <data name="CantSaveSettings" xml:space="preserve">
+    <value>Не удалось сохранить настройки: </value>
+  </data>
+  <data name="NotificationsUnavailable" xml:space="preserve">
+    <value>Уведомления Windows недоступны: </value>
+  </data>
+  <data name="CantSendNotification" xml:space="preserve">
+    <value>Не удалось отправить уведомление Windows: </value>
+  </data>
+  <data name="NotificationReview" xml:space="preserve">
+    <value>Проверить</value>
+  </data>
+  <data name="NotificationTomorrow" xml:space="preserve">
+    <value>Завтра</value>
+  </data>
+  <data name="NotificationTurnOff" xml:space="preserve">
+    <value>Выключить</value>
+  </data>
+  <data name="WeeklyTitle" xml:space="preserve">
+    <value>Roomier нашёл {0} кандидатов на очистку</value>
+  </data>
+  <data name="WeeklyBody" xml:space="preserve">
+    <value>Накопились временные файлы и кэши приложений. Проверьте их, когда удобно.</value>
+  </data>
+  <data name="BackgroundCheckFailed" xml:space="preserve">
+    <value>Фоновая проверка Roomier: </value>
+  </data>
+  <data name="StartupDisabledByWindows" xml:space="preserve">
+    <value>Windows отключила автозапуск Roomier. Включить можно в «Автозагрузке» Windows.</value>
+  </data>
+  <data name="CantFindExecutable" xml:space="preserve">
+    <value>Не удалось найти исполняемый файл Roomier.</value>
+  </data>
+  <data name="RunExecutable" xml:space="preserve">
+    <value>Запустите файл Roomier, чтобы включить автозапуск.</value>
+  </data>
+  <data name="MoveToShorterPath" xml:space="preserve">
+    <value>Переместите Roomier в папку с более коротким путём, чтобы включить автозапуск.</value>
+  </data>
+  <data name="OrganizationControls" xml:space="preserve">
+    <value>Этой настройкой автозапуска управляет ваша организация.</value>
+  </data>
+  <data name="SnagTitle" xml:space="preserve">
+    <value>В Roomier что-то пошло не так</value>
+  </data>
+  <data name="AlreadyOpening" xml:space="preserve">
+    <value>Roomier уже открывается. Попробуйте через мгновение.</value>
+  </data>
+  <data name="OnMyPc" xml:space="preserve">
+    <value>на ПК</value>
+  </data>
+  <data name="OnMyDrive" xml:space="preserve">
+    <value>на диске {0}</value>
+  </data>
+  <data name="CantMakeImage" xml:space="preserve">
+    <value>Не удалось создать изображение: </value>
+  </data>
+  <data name="ScanReportTitle" xml:space="preserve">
+    <value>Отчёт сканирования Roomier</value>
+  </data>
+  <data name="AndWord" xml:space="preserve">
+    <value>и</value>
+  </data>
+  <data name="InUseSkippedMessage" xml:space="preserve">
+    <value>{0} было занято открытыми приложениями, поэтому мы его не трогали. Закройте их и запустите сканирование снова, чтобы освободить.</value>
+  </data>
+  <data name="FreeBytes" xml:space="preserve">
+    <value>{0} свободно</value>
+  </data>
+  <data name="UsedAmount" xml:space="preserve">
+    <value>{0} занято</value>
+  </data>
+  <data name="DriveNowFree" xml:space="preserve">
+    <value>На диске {0} теперь {1} свободно.</value>
+  </data>
+  <data name="MoreItems" xml:space="preserve">
+    <value>+ Показать ещё {0} (войдут, если поставить галочку)</value>
+  </data>
+  <data name="ShowFewerItems" xml:space="preserve">
+    <value>Свернуть список</value>
+  </data>
+  <data name="AppVersion" xml:space="preserve">
+    <value>Roomier {0}</value>
+  </data>
+  <data name="StartupCheckHint" xml:space="preserve">
+    <value> Проверьте «Автозагрузку» Windows, чтобы увидеть текущую настройку.</value>
+  </data>
+  <data name="LowSpaceTitle" xml:space="preserve">
+    <value>Диск {0} заполняется</value>
+  </data>
+  <data name="LowSpaceBody" xml:space="preserve">
+    <value>Осталось {0}. Откройте Roomier, чтобы посмотреть, что можно очистить.</value>
+  </data>
+  <data name="CopiedToast" xml:space="preserve">
+    <value>Скопировано! Вставьте в любом месте. Также сохранено в «Изображения\Roomier».</value>
+  </data>
+  <data name="AgoDays" xml:space="preserve">
+    <value>{0} дней назад</value>
+  </data>
+  <data name="AgoWeeks" xml:space="preserve">
+    <value>{0} нед. назад</value>
+  </data>
+  <data name="AgoMonths" xml:space="preserve">
+    <value>{0} мес. назад</value>
+  </data>
+  <data name="AgoYears" xml:space="preserve">
+    <value>{0} лет назад</value>
+  </data>
+  <data name="DriveLabel" xml:space="preserve">
+    <value>диск {0}</value>
+  </data>
+  <data name="PercentFull" xml:space="preserve">
+    <value>заполнен на {0}%</value>
+  </data>
+  <data name="TrayOpen" xml:space="preserve">
+    <value>Открыть Roomier</value>
+  </data>
+  <data name="TrayScanNow" xml:space="preserve">
+    <value>Сканировать сейчас</value>
+  </data>
+  <data name="TrayPauseReminders" xml:space="preserve">
+    <value>Приостановить напоминания до завтра</value>
+  </data>
+  <data name="TrayResumeReminders" xml:space="preserve">
+    <value>Возобновить напоминания</value>
+  </data>
+  <data name="TraySettings" xml:space="preserve">
+    <value>Настройки</value>
+  </data>
+  <data name="TrayQuit" xml:space="preserve">
+    <value>Выйти</value>
+  </data>
+  <data name="DemoSettingsNote" xml:space="preserve">
+    <value>В демо-режиме настройки временные. Автозапуск и уведомления Windows отключены.</value>
+  </data>
+  <data name="OpenNormallyToChange" xml:space="preserve">
+    <value>Откройте Roomier в обычном режиме, чтобы изменить фоновые проверки и автозапуск.</value>
+  </data>
+  <data name="CantSaveReminders" xml:space="preserve">
+    <value>Не удалось сохранить настройки напоминаний: </value>
+  </data>
+  <data name="FinishBeforeClosing" xml:space="preserve">
+    <value>Дождитесь окончания очистки, прежде чем закрывать Roomier.</value>
+  </data>
+  <data name="FinishBeforeQuitting" xml:space="preserve">
+    <value>Дождитесь окончания очистки, прежде чем выходить из Roomier.</value>
+  </data>
+  <data name="StartupNeedsExe" xml:space="preserve">
+    <value>Запустите исполняемый файл Roomier, чтобы включить автозапуск.</value>
+  </data>
+  <data name="AgoYearsOne" xml:space="preserve">
+    <value>{0} год назад</value>
+  </data>
+  <data name="AgoYearsFew" xml:space="preserve">
+    <value>{0} года назад</value>
+  </data>
+  <data name="StepShaders" xml:space="preserve">
+    <value>Кэш шейдеров</value>
+  </data>
+  <data name="StepWindows" xml:space="preserve">
+    <value>Windows Update</value>
+  </data>
+  <data name="StepDownloads" xml:space="preserve">
+    <value>Крупные загрузки</value>
+  </data>
+  <data name="StepGames" xml:space="preserve">
+    <value>Неиспользуемые игры</value>
+  </data>
+  <data name="StepWinOld" xml:space="preserve">
+    <value>Старая Windows</value>
+  </data>
+  <data name="AgoDaysOne" xml:space="preserve">
+    <value>{0} день назад</value>
+  </data>
+  <data name="AgoDaysFew" xml:space="preserve">
+    <value>{0} дня назад</value>
+  </data>
+  <data name="RecycleDownloads" xml:space="preserve">
+    <value>Отправлять файлы из «Загрузок» в корзину</value>
+  </data>
+  <data name="RecycleDownloadsHint" xml:space="preserve">
+    <value>Старые установщики и крупные загрузки попадают в корзину, а не удаляются, так что их можно вернуть. Место освободится, когда вы очистите корзину. Кэш всегда удаляется — приложения сами его восстановят.</value>
+  </data>
+  <data name="PickedFromDownloads" xml:space="preserve">
+    <value>Вы выбрали в «Загрузках» {0} {1} ({2}). </value>
+  </data>
+  <data name="PickedToDelete" xml:space="preserve">
+    <value>Вы выбрали {0} {1} для удаления ({2}). </value>
+  </data>
+  <data name="MoveToBinTitle" xml:space="preserve">
+    <value>Переместить это в корзину?</value>
+  </data>
+  <data name="MoveToBinWarning" xml:space="preserve">
+    <value>Если передумаете, их можно восстановить из корзины. Место освободится, когда вы её очистите.</value>
+  </data>
+  <data name="MoveToBin" xml:space="preserve">
+    <value>Переместить в корзину</value>
+  </data>
+  <data name="RecycledMessage" xml:space="preserve">
+    <value>{0} перемещено в корзину. Очистите её, когда будете уверены, чтобы освободить и это место.</value>
+  </data>
+  <data name="StepHibernation" xml:space="preserve">
+    <value>Файл гибернации</value>
+  </data>
+  <data name="CatHibernation" xml:space="preserve">
+    <value>Файл гибернации</value>
+  </data>
+  <data name="CatHibernationDesc" xml:space="preserve">
+    <value>Скрытый файл размером с оперативную память, который Windows хранит для гибернации и быстрого запуска. Если вы не пользуетесь гибернацией, её можно отключить и вернуть это место.</value>
+  </data>
+  <data name="TurnOffHibernation" xml:space="preserve">
+    <value>Отключить гибернацию</value>
+  </data>
+  <data name="HibernationHint" xml:space="preserve">
+    <value>Один раз запросит права администратора. Быстрый запуск тоже отключится. Включить обратно можно в настройках.</value>
+  </data>
+  <data name="HibernationConfirmTitle" xml:space="preserve">
+    <value>Отключить гибернацию?</value>
+  </data>
+  <data name="HibernationConfirmBody" xml:space="preserve">
+    <value>Windows удалит файл гибернации и освободит {0}. Гибернация и быстрый запуск будут недоступны, пока вы не включите их снова в настройках Roomier. Больше ничего не изменится.</value>
+  </data>
+  <data name="HibernationOff" xml:space="preserve">
+    <value>Гибернация отключена. Освобождено {0}. Включить снова можно в настройках.</value>
+  </data>
+  <data name="HibernationUnchanged" xml:space="preserve">
+    <value>Гибернация не изменена.</value>
+  </data>
+  <data name="SettingsHibernation" xml:space="preserve">
+    <value>Гибернация отключена</value>
+  </data>
+  <data name="HibernationIsOffHint" xml:space="preserve">
+    <value>Гибернация и быстрый запуск недоступны. Если включить гибернацию снова, файл займёт примерно столько же места, сколько оперативная память.</value>
+  </data>
+  <data name="TurnOnHibernation" xml:space="preserve">
+    <value>Включить гибернацию</value>
+  </data>
+  <data name="HibernationOnAgain" xml:space="preserve">
+    <value>Гибернация снова включена.</value>
+  </data>
+  <data name="StepLeftovers" xml:space="preserve">
+    <value>Остатки удалённых программ</value>
+  </data>
+  <data name="CatLeftovers" xml:space="preserve">
+    <value>Остатки удалённых программ</value>
+  </data>
+  <data name="CatLeftoversDesc" xml:space="preserve">
+    <value>Папки в AppData, которые не относятся ни к одной установленной программе и не менялись больше 3 месяцев. Проверьте каждую: некоторые программы намеренно оставляют сохранения или настройки.</value>
+  </data>
+  <data name="LeftoverDetail" xml:space="preserve">
+    <value>В {0} · последнее изменение: {1}</value>
+  </data>
+  <data name="CopyPath" xml:space="preserve">
+    <value>Копировать путь</value>
+  </data>
+  <data name="PathCopied" xml:space="preserve">
+    <value>Путь скопирован</value>
+  </data>
+  <data name="OpenThisFolder" xml:space="preserve">
+    <value>Открыть эту папку в Проводнике</value>
+  </data>
+  <data name="CopyThisPath" xml:space="preserve">
+    <value>Копировать путь к этой папке</value>
+  </data>
+  <data name="ExportReport" xml:space="preserve">
+    <value>Экспорт отчёта</value>
+  </data>
+  <data name="ExportReportHint" xml:space="preserve">
+    <value>Сохранить текстовый список самых крупных папок и файлов с полными путями</value>
+  </data>
+  <data name="ReportSaved" xml:space="preserve">
+    <value>Отчёт сохранён</value>
+  </data>
+  <data name="CantSaveReport" xml:space="preserve">
+    <value>Не удалось сохранить отчёт: </value>
+  </data>
+  <data name="ReportTitle" xml:space="preserve">
+    <value>Отчёт Roomier о месте на диске</value>
+  </data>
+  <data name="ReportFolders" xml:space="preserve">
+    <value>Самые крупные папки</value>
+  </data>
+  <data name="ReportFiles" xml:space="preserve">
+    <value>Самые крупные файлы</value>
+  </data>
+  <data name="LifetimeFreed" xml:space="preserve">
+    <value>Roomier уже освободил на этом ПК {0}.</value>
+  </data>
+  <data name="UpdateAvailable" xml:space="preserve">
+    <value>Вышел Roomier {0}. Скачать новую версию</value>
+  </data>
+  <data name="CheckForUpdates" xml:space="preserve">
+    <value>Сообщать о новой версии</value>
+  </data>
+  <data name="CheckForUpdatesHint" xml:space="preserve">
+    <value>При запуске Roomier узнаёт у GitHub номер последней версии. Ничего не скачивается и не устанавливается, данные о вашем ПК не отправляются.</value>
+  </data>
+  <data name="TabDeepClean" xml:space="preserve">
+    <value>Глубокая очистка</value>
+  </data>
+  <data name="DeepApply" xml:space="preserve">
+    <value>Применить</value>
+  </data>
+  <data name="DeepSelected" xml:space="preserve">
+    <value>Выбрано: {0} · {1}</value>
+  </data>
+  <data name="DeepMeasuring" xml:space="preserve">
+    <value>Считаем размеры…</value>
+  </data>
+  <data name="DeepCleaning" xml:space="preserve">
+    <value>Очищаем…</value>
+  </data>
+  <data name="DeepAlreadyClean" xml:space="preserve">
+    <value>Чисто</value>
+  </data>
+  <data name="DeepSizeUnknown" xml:space="preserve">
+    <value>Размер виден админу</value>
+  </data>
+  <data name="DeepNeedsAdmin" xml:space="preserve">
+    <value>Windows запросит права администратора</value>
+  </data>
+  <data name="DeepConfirmTitle" xml:space="preserve">
+    <value>Очистить выбранное?</value>
+  </data>
+  <data name="DeepConfirmBody" xml:space="preserve">
+    <value>Отменить это нельзя. Занятые файлы будут пропущены.</value>
+  </data>
+  <data name="DeepConfirmAdmin" xml:space="preserve">
+    <value>Для части пунктов Windows запросит права администратора.</value>
+  </data>
+  <data name="DeepDone" xml:space="preserve">
+    <value>Готово, освобождено {0}.</value>
+  </data>
+  <data name="DeepDeclined" xml:space="preserve">
+    <value>Пункты, требующие прав администратора, пропущены.</value>
+  </data>
+  <data name="DeepGroupCaches" xml:space="preserve">
+    <value>Кэши программ</value>
+  </data>
+  <data name="DeepGroupCachesHint" xml:space="preserve">
+    <value>Создаются заново сами. Закройте программы, чтобы очистить больше.</value>
+  </data>
+  <data name="DeepGroupWindows" xml:space="preserve">
+    <value>Windows</value>
+  </data>
+  <data name="DeepGroupWindowsHint" xml:space="preserve">
+    <value>Временные файлы и журналы, которые может очистить только администратор.</value>
+  </data>
+  <data name="DeepGroupHistory" xml:space="preserve">
+    <value>История действий</value>
+  </data>
+  <data name="DeepGroupHistoryHint" xml:space="preserve">
+    <value>Места почти не освобождает. Это про приватность.</value>
+  </data>
+  <data name="DeepTemp" xml:space="preserve">
+    <value>Временные файлы</value>
+  </data>
+  <data name="DeepTempDesc" xml:space="preserve">
+    <value>Ваша папка Temp. Файлы новее суток остаются.</value>
+  </data>
+  <data name="DeepBrowsers" xml:space="preserve">
+    <value>Кэши браузеров</value>
+  </data>
+  <data name="DeepBrowsersDesc" xml:space="preserve">
+    <value>Chrome, Edge, Brave, Vivaldi, Яндекс, Opera, Firefox и другие. Пароли, cookie и история остаются.</value>
+  </data>
+  <data name="DeepShaders" xml:space="preserve">
+    <value>Кэши шейдеров</value>
+  </data>
+  <data name="DeepShadersDesc" xml:space="preserve">
+    <value>DirectX, NVIDIA и AMD. Первый запуск игр может быть дольше или с подтормаживаниями.</value>
+  </data>
+  <data name="DeepSteam" xml:space="preserve">
+    <value>Кэш и логи Steam</value>
+  </data>
+  <data name="DeepSteamDesc" xml:space="preserve">
+    <value>Обложки, аватары, веб-кэш, логи и дампы сбоев. Игры и сохранения не затрагиваются.</value>
+  </data>
+  <data name="DeepApps" xml:space="preserve">
+    <value>Discord и Origin</value>
+  </data>
+  <data name="DeepAppsDesc" xml:space="preserve">
+    <value>Кэш картинок и страниц. Вход в аккаунт сохраняется.</value>
+  </data>
+  <data name="DeepInternet" xml:space="preserve">
+    <value>Интернет-кэш Windows</value>
+  </data>
+  <data name="DeepInternetDesc" xml:space="preserve">
+    <value>Веб-файлы, сохранённые приложениями Windows, и загруженные списки сертификатов.</value>
+  </data>
+  <data name="DeepThumbnails" xml:space="preserve">
+    <value>Эскизы и значки</value>
+  </data>
+  <data name="DeepThumbnailsDesc" xml:space="preserve">
+    <value>Проводник создаст их заново, поэтому папки с фото сначала будут открываться медленнее.</value>
+  </data>
+  <data name="DeepAppLogs" xml:space="preserve">
+    <value>Логи программ</value>
+  </data>
+  <data name="DeepAppLogsDesc" xml:space="preserve">
+    <value>Логи .NET, трассировки и отчёты о сбоях.</value>
+  </data>
+  <data name="DeepWindowsTemp" xml:space="preserve">
+    <value>Временная папка Windows</value>
+  </data>
+  <data name="DeepWindowsTempDesc" xml:space="preserve">
+    <value>C:\Windows\Temp. Файлы новее суток остаются.</value>
+  </data>
+  <data name="DeepUpdates" xml:space="preserve">
+    <value>Загруженные обновления</value>
+  </data>
+  <data name="DeepUpdatesDesc" xml:space="preserve">
+    <value>Если что-то ещё нужно, Windows Update скачает это снова.</value>
+  </data>
+  <data name="DeepDelivery" xml:space="preserve">
+    <value>Оптимизация доставки</value>
+  </data>
+  <data name="DeepDeliveryDesc" xml:space="preserve">
+    <value>Файлы обновлений для раздачи другим ПК и их логи.</value>
+  </data>
+  <data name="DeepWindowsLogs" xml:space="preserve">
+    <value>Файлы логов Windows</value>
+  </data>
+  <data name="DeepWindowsLogsDesc" xml:space="preserve">
+    <value>Логи установки, обновлений и компонентов. Нужны только при поиске неполадок.</value>
+  </data>
+  <data name="DeepDumps" xml:space="preserve">
+    <value>Дампы системных сбоев</value>
+  </data>
+  <data name="DeepDumpsDesc" xml:space="preserve">
+    <value>Не включайте, если разбираетесь с синими экранами.</value>
+  </data>
+  <data name="DeepDrivers" xml:space="preserve">
+    <value>Остатки установщиков драйверов</value>
+  </data>
+  <data name="DeepDriversDesc" xml:space="preserve">
+    <value>Распакованные файлы в C:\AMD, C:\NVIDIA и C:\Intel. Установленные драйверы не затрагиваются.</value>
+  </data>
+  <data name="DeepPrefetch" xml:space="preserve">
+    <value>Prefetch</value>
+  </data>
+  <data name="DeepPrefetchDesc" xml:space="preserve">
+    <value>Обычно лучше не трогать: программы запускаются медленнее, пока Windows не создаст его заново.</value>
+  </data>
+  <data name="DeepEventLogs" xml:space="preserve">
+    <value>Журналы событий</value>
+  </data>
+  <data name="DeepEventLogsDesc" xml:space="preserve">
+    <value>Приложение, Система и PowerShell. Прошлые ошибки посмотреть уже не получится. Журнал безопасности остаётся.</value>
+  </data>
+  <data name="DeepRecent" xml:space="preserve">
+    <value>Недавние файлы</value>
+  </data>
+  <data name="DeepRecentDesc" xml:space="preserve">
+    <value>Список недавно открытых файлов. Сами файлы и закреплённые элементы остаются.</value>
+  </data>
+  <data name="DeepRunSearch" xml:space="preserve">
+    <value>История «Выполнить» и поиска</value>
+  </data>
+  <data name="DeepRunSearchDesc" xml:space="preserve">
+    <value>Команды из Win+R и поисковые запросы в Проводнике.</value>
+  </data>
+  <data name="DeepAppUsage" xml:space="preserve">
+    <value>История запуска программ</value>
+  </data>
+  <data name="DeepAppUsageDesc" xml:space="preserve">
+    <value>Счётчики запусков, кэш имён программ и записи совместимости. Сбросит часто используемые в меню «Пуск».</value>
+  </data>
+  <data name="DeepDoneNoSpace" xml:space="preserve">
+    <value>Готово.</value>
+  </data>
+  <data name="DeepTiles" xml:space="preserve">
+    <value>Кэш живых плиток</value>
+  </data>
+  <data name="DeepTilesDesc" xml:space="preserve">
+    <value>Для меню «Пуск» в Windows 10. Плитки обновятся после повторного входа в систему.</value>
+  </data>
+  <data name="DeepDiagnostics" xml:space="preserve">
+    <value>Файлы диагностики</value>
+  </data>
+  <data name="DeepDiagnosticsDesc" xml:space="preserve">
+    <value>Логи установки Windows и записанные трассировки (.etl). Нужны только при поиске неполадок.</value>
+  </data>
+  <data name="DeepWindowsSetup" xml:space="preserve">
+    <value>Остатки установки Windows</value>
+  </data>
+  <data name="DeepWindowsSetupDesc" xml:space="preserve">
+    <value>Не включайте во время обновления или если можете захотеть вернуться к предыдущей версии Windows.</value>
+  </data>
+  <data name="TabFastSearch" xml:space="preserve">
+    <value>Быстрый поиск</value>
+  </data>
+  <data name="SearchPlaceholder" xml:space="preserve">
+    <value>Поиск файлов и папок</value>
+  </data>
+  <data name="SearchRegex" xml:space="preserve">
+    <value>RegEx</value>
+  </data>
+  <data name="SearchRegexHint" xml:space="preserve">
+    <value>Искать по регулярному выражению</value>
+  </data>
+  <data name="SearchMatchPath" xml:space="preserve">
+    <value>Полный путь</value>
+  </data>
+  <data name="SearchMatchPathHint" xml:space="preserve">
+    <value>Искать по всему пути, а не только по имени</value>
+  </data>
+  <data name="SearchMatchCase" xml:space="preserve">
+    <value>Регистр</value>
+  </data>
+  <data name="SearchMatchCaseHint" xml:space="preserve">
+    <value>Учитывать заглавные и строчные буквы</value>
+  </data>
+  <data name="ColumnPath" xml:space="preserve">
+    <value>Путь</value>
+  </data>
+  <data name="ColumnModified" xml:space="preserve">
+    <value>Дата изменения</value>
+  </data>
+  <data name="SearchOpen" xml:space="preserve">
+    <value>Открыть файл</value>
+  </data>
+  <data name="SearchOpenFolder" xml:space="preserve">
+    <value>Открыть папку в Проводнике</value>
+  </data>
+  <data name="SearchFolderWarning" xml:space="preserve">
+    <value>Это папка. Всё её содержимое тоже переместится.</value>
+  </data>
+  <data name="SearchFound" xml:space="preserve">
+    <value>Найдено: {0}</value>
+  </data>
+  <data name="SearchFoundMany" xml:space="preserve">
+    <value>Найдено: {0}. Показаны первые {1}.</value>
+  </data>
+  <data name="SearchNothing" xml:space="preserve">
+    <value>Ничего не найдено</value>
+  </data>
+  <data name="SearchNotInstalled" xml:space="preserve">
+    <value>Everything не установлен</value>
+  </data>
+  <data name="SearchNotInstalledHint" xml:space="preserve">
+    <value>Быстрый поиск работает через Everything — бесплатную программу voidtools для мгновенного поиска файлов. Установите её и повторите попытку.</value>
+  </data>
+  <data name="SearchNotRunning" xml:space="preserve">
+    <value>Everything не запущен</value>
+  </data>
+  <data name="SearchNotRunningHint" xml:space="preserve">
+    <value>Для быстрого поиска он должен работать в фоне. Запустите его, и поиск продолжится сам.</value>
+  </data>
+  <data name="SearchNotResponding" xml:space="preserve">
+    <value>Everything не отвечает</value>
+  </data>
+  <data name="SearchNotRespondingHint" xml:space="preserve">
+    <value>Возможно, он ещё индексирует диски или занят большим поиском. Результаты появятся, когда он закончит.</value>
+  </data>
+  <data name="SearchStart" xml:space="preserve">
+    <value>Запустить Everything</value>
+  </data>
+  <data name="SearchDownload" xml:space="preserve">
+    <value>Скачать Everything</value>
+  </data>
+  <data name="SearchRetry" xml:space="preserve">
+    <value>Повторить</value>
+  </data>
+  <data name="SearchLive" xml:space="preserve">
+    <value>Обновляется в реальном времени</value>
+  </data>
+  <data name="SearchHideFuture" xml:space="preserve">
+    <value>Без будущих дат</value>
+  </data>
+  <data name="SearchHideFutureHint" xml:space="preserve">
+    <value>Скрыть файлы с неверной датой, например 2080 или 2147 года, чтобы сверху были действительно новые</value>
+  </data>
+  <data name="TabTools" xml:space="preserve">
+    <value>Инструменты</value>
+  </data>
+  <data name="ToolFind" xml:space="preserve">
+    <value>Найти</value>
+  </data>
+  <data name="ToolStop" xml:space="preserve">
+    <value>Остановить</value>
+  </data>
+  <data name="ToolRefresh" xml:space="preserve">
+    <value>Обновить</value>
+  </data>
+  <data name="ToolWorking" xml:space="preserve">
+    <value>Работаем…</value>
+  </data>
+  <data name="ToolStopped" xml:space="preserve">
+    <value>Остановлено</value>
+  </data>
+  <data name="ToolNothing" xml:space="preserve">
+    <value>Ничего не найдено</value>
+  </data>
+  <data name="ToolNoFolder" xml:space="preserve">
+    <value>Такой папки нет</value>
+  </data>
+  <data name="ToolPickFolder" xml:space="preserve">
+    <value>Выбрать папку</value>
+  </data>
+  <data name="ToolPickFile" xml:space="preserve">
+    <value>Выбрать файл</value>
+  </data>
+  <data name="ToolTickAll" xml:space="preserve">
+    <value>Отметить все лишние</value>
+  </data>
+  <data name="ToolRemoved" xml:space="preserve">
+    <value>Удалено: {0} · {1}.</value>
+  </data>
+  <data name="ToolNotRemoved" xml:space="preserve">
+    <value>Пропущено: {0} — заняты или изменились.</value>
+  </data>
+  <data name="ToolDuplicates" xml:space="preserve">
+    <value>Дубликаты файлов</value>
+  </data>
+  <data name="ToolDuplicatesHint" xml:space="preserve">
+    <value>Находит файлы с полностью одинаковым содержимым. Одна копия всегда остаётся. Папки программ и проектов пропускаются.</value>
+  </data>
+  <data name="DupByContent" xml:space="preserve">
+    <value>Все дубликаты от 1 МБ</value>
+  </data>
+  <data name="DupByName" xml:space="preserve">
+    <value>Копии вида (1), (2)</value>
+  </data>
+  <data name="DupCompared" xml:space="preserve">
+    <value>сверено {0}</value>
+  </data>
+  <data name="DupExtra" xml:space="preserve">
+    <value>лишних {0}</value>
+  </data>
+  <data name="DupKeepOne" xml:space="preserve">
+    <value>Одна копия должна остаться</value>
+  </data>
+  <data name="ToolDownloads" xml:space="preserve">
+    <value>Загрузки</value>
+  </data>
+  <data name="ToolDownloadsHint" xml:space="preserve">
+    <value>Что лежит в загрузках — по типу или по давности. Загрузки Telegram показаны отдельными файлами.</value>
+  </data>
+  <data name="DownByType" xml:space="preserve">
+    <value>По типу</value>
+  </data>
+  <data name="DownByAge" xml:space="preserve">
+    <value>По давности</value>
+  </data>
+  <data name="DownWeek" xml:space="preserve">
+    <value>За неделю</value>
+  </data>
+  <data name="DownMonth" xml:space="preserve">
+    <value>За месяц</value>
+  </data>
+  <data name="DownHalfYear" xml:space="preserve">
+    <value>До полугода</value>
+  </data>
+  <data name="DownOlder" xml:space="preserve">
+    <value>Старше</value>
+  </data>
+  <data name="ToolDev" xml:space="preserve">
+    <value>Кэши разработчика</value>
+  </data>
+  <data name="ToolDevHint" xml:space="preserve">
+    <value>Общие кэши инструментов и папки сборки проектов из папки ниже. Инструменты скачают или соберут их заново.</value>
+  </data>
+  <data name="DevShared" xml:space="preserve">
+    <value>Общие кэши</value>
+  </data>
+  <data name="DevProjects" xml:space="preserve">
+    <value>Папки сборки в проектах</value>
+  </data>
+  <data name="DevModels" xml:space="preserve">
+    <value>Модели ИИ: заново скачиваются только вручную</value>
+  </data>
+  <data name="DevTouched" xml:space="preserve">
+    <value>проект менялся {0}</value>
+  </data>
+  <data name="ToolPrograms" xml:space="preserve">
+    <value>Программы</value>
+  </data>
+  <data name="ToolProgramsHint" xml:space="preserve">
+    <value>Запускает штатное удаление программы, а потом ищет оставшиеся после неё папки.</value>
+  </data>
+  <data name="ProgInstalled" xml:space="preserve">
+    <value>Установлены</value>
+  </data>
+  <data name="ProgUninstall" xml:space="preserve">
+    <value>Удалить</value>
+  </data>
+  <data name="ProgConfirm" xml:space="preserve">
+    <value>Удалить {0}?</value>
+  </data>
+  <data name="ProgConfirmBody" xml:space="preserve">
+    <value>Откроется программа удаления от самого разработчика.</value>
+  </data>
+  <data name="ProgLeftovers" xml:space="preserve">
+    <value>Осталось после {0}</value>
+  </data>
+  <data name="ProgLeftoversConfirm" xml:space="preserve">
+    <value>Переместить эти остатки в корзину?</value>
+  </data>
+  <data name="ProgGone" xml:space="preserve">
+    <value>{0} удалена, остатков нет</value>
+  </data>
+  <data name="ToolGrowth" xml:space="preserve">
+    <value>Что выросло</value>
+  </data>
+  <data name="ToolGrowthHint" xml:space="preserve">
+    <value>Сравнивает размеры папок с прошлым сканированием. Каждое сканирование здесь и на карте места хранится на этом ПК два месяца.</value>
+  </data>
+  <data name="GrowFirst" xml:space="preserve">
+    <value>Первое сканирование сохранено. Вернитесь позже и повторите, чтобы увидеть изменения.</value>
+  </data>
+  <data name="GrowSince" xml:space="preserve">
+    <value>С {0}</value>
+  </data>
+  <data name="GrowGrew" xml:space="preserve">
+    <value>Выросли</value>
+  </data>
+  <data name="GrowShrank" xml:space="preserve">
+    <value>Уменьшились</value>
+  </data>
+  <data name="GrowSame" xml:space="preserve">
+    <value>Ни одна папка не изменилась на 50 МБ и больше</value>
+  </data>
+  <data name="ToolActivity" xml:space="preserve">
+    <value>Кто пишет на диск</value>
+  </data>
+  <data name="ToolActivityHint" xml:space="preserve">
+    <value>Показывает вживую, какая программа какой файл записывает. Windows запросит права администратора: без них это не видно.</value>
+  </data>
+  <data name="ActStart" xml:space="preserve">
+    <value>Начать</value>
+  </data>
+  <data name="ActWaiting" xml:space="preserve">
+    <value>Ждём файлы…</value>
+  </data>
+  <data name="ActListening" xml:space="preserve">
+    <value>Файлов: {0}</value>
+  </data>
+  <data name="ToolStartup" xml:space="preserve">
+    <value>Автозагрузка</value>
+  </data>
+  <data name="ToolStartupHint" xml:space="preserve">
+    <value>Программы, которые запускаются вместе с Windows. Выключение работает как в Диспетчере задач и ничего не удаляет.</value>
+  </data>
+  <data name="StartMine" xml:space="preserve">
+    <value>Только для вас</value>
+  </data>
+  <data name="StartEveryone" xml:space="preserve">
+    <value>Для всех пользователей: меняется в «Параметрах» Windows</value>
+  </data>
+  <data name="StartOff" xml:space="preserve">
+    <value>Выключено</value>
+  </data>
+  <data name="StartSettings" xml:space="preserve">
+    <value>Параметры</value>
+  </data>
+  <data name="ToolLocks" xml:space="preserve">
+    <value>Кто держит файл</value>
+  </data>
+  <data name="ToolLocksHint" xml:space="preserve">
+    <value>Показывает, какая программа открыла файл или папку, если их не удаётся удалить или переместить.</value>
+  </data>
+  <data name="LockPick" xml:space="preserve">
+    <value>Сначала выберите файл или папку</value>
+  </data>
+  <data name="LockFree" xml:space="preserve">
+    <value>Ни одна программа это не использует</value>
+  </data>
+  <data name="LockClose" xml:space="preserve">
+    <value>Закрыть</value>
+  </data>
+  <data name="LockNoWindow" xml:space="preserve">
+    <value>У {0} нет окна. Если уверены, завершите её в Диспетчере задач.</value>
+  </data>
+  <data name="LockStillOpen" xml:space="preserve">
+    <value>{0} всё ещё открыта. Возможно, она предлагает сохранить данные.</value>
+  </data>
+  <data name="TabOverview" xml:space="preserve">
+    <value>Обзор</value>
+  </data>
+  <data name="OverMore" xml:space="preserve">
+    <value>Ещё</value>
+  </data>
+  <data name="OverNothing" xml:space="preserve">
+    <value>Здесь пусто</value>
+  </data>
+  <data name="OverSystem" xml:space="preserve">
+    <value>Система, закрыто</value>
+  </data>
+  <data name="OverCache" xml:space="preserve">
+    <value>Кэш и временные файлы</value>
+  </data>
+  <data name="OverCacheHint" xml:space="preserve">
+    <value>Можно удалять: программы создадут их заново</value>
+  </data>
+  <data name="OverBigHint" xml:space="preserve">
+    <value>Файлы от 100 МБ</value>
+  </data>
+  <data name="OverDownloadsHint" xml:space="preserve">
+    <value>Всё, что лежит в папке загрузок</value>
+  </data>
+  <data name="OverProgramsHint" xml:space="preserve">
+    <value>Размеры по данным установщиков</value>
+  </data>
+  <data name="OverBinHint" xml:space="preserve">
+    <value>Занимает место, пока не очищена</value>
+  </data>
+  <data name="OverEmptyBin" xml:space="preserve">
+    <value>Очистить</value>
+  </data>
+  <data name="OverEmptyBinConfirm" xml:space="preserve">
+    <value>Очистить корзину?</value>
+  </data>
+  <data name="OverCopies" xml:space="preserve">
+    <value>Лишние копии</value>
+  </data>
+  <data name="OverCopiesHint" xml:space="preserve">
+    <value>Вида (1) и (2), с тем же содержимым</value>
+  </data>
+  <data name="ToolBigFiles" xml:space="preserve">
+    <value>Большие файлы</value>
+  </data>
+  <data name="ToolBigFilesHint" xml:space="preserve">
+    <value>Самые большие файлы на диске, выбранном в обзоре или на карте. Проверяйте перед удалением: часть из них нужна программам.</value>
+  </data>
+  <data name="BigFrom" xml:space="preserve">
+    <value>От {0}</value>
+  </data>
+  <data name="BigAllTypes" xml:space="preserve">
+    <value>Все типы</value>
+  </data>
+  <data name="ToolBin" xml:space="preserve">
+    <value>Корзина</value>
+  </data>
+  <data name="ToolBinHint" xml:space="preserve">
+    <value>Что лежит в корзине. Можно вернуть отдельные файлы или удалить их навсегда.</value>
+  </data>
+  <data name="BinTickAll" xml:space="preserve">
+    <value>Отметить все</value>
+  </data>
+  <data name="BinDeleted" xml:space="preserve">
+    <value>удалено {0}</value>
+  </data>
+  <data name="BinRestore" xml:space="preserve">
+    <value>Восстановить</value>
+  </data>
+  <data name="BinEmpty" xml:space="preserve">
+    <value>Корзина пуста</value>
+  </data>
+  <data name="BinRestored" xml:space="preserve">
+    <value>Восстановлено: {0}</value>
+  </data>
+  <data name="BinOccupied" xml:space="preserve">
+    <value>Не удалось восстановить {0}: на этом месте уже есть файл с таким именем</value>
+  </data>
+</root>

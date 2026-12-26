@@ -1,33 +1,12 @@
-# Contributing to Roomy
+# Contributing to Roomier
 
-Thanks for wanting to help. Roomy deletes files on people's PCs, so every change has to be one a person has read, run and understood.
+Roomier deletes files on people's PCs, so every change has to be one a person has read, run and understood.
 
-## Before you open a pull request
+- **Bug fixes and translations:** open a pull request. All text lives in `src/Roomier/Localization/strings.json`; see [the localization guide](src/Roomier/Localization/README.md). Chinese, Vietnamese and Portuguese still miss the texts added in Roomier 1.0.
+- **New features:** open an [issue](https://github.com/GrazySmash/Roomier/issues) first.
+- **What gets deleted** (cleanup targets, `FileOps.Guard`, `FileOps.CanRecycle`, the junction checks) only changes after it was discussed in an issue.
+- **Before you send it:** run the app and use the part you changed, and make sure `dotnet test tests/Roomier.Tests -c Release` passes.
 
-- **Bug fixes:** go ahead and open a PR.
-- **Translations:** Roomy has five languages and **isn't taking new ones right now**. Fixes to the existing ones (English, Русский, 简体中文, Tiếng Việt, Português) are welcome.
-- **Anything else** (new features, refactors, performance tweaks, "cleanups"): open an [issue](https://github.com/krezio/roomy/issues) first and wait for a yes. Unrequested changes in these areas will usually be closed.
-- **Keep it small.** One fix or feature per PR. Large PRs that touch many unrelated things are hard to review safely and will be closed.
+If Roomier crashed, attach `%LOCALAPPDATA%\Roomier\crash.log` to your issue.
 
-## What every pull request needs
-
-- **You ran it.** Build Roomy and use the part you changed on a real Windows PC, not just the tests.
-- **The tests pass:** `dotnet test tests/Roomy.Tests -c Release`.
-- **An honest description.** Say what you changed, why, and exactly what you checked. If something changes behavior, say so plainly, even if it's small.
-- **No changes to what gets deleted** (cleanup targets, guards, the junction and protected-folder checks) without an issue discussing it first.
-
-AI tools are fine to use, but you're responsible for every line. PRs that look generated and untested, or whose description doesn't match the code, will be closed without a detailed review.
-
-## Translations
-
-New languages are paused for now: every new piece of text has to be translated into each one, so more languages slow everything else down. Corrections to the existing translations are welcome.
-
-All text lives in `src/Roomy/Localization/strings.json`. To fix a translation, edit that one file and see [the localization guide](src/Roomy/Localization/README.md).
-
-## Reporting bugs
-
-Use the [issue templates](https://github.com/krezio/roomy/issues/new/choose). If Roomy crashed, attach `%LOCALAPPDATA%\Roomy\crash.log`.
-
-## Security issues
-
-If you find something that could make Roomy delete the wrong files, please describe it in an issue with steps to reproduce. See [#4](https://github.com/krezio/roomy/issues/4) for a great example.
+Bugs that are also in the original app are best reported to [Roomy](https://github.com/krezio/roomy) as well.

@@ -4,3 +4,8 @@ obj/
 *.user
 /artifacts/
 /dist/
+
+# Process Monitor logs and other local files
+*.csv
+*.pml
+*.log

@@ -14,6 +14,8 @@ public sealed record Preferences
     public bool RecycleDownloads { get; init; }
     /// <summary>Check GitHub for a newer version on launch. The Microsoft Store version never checks; the Store updates it.</summary>
     public bool CheckForUpdates { get; init; } = true;
+    /// <summary>Fast Search leaves out files dated in the future.</summary>
+    public bool HideFutureDates { get; init; }
     public DateTimeOffset? SnoozedUntil { get; init; }
     public DateTimeOffset? LastNotification { get; init; }
     public DateTimeOffset? LastWeeklyCheck { get; init; }

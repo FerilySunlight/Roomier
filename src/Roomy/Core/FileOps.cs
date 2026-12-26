@@ -170,6 +170,30 @@ public static class FileOps
         catch { return p.TrimEnd('\\'); }
     }
 
+    /// <summary>Only Windows should touch these, wherever on the drive the path goes from there.</summary>
+    static readonly string[] SystemTopLevel =
+    [
+        "$Recycle.Bin", "System Volume Information", "Recovery", "Boot", "EFI", "$WinREAgent", "$SysReset", "Windows.old",
+        "pagefile.sys", "swapfile.sys", "hiberfil.sys", "bootmgr", "BOOTNXT", "DumpStack.log", "DumpStack.log.tmp",
+    ];
+
+    /// <summary>
+    /// Whether a file or folder picked by hand may go to the Recycle Bin. Stricter than <see cref="Guard"/>, which only
+    /// sees the exact protected folders: cleanup targets are a fixed list, but here any path on the drive can be picked.
+    /// </summary>
+    public static bool CanRecycle(string path)
+    {
+        try { Guard(path); }
+        catch (InvalidOperationException) { return false; }
+
+        var n = Norm(path);
+        if (SafeFs.IsInside(n, Norm(Env.Windows)) || SafeFs.IsInside(n, Path.Combine(Norm(Env.ProgramFiles), "WindowsApps"))) return false;
+        // Taking a folder would take the protected folder inside it too.
+        if (Protected.Any(p => SafeFs.IsInside(p, n))) return false;
+        var top = n[(Path.GetPathRoot(n)?.Length ?? 0)..].Split('\\', 2)[0];
+        return !SystemTopLevel.Contains(top, StringComparer.OrdinalIgnoreCase);
+    }
+
     /// <summary>Last line of defence: never wipe a drive root or a top-level personal/system folder.</summary>
     static void Guard(string path)
     {

@@ -2,23 +2,14 @@ using System.IO.Enumeration;
 
 namespace Roomy.Core;
 
-public sealed class SpaceNode
-{
-    public required string Name { get; set; }
-    public required string FullPath { get; init; }
-    public SpaceNode? Parent { get; init; }
-    public long FileBytes { get; set; }
-    public int FileCount { get; set; }
-    public long Size { get; set; }
-    public List<SpaceNode> Children { get; set; } = [];
-}
-
 public sealed record BigFile(string FullPath, long Size);
 
 /// <summary>Walks a whole drive and builds a folder-size tree. Read-only.</summary>
 public sealed class SpaceScanner
 {
     const int BigCount = 40;
+    /// <summary>Files from this size up are listed one by one; smaller ones are added up per folder and kind.</summary>
+    public const long ListedFileSize = 1024 * 1024;
 
     long _files, _bytes, _bigFloor = 50L * 1024 * 1024;
     readonly object _gate = new();
@@ -53,6 +44,8 @@ public sealed class SpaceScanner
         var dirs = new List<SpaceNode>();
         long fileBytes = 0;
         int fileCount = 0;
+        var files = new List<SpaceFile>();
+        (long Bytes, int Count)[]? small = null;
         try
         {
             var e = new FileSystemEnumerable<(string Name, bool Dir, long Len)>(node.FullPath,
@@ -67,6 +60,14 @@ public sealed class SpaceScanner
                 {
                     fileBytes += len;
                     fileCount++;
+                    var kind = FileKinds.Of(name);
+                    if (len >= ListedFileSize) files.Add(new SpaceFile(name, len, kind));
+                    else
+                    {
+                        small ??= new (long, int)[FileKinds.Count];
+                        small[(int)kind].Bytes += len;
+                        small[(int)kind].Count++;
+                    }
                     if (len > Interlocked.Read(ref _bigFloor)) Track(Path.Combine(node.FullPath, name), len);
                 }
             }
@@ -75,6 +76,11 @@ public sealed class SpaceScanner
 
         node.FileBytes = fileBytes;
         node.FileCount = fileCount;
+        files.Sort((a, b) => b.Size.CompareTo(a.Size));
+        files.TrimExcess();
+        node.Files = files;
+        if (small != null)
+            node.SmallFiles = small.Select((g, i) => new SmallFileGroup((FileKind)i, g.Bytes, g.Count)).Where(g => g.Count > 0).ToArray();
         Interlocked.Add(ref _files, fileCount);
         Interlocked.Add(ref _bytes, fileBytes);
 
@@ -86,6 +92,7 @@ public sealed class SpaceScanner
         dirs.Sort((a, b) => b.Size.CompareTo(a.Size));
         node.Children = dirs;
         node.Size = fileBytes + dirs.Sum(d => d.Size);
+        node.TotalFiles = fileCount + dirs.Sum(d => d.TotalFiles);
     }
 
     void Track(string path, long len)

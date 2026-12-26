@@ -123,10 +123,12 @@ public partial class MainWindow
     async Task DemoScript()
     {
         await Task.Delay(900);
-        await ClickAsync(Find<Button>(b => b.Command == _vm.ScanCommand && IsIn(b, HomeView)));
+        await ClickAsync(Find<Button>(b => b.Command == _vm.HomeScanCommand && IsIn(b, HomeView)));
 
-        await WaitUntil(() => _vm.State == AppState.Results);
+        await WaitUntil(() => _vm.State == AppState.Results && _vm.SpaceMap.HasData);
         await Task.Delay(1900);
+        await ClickAsync(Find<RadioButton>(r => (r.Content as string) == S.TabCleanup));
+        await Task.Delay(1200);
 
         await ClickAsync(Find<CheckBox>(c => c.DataContext is CategoryVM { Model.Id: "shaders" }));
         await Task.Delay(1300);
@@ -134,7 +136,7 @@ public partial class MainWindow
         await ClickAsync(Find<RadioButton>(r => (r.Content as string) == S.TabSpaceMap));
         await WaitUntil(() => _vm.SpaceMap.HasData);
         await Task.Delay(1400);
-        await ClickAsync(Find<Button>(b => b.DataContext is SpaceRowVM { Name: "Users" }), 0.18);
+        await ClickAsync(Find<Button>(b => b.DataContext is SpaceRowVM { Name: "Users" } r && b.Command == r.ToggleCommand));
         await Task.Delay(1500);
 
         await ClickAsync(Find<RadioButton>(r => (r.Content as string) == S.TabCleanup));

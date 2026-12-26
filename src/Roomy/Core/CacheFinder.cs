@@ -2,6 +2,28 @@ namespace Roomy.Core;
 
 public static class CacheFinder
 {
+    /// <summary>The cache folders of every profile in a Chromium browser's "User Data" folder.</summary>
+    public static IEnumerable<string> ChromiumProfileCaches(string userData)
+    {
+        if (!Directory.Exists(userData)) yield break;
+        yield return Path.Combine(userData, "ShaderCache");
+        yield return Path.Combine(userData, "GrShaderCache");
+        yield return Path.Combine(userData, "GraphiteDawnCache");
+        string[] profiles;
+        try { profiles = Directory.GetDirectories(userData); }
+        catch { yield break; }
+        foreach (var dir in profiles)
+        {
+            var n = Path.GetFileName(dir);
+            if (n == "Default" || n == "Guest Profile" || n.StartsWith("Profile ", StringComparison.Ordinal))
+            {
+                yield return Path.Combine(dir, "Cache");
+                yield return Path.Combine(dir, "Code Cache");
+                yield return Path.Combine(dir, "GPUCache");
+            }
+        }
+    }
+
     /// <summary>
     /// Chromium cache folders inside an app's folder: "Cache", "Code Cache" and "GPUCache" that sit
     /// next to each other (or a "Cache" holding "Cache_Data"). Matching that layout means only browser

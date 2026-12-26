@@ -19,6 +19,7 @@ public sealed class MainVM : ObservableObject
         IsDemo = demo;
         IsAdmin = demo || Admin.IsElevated;
         ScanCommand = new RelayCommand(() => _ = ScanAsync());
+        HomeScanCommand = new RelayCommand(() => _ = ScanAsync(overview: true));
         CleanCommand = new RelayCommand(() => _ = CleanAsync(), () => SelectedTotal > 0);
         RestartAdminCommand = new RelayCommand(RestartAsAdmin);
         ShareCommand = new RelayCommand(() => ShareRequested?.Invoke(this, EventArgs.Empty));
@@ -27,9 +28,15 @@ public sealed class MainVM : ObservableObject
         ConfirmYesCommand = new RelayCommand(() => CloseConfirm(true));
         ConfirmNoCommand = new RelayCommand(() => CloseConfirm(false));
         SpaceMap = new SpaceMapVM(this);
+        DeepClean = new DeepCleanVM(this);
+        FastSearch = new FastSearchVM(this, demo ? new DemoSearch() : new EverythingBackend());
         OpenUpdateCommand = new RelayCommand(() => Shell.Open(UpdateCheck.ReleasesPage));
+        OpenSearchCommand = new RelayCommand(() => OpenWithoutScan(Tab.Search));
+        OpenToolsCommand = new RelayCommand(() => OpenWithoutScan(Tab.Tools));
         _lifetimeFreed = demo ? 84_200_000_000 : new LifetimeStats(LifetimeStats.DefaultPath).Freed;
         RefreshDrives();
+        Tools = new ToolsVM(this); // needs the drives
+        Overview = new OverviewVM(this);
     }
 
     // ---------- all-time total and new-version notice ----------
@@ -38,7 +45,7 @@ public sealed class MainVM : ObservableObject
     public bool HasLifetimeFreed => _lifetimeFreed >= 1L << 20;
     public string LifetimeFreedText => Loc.Format("LifetimeFreed", Format.Bytes(_lifetimeFreed));
 
-    void AddToLifetime(long bytes)
+    internal void AddToLifetime(long bytes)
     {
         if (bytes <= 0) return;
         _lifetimeFreed = IsDemo ? _lifetimeFreed + bytes : new LifetimeStats(LifetimeStats.DefaultPath).Add(bytes);
@@ -68,11 +75,21 @@ public sealed class MainVM : ObservableObject
     public bool IsAdmin { get; }
     public bool ShowAdminBadge => Admin.IsElevated && !IsDemo;
     public SpaceMapVM SpaceMap { get; }
+    public DeepCleanVM DeepClean { get; }
+    public FastSearchVM FastSearch { get; }
+    public ToolsVM Tools { get; }
+    public OverviewVM Overview { get; }
+    public RelayCommand OpenSearchCommand { get; }
+    public RelayCommand OpenToolsCommand { get; }
+    /// <summary>One scan or cleanup at a time, whichever tab it was started from.</summary>
+    internal bool IsBusy { get => _busy; set => _busy = value; }
     public event EventHandler? ShareRequested;
     public event EventHandler? SettingsRequested;
     public RelayCommand SettingsCommand { get; }
 
     public RelayCommand ScanCommand { get; }
+    /// <summary>The home screen's scan ends on the Overview. Scans asked for elsewhere are about cleaning up and end there.</summary>
+    public RelayCommand HomeScanCommand { get; }
     public RelayCommand CleanCommand { get; }
     public RelayCommand RestartAdminCommand { get; }
     public RelayCommand ShareCommand { get; }
@@ -136,7 +153,7 @@ public sealed class MainVM : ObservableObject
     long _scanFound;
     public long ScanFound { get => _scanFound; private set => Set(ref _scanFound, value); }
 
-    async Task ScanAsync()
+    async Task ScanAsync(bool overview = false)
     {
         if (_busy) return;
         _busy = true;
@@ -173,6 +190,7 @@ public sealed class MainVM : ObservableObject
 
             BuildCategories(results);
             await Task.Delay(400);
+            if (overview) IsOverviewTab = true;
             State = AppState.Results;
         }
         catch (Exception ex)
@@ -196,8 +214,20 @@ public sealed class MainVM : ObservableObject
 
     public ObservableCollection<CategoryVM> Categories { get; } = [];
 
+    bool _scanned;
+    /// <summary>False when search or tools were opened straight from the home screen.</summary>
+    public bool HasScanned { get => _scanned; private set => Set(ref _scanned, value); }
+
+    void OpenWithoutScan(Tab tab)
+    {
+        if (_busy) return;
+        Show(tab);
+        State = AppState.Results;
+    }
+
     void BuildCategories(List<CleanupCategory> results)
     {
+        HasScanned = true;
         Categories.Clear();
         var shown = results.Where(c => c.Blocked || c.Size > 0).ToList();
         var ordered = shown.Where(c => c.Safety == Safety.Safe && !c.Blocked).OrderByDescending(c => c.Size)
@@ -231,29 +261,41 @@ public sealed class MainVM : ObservableObject
         CleanCommand.RaiseCanExecuteChanged();
     }
 
-    bool _spaceTab;
-    public bool IsCleanupTab
+    enum Tab { Overview, Cleanup, Space, Deep, Search, Tools }
+    Tab _tab = Tab.Cleanup;
+    public bool IsOverviewTab { get => _tab == Tab.Overview; set { if (value) Show(Tab.Overview); } }
+    public bool IsCleanupTab { get => _tab == Tab.Cleanup; set { if (value) Show(Tab.Cleanup); } }
+    public bool IsSpaceTab { get => _tab == Tab.Space; set { if (value) Show(Tab.Space); } }
+    public bool IsDeepTab { get => _tab == Tab.Deep; set { if (value) Show(Tab.Deep); } }
+    public bool IsSearchTab { get => _tab == Tab.Search; set { if (value) Show(Tab.Search); } }
+    public bool IsToolsTab { get => _tab == Tab.Tools; set { if (value) Show(Tab.Tools); } }
+    public string TabTitle => _tab == Tab.Search ? S.TabFastSearch : _tab == Tab.Tools ? S.TabTools : _tab == Tab.Deep ? S.TabDeepClean : _tab == Tab.Overview ? S.TabOverview : S.TabSpaceMap;
+
+    /// <summary>Goes to a tool on the Tools tab.</summary>
+    internal T? OpenTool<T>() where T : ToolVM
     {
-        get => !_spaceTab;
-        set
-        {
-            if (!value || !_spaceTab) return;
-            _spaceTab = false;
-            Raise(nameof(IsCleanupTab));
-            Raise(nameof(IsSpaceTab));
-        }
+        if (Tools.Tools.OfType<T>().FirstOrDefault() is not { } tool) return null;
+        Tools.Selected = tool;
+        Show(Tab.Tools);
+        return tool;
     }
-    public bool IsSpaceTab
+
+    void Show(Tab tab)
     {
-        get => _spaceTab;
-        set
-        {
-            if (!value || _spaceTab) return;
-            _spaceTab = true;
-            Raise(nameof(IsCleanupTab));
-            Raise(nameof(IsSpaceTab));
-            SpaceMap.EnsureScanned();
-        }
+        if (_tab == tab) return;
+        _tab = tab;
+        Raise(nameof(IsOverviewTab));
+        Raise(nameof(IsCleanupTab));
+        Raise(nameof(IsSpaceTab));
+        Raise(nameof(IsDeepTab));
+        Raise(nameof(IsSearchTab));
+        Raise(nameof(IsToolsTab));
+        Raise(nameof(TabTitle));
+        if (tab == Tab.Overview) Overview.Opened();
+        if (tab == Tab.Space) SpaceMap.EnsureScanned();
+        if (tab == Tab.Deep) DeepClean.EnsureMeasured();
+        // Opened from the home screen without a scan: there are no results to show yet.
+        if (tab == Tab.Cleanup && !HasScanned) ScanCommand.Execute(null);
     }
 
     // ---------- cleaning ----------
@@ -426,7 +468,7 @@ public sealed class MainVM : ObservableObject
     public string ConfirmBody { get => _confirmBody; private set => Set(ref _confirmBody, value); }
     public string ConfirmYesText { get => _confirmYes; private set => Set(ref _confirmYes, value); }
 
-    Task<bool> ConfirmAsync(string title, string body, string yes)
+    internal Task<bool> ConfirmAsync(string title, string body, string yes)
     {
         ConfirmTitle = title;
         ConfirmBody = body;
@@ -436,6 +478,30 @@ public sealed class MainVM : ObservableObject
         _confirm = new TaskCompletionSource<bool>();
         ConfirmVisible = true;
         return _confirm.Task;
+    }
+
+    /// <summary>
+    /// Sends one file or folder to the Recycle Bin and says how it went. True when it's gone from where it was.
+    /// FileOps.Recycle runs FileOps.Guard on the path and on its real location before touching anything.
+    /// </summary>
+    internal async Task<bool> MoveToBinAsync(string path, string name)
+    {
+        try
+        {
+            bool gone = IsDemo || await Task.Run(() =>
+            {
+                FileOps.Recycle(path, null);
+                return !FileOps.Exists(path);
+            });
+            ShowToast(Loc.Format(gone ? "MovedToBin" : "CantRecycle", name));
+            if (gone) RefreshDrives();
+            return gone;
+        }
+        catch (Exception ex)
+        {
+            ShowToast(ex.Message);
+            return false;
+        }
     }
 
     void CloseConfirm(bool result)

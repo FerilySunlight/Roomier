@@ -202,10 +202,33 @@ public partial class MainWindow : Window
             _vm.ExpandOnly("");
             CleanupScroll.ScrollToTop();
 
-            _vm.IsSpaceTab = true;
+            _vm.IsOverviewTab = true;
             await WaitFor(() => _vm.SpaceMap.HasData);
+            await Task.Delay(900);
+            Snap(dir, "03b-overview");
+
+            _vm.IsSpaceTab = true;
             await Task.Delay(1300);
             Snap(dir, "05-space-map");
+
+            _vm.IsDeepTab = true;
+            await Task.Delay(900);
+            Snap(dir, "05b-deep-clean");
+
+            _vm.IsSearchTab = true;
+            _vm.FastSearch.Text = "s";
+            await Task.Delay(900);
+            Snap(dir, "05c-fast-search");
+
+            _vm.IsToolsTab = true;
+            foreach (var tool in _vm.Tools.Tools)
+            {
+                _vm.Tools.Selected = tool;
+                await tool.RunAsync();
+                await WaitFor(() => !tool.IsBusy); // it may have started by itself
+                await Task.Delay(250);
+                Snap(dir, "05d-tool-" + tool.GetType().Name.Replace("Tool", "").ToLowerInvariant());
+            }
 
             _vm.IsCleanupTab = true;
             await Task.Delay(500);

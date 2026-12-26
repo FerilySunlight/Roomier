@@ -97,6 +97,39 @@ public static class DemoData
         return c;
     }
 
+    public static DeepSize DeepSize(DeepTarget t) => t.Id switch
+    {
+        "Temp" => new(Gb(4.62), 0), "Browsers" => new(Gb(3.16), 0), "Shaders" => new(Gb(2.63), 0), "Steam" => new(Mb(486), 0),
+        "Apps" => new(Gb(1.41), 0), "Internet" => new(Mb(64), 0), "Thumbnails" => new(Mb(212), 0), "WindowsTemp" => new(Mb(524), 0),
+        "Updates" => new(Gb(6.38), 0), "Delivery" => new(Gb(1.12), 0), "WindowsLogs" => new(Mb(143), 0), "Prefetch" => new(Mb(18), 0),
+        "EventLogs" => new(Mb(41), 0), "Dumps" => new(Mb(380), 0), "Tiles" => new(0, 1),
+        "Diagnostics" => new(Mb(96), 0), "WindowsSetup" => new(Gb(3.4), 0), "Recent" => new(Mb(0.3), 152), "RunSearch" => new(0, 37), "AppUsage" => new(0, 418),
+        _ => default,
+    };
+
+    // ---------- overview and tools ----------
+
+    public static List<InstalledApp> Apps()
+    {
+        InstalledApp A(string n, string p, double gb) => new(n, p, Gb(gb), DateTime.Now.AddDays(-n.Length * 20), "demo.exe", null, default, default, n);
+        return [A("Adobe Photoshop", "Adobe Inc.", 4.8), A("Docker Desktop", "Docker Inc.", 2.9), A("Blender", "Blender Foundation", 1.3), A("OBS Studio", "OBS Project", 0.4)];
+    }
+
+    public static List<DownloadEntry> Downloads() => BigFiles().Where(b => b.FullPath.Contains(@"\Downloads\"))
+        .Select((b, i) => new DownloadEntry(b.FullPath, false, b.Size, FileKinds.Of(b.FullPath), DateTime.Now.AddDays(-3 - i * 45))).ToList();
+
+    public static List<BinItem> Bin()
+    {
+        BinItem B(string path, double gb, int days, bool folder = false) => new(path, Gb(gb), DateTime.Now.AddDays(-days), "", "", folder);
+        return [B(@"C:\Users\you\Videos\old-render.mp4", 1.9, 2), B(@"C:\Users\you\Downloads\game-mods", 0.9, 6, folder: true), B(@"C:\Users\you\Documents\backup-2024.zip", 0.41, 12)];
+    }
+
+    public static List<DuplicateGroup> Copies()
+    {
+        DuplicateFile F(string p, double mb) => new(@"C:\Users\you\" + p, Mb(mb), default, default);
+        return [new([F(@"Downloads\setup.exe", 152), F(@"Downloads\setup (1).exe", 152), F(@"Downloads\setup (2).exe", 152)]), new([F(@"Pictures\scan.png", 24), F(@"Pictures\scan - Copy.png", 24)])];
+    }
+
     // ---------- space map ----------
 
     sealed record N(string Name, double Gb, params N[] Kids);
@@ -141,7 +174,46 @@ public static class DemoData
         node.FileBytes = own;
         node.FileCount = own > 0 ? (int)(own / (3 * MB)) + 1 : 0;
         node.Size = own + kidBytes;
+        AddFiles(node);
+        node.TotalFiles = node.FileCount + kids.Sum(k => k.TotalFiles);
         return node;
+    }
+
+    static readonly string[] MixedFiles = ["data.pak", "app.exe", "archive.zip", "library.dll", "index.db", "notes.pdf", "photo.jpg", "bundle.js", "track.mp3"];
+
+    static string[] FileNames(string folder) => folder switch
+    {
+        "Videos" => ["clip.mp4", "stream.mkv", "clip.mp4", "edit.mov"],
+        "Pictures" => ["photo.jpg", "scan.png", "photo.jpg", "poster.psd"],
+        "Documents" => ["report.pdf", "slides.pptx", "backup.zip", "notes.docx"],
+        "Downloads" => ["archive.zip", "setup.exe", "manual.pdf"],
+        "Spotify" => ["track.ogg", "cache.db"],
+        "npm-cache" or "Code" => ["package.tgz", "bundle.js", "source.json"],
+        "Steam" or "Epic Games" or "Docker" => ["data.pak", "textures.pak", "game.exe", "music.ogg", "intro.mp4"],
+        "Windows" or "WinSxS" or "System32" or "SysWOW64" or "Installer" or "Windows.old" or "Microsoft" or "Microsoft Office"
+            or "NVIDIA Corporation" or "Adobe" => ["library.dll", "app.exe", "package.cab", "library.dll", "store.dat"],
+        _ => MixedFiles,
+    };
+
+    /// <summary>Splits a folder's own bytes into made-up files, using the "biggest files" that belong in it.</summary>
+    static void AddFiles(SpaceNode node)
+    {
+        if (node.FileBytes <= 0) return;
+        foreach (var b in BigFiles().Where(b => Path.GetDirectoryName(b.FullPath) == node.FullPath))
+            node.Files.Add(new SpaceFile(Path.GetFileName(b.FullPath), b.Size, FileKinds.Of(b.FullPath)));
+
+        long left = node.FileBytes - node.Files.Sum(f => f.Size), small = left / 10;
+        var names = FileNames(node.Name);
+        left -= small;
+        for (int i = 0; i < 30 && left > 20 * MB && node.Files.Count + 10 < node.FileCount; i++)
+        {
+            long size = left / 7;
+            var name = names[i % names.Length];
+            node.Files.Add(new SpaceFile($"{Path.GetFileNameWithoutExtension(name)}-{i + 1:00}{Path.GetExtension(name)}", size, FileKinds.Of(name)));
+            left -= size;
+        }
+        node.Files.Sort((a, b) => b.Size.CompareTo(a.Size));
+        node.SmallFiles = [new(FileKinds.Of(names[0]), small + left, node.FileCount - node.Files.Count)];
     }
 
     public static IReadOnlyList<BigFile> BigFiles() =>

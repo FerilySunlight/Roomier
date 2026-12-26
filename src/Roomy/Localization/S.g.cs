@@ -442,12 +442,6 @@ public static class S
     /// <summary>Couldn't map that drive: </summary>
     public static string CantMapDrive => Loc.Get("CantMapDrive");
 
-    /// <summary>System files (pagefile, hibernation &amp; co.)</summary>
-    public static string SystemFiles => Loc.Get("SystemFiles");
-
-    /// <summary>Files in this folder ({0})</summary>
-    public static string FilesInFolder => Loc.Get("FilesInFolder");
-
     /// <summary>Docker's disk. Manage it in Docker.</summary>
     public static string DockerDisk => Loc.Get("DockerDisk");
 
@@ -459,6 +453,66 @@ public static class S
 
     /// <summary>Locked system files Roomy can't look inside</summary>
     public static string LockedSystemFiles => Loc.Get("LockedSystemFiles");
+
+    /// <summary>Name</summary>
+    public static string ColumnName => Loc.Get("ColumnName");
+
+    /// <summary>Size</summary>
+    public static string ColumnSize => Loc.Get("ColumnSize");
+
+    /// <summary>% of parent</summary>
+    public static string ColumnPercent => Loc.Get("ColumnPercent");
+
+    /// <summary>Files</summary>
+    public static string ColumnFiles => Loc.Get("ColumnFiles");
+
+    /// <summary>Folders</summary>
+    public static string TabFolders => Loc.Get("TabFolders");
+
+    /// <summary>Smaller files ({0})</summary>
+    public static string SmallerFiles => Loc.Get("SmallerFiles");
+
+    /// <summary>Disk map</summary>
+    public static string DiskMap => Loc.Get("DiskMap");
+
+    /// <summary>Double-click to zoom in or open a file, Backspace to go up</summary>
+    public static string DiskMapHint => Loc.Get("DiskMapHint");
+
+    /// <summary>Show only this type</summary>
+    public static string HighlightKind => Loc.Get("HighlightKind");
+
+    /// <summary>Moved to the Recycle Bin: {0}</summary>
+    public static string MovedToBin => Loc.Get("MovedToBin");
+
+    /// <summary>Couldn't move {0} to the Recycle Bin. It may be in use.</summary>
+    public static string CantRecycle => Loc.Get("CantRecycle");
+
+    /// <summary>Video</summary>
+    public static string KindVideo => Loc.Get("KindVideo");
+
+    /// <summary>Images</summary>
+    public static string KindImage => Loc.Get("KindImage");
+
+    /// <summary>Audio</summary>
+    public static string KindAudio => Loc.Get("KindAudio");
+
+    /// <summary>Archives</summary>
+    public static string KindArchive => Loc.Get("KindArchive");
+
+    /// <summary>Programs</summary>
+    public static string KindApp => Loc.Get("KindApp");
+
+    /// <summary>Documents</summary>
+    public static string KindDocument => Loc.Get("KindDocument");
+
+    /// <summary>Code</summary>
+    public static string KindCode => Loc.Get("KindCode");
+
+    /// <summary>Data</summary>
+    public static string KindData => Loc.Get("KindData");
+
+    /// <summary>Other</summary>
+    public static string KindOther => Loc.Get("KindOther");
 
     /// <summary>today</summary>
     public static string Today => Loc.Get("Today");
@@ -819,4 +873,562 @@ public static class S
 
     /// <summary>When Roomy opens, it asks GitHub for the latest version number. Nothing is downloaded or installed, and nothing about your PC is sent.</summary>
     public static string CheckForUpdatesHint => Loc.Get("CheckForUpdatesHint");
+
+    /// <summary>Deep Clean</summary>
+    public static string TabDeepClean => Loc.Get("TabDeepClean");
+
+    /// <summary>Apply</summary>
+    public static string DeepApply => Loc.Get("DeepApply");
+
+    /// <summary>Selected: {0} · {1}</summary>
+    public static string DeepSelected => Loc.Get("DeepSelected");
+
+    /// <summary>Checking sizes…</summary>
+    public static string DeepMeasuring => Loc.Get("DeepMeasuring");
+
+    /// <summary>Cleaning…</summary>
+    public static string DeepCleaning => Loc.Get("DeepCleaning");
+
+    /// <summary>Clean</summary>
+    public static string DeepAlreadyClean => Loc.Get("DeepAlreadyClean");
+
+    /// <summary>Size needs admin</summary>
+    public static string DeepSizeUnknown => Loc.Get("DeepSizeUnknown");
+
+    /// <summary>Windows will ask for admin rights</summary>
+    public static string DeepNeedsAdmin => Loc.Get("DeepNeedsAdmin");
+
+    /// <summary>Clean the selected items?</summary>
+    public static string DeepConfirmTitle => Loc.Get("DeepConfirmTitle");
+
+    /// <summary>This can't be undone. Files in use are skipped.</summary>
+    public static string DeepConfirmBody => Loc.Get("DeepConfirmBody");
+
+    /// <summary>Windows will ask for admin rights for some items.</summary>
+    public static string DeepConfirmAdmin => Loc.Get("DeepConfirmAdmin");
+
+    /// <summary>Done, {0} freed.</summary>
+    public static string DeepDone => Loc.Get("DeepDone");
+
+    /// <summary>Items that need admin rights were skipped.</summary>
+    public static string DeepDeclined => Loc.Get("DeepDeclined");
+
+    /// <summary>App caches</summary>
+    public static string DeepGroupCaches => Loc.Get("DeepGroupCaches");
+
+    /// <summary>Rebuilt automatically. Close the apps first to clean more.</summary>
+    public static string DeepGroupCachesHint => Loc.Get("DeepGroupCachesHint");
+
+    /// <summary>Windows</summary>
+    public static string DeepGroupWindows => Loc.Get("DeepGroupWindows");
+
+    /// <summary>Temporary files and logs that only an administrator can clean.</summary>
+    public static string DeepGroupWindowsHint => Loc.Get("DeepGroupWindowsHint");
+
+    /// <summary>Activity history</summary>
+    public static string DeepGroupHistory => Loc.Get("DeepGroupHistory");
+
+    /// <summary>Frees almost no space. This is about privacy.</summary>
+    public static string DeepGroupHistoryHint => Loc.Get("DeepGroupHistoryHint");
+
+    /// <summary>Temporary files</summary>
+    public static string DeepTemp => Loc.Get("DeepTemp");
+
+    /// <summary>Your Temp folder. Files newer than a day are kept.</summary>
+    public static string DeepTempDesc => Loc.Get("DeepTempDesc");
+
+    /// <summary>Browser caches</summary>
+    public static string DeepBrowsers => Loc.Get("DeepBrowsers");
+
+    /// <summary>Chrome, Edge, Brave, Vivaldi, Yandex, Opera, Firefox and others. Passwords, cookies and history are kept.</summary>
+    public static string DeepBrowsersDesc => Loc.Get("DeepBrowsersDesc");
+
+    /// <summary>Graphics shader caches</summary>
+    public static string DeepShaders => Loc.Get("DeepShaders");
+
+    /// <summary>DirectX, NVIDIA and AMD. Games may stutter or load longer the first time.</summary>
+    public static string DeepShadersDesc => Loc.Get("DeepShadersDesc");
+
+    /// <summary>Steam cache and logs</summary>
+    public static string DeepSteam => Loc.Get("DeepSteam");
+
+    /// <summary>Library covers, avatars, web cache, logs and crash dumps. Games and saves aren't touched.</summary>
+    public static string DeepSteamDesc => Loc.Get("DeepSteamDesc");
+
+    /// <summary>Discord and Origin</summary>
+    public static string DeepApps => Loc.Get("DeepApps");
+
+    /// <summary>Cached images and pages. You stay signed in.</summary>
+    public static string DeepAppsDesc => Loc.Get("DeepAppsDesc");
+
+    /// <summary>Windows internet cache</summary>
+    public static string DeepInternet => Loc.Get("DeepInternet");
+
+    /// <summary>Web files saved by Windows apps, and downloaded certificate lists.</summary>
+    public static string DeepInternetDesc => Loc.Get("DeepInternetDesc");
+
+    /// <summary>Thumbnails and icons</summary>
+    public static string DeepThumbnails => Loc.Get("DeepThumbnails");
+
+    /// <summary>File Explorer redraws them, so folders with photos open slower at first.</summary>
+    public static string DeepThumbnailsDesc => Loc.Get("DeepThumbnailsDesc");
+
+    /// <summary>App logs</summary>
+    public static string DeepAppLogs => Loc.Get("DeepAppLogs");
+
+    /// <summary>.NET usage logs, traces and crash reports.</summary>
+    public static string DeepAppLogsDesc => Loc.Get("DeepAppLogsDesc");
+
+    /// <summary>Windows temp folder</summary>
+    public static string DeepWindowsTemp => Loc.Get("DeepWindowsTemp");
+
+    /// <summary>C:\Windows\Temp. Files newer than a day are kept.</summary>
+    public static string DeepWindowsTempDesc => Loc.Get("DeepWindowsTempDesc");
+
+    /// <summary>Downloaded updates</summary>
+    public static string DeepUpdates => Loc.Get("DeepUpdates");
+
+    /// <summary>Windows Update downloads again whatever it still needs.</summary>
+    public static string DeepUpdatesDesc => Loc.Get("DeepUpdatesDesc");
+
+    /// <summary>Delivery Optimization</summary>
+    public static string DeepDelivery => Loc.Get("DeepDelivery");
+
+    /// <summary>Update files kept to share with other PCs, and their logs.</summary>
+    public static string DeepDeliveryDesc => Loc.Get("DeepDeliveryDesc");
+
+    /// <summary>Windows log files</summary>
+    public static string DeepWindowsLogs => Loc.Get("DeepWindowsLogs");
+
+    /// <summary>Setup, update and component logs. Only useful when looking into a problem.</summary>
+    public static string DeepWindowsLogsDesc => Loc.Get("DeepWindowsLogsDesc");
+
+    /// <summary>System crash dumps</summary>
+    public static string DeepDumps => Loc.Get("DeepDumps");
+
+    /// <summary>Leave this off if you're looking into blue screens.</summary>
+    public static string DeepDumpsDesc => Loc.Get("DeepDumpsDesc");
+
+    /// <summary>Driver installer leftovers</summary>
+    public static string DeepDrivers => Loc.Get("DeepDrivers");
+
+    /// <summary>Unpacked files in C:\AMD, C:\NVIDIA and C:\Intel. Installed drivers aren't touched.</summary>
+    public static string DeepDriversDesc => Loc.Get("DeepDriversDesc");
+
+    /// <summary>Prefetch</summary>
+    public static string DeepPrefetch => Loc.Get("DeepPrefetch");
+
+    /// <summary>Usually best left alone: apps start slower until Windows rebuilds it.</summary>
+    public static string DeepPrefetchDesc => Loc.Get("DeepPrefetchDesc");
+
+    /// <summary>Event logs</summary>
+    public static string DeepEventLogs => Loc.Get("DeepEventLogs");
+
+    /// <summary>Application, System and PowerShell. Past errors can't be looked up afterwards. The Security log is kept.</summary>
+    public static string DeepEventLogsDesc => Loc.Get("DeepEventLogsDesc");
+
+    /// <summary>Recent files</summary>
+    public static string DeepRecent => Loc.Get("DeepRecent");
+
+    /// <summary>The list of recently opened files. The files and pinned items stay.</summary>
+    public static string DeepRecentDesc => Loc.Get("DeepRecentDesc");
+
+    /// <summary>Run and search history</summary>
+    public static string DeepRunSearch => Loc.Get("DeepRunSearch");
+
+    /// <summary>Commands typed in Win+R and searches in File Explorer.</summary>
+    public static string DeepRunSearchDesc => Loc.Get("DeepRunSearchDesc");
+
+    /// <summary>App launch history</summary>
+    public static string DeepAppUsage => Loc.Get("DeepAppUsage");
+
+    /// <summary>Launch counts, cached app names and compatibility records. Resets the most used apps in Start.</summary>
+    public static string DeepAppUsageDesc => Loc.Get("DeepAppUsageDesc");
+
+    /// <summary>Done.</summary>
+    public static string DeepDoneNoSpace => Loc.Get("DeepDoneNoSpace");
+
+    /// <summary>Live tile cache</summary>
+    public static string DeepTiles => Loc.Get("DeepTiles");
+
+    /// <summary>For Start in Windows 10. Tiles are rebuilt after you sign in again.</summary>
+    public static string DeepTilesDesc => Loc.Get("DeepTilesDesc");
+
+    /// <summary>Diagnostic files</summary>
+    public static string DeepDiagnostics => Loc.Get("DeepDiagnostics");
+
+    /// <summary>Windows setup logs and recorded traces (.etl). Only useful when looking into a problem.</summary>
+    public static string DeepDiagnosticsDesc => Loc.Get("DeepDiagnosticsDesc");
+
+    /// <summary>Windows setup leftovers</summary>
+    public static string DeepWindowsSetup => Loc.Get("DeepWindowsSetup");
+
+    /// <summary>Leave this off during an upgrade, or if you may want to go back to the previous version of Windows.</summary>
+    public static string DeepWindowsSetupDesc => Loc.Get("DeepWindowsSetupDesc");
+
+    /// <summary>Fast Search</summary>
+    public static string TabFastSearch => Loc.Get("TabFastSearch");
+
+    /// <summary>Search files and folders</summary>
+    public static string SearchPlaceholder => Loc.Get("SearchPlaceholder");
+
+    /// <summary>RegEx</summary>
+    public static string SearchRegex => Loc.Get("SearchRegex");
+
+    /// <summary>Treat the text as a regular expression</summary>
+    public static string SearchRegexHint => Loc.Get("SearchRegexHint");
+
+    /// <summary>Match Path</summary>
+    public static string SearchMatchPath => Loc.Get("SearchMatchPath");
+
+    /// <summary>Search the whole path, not only the name</summary>
+    public static string SearchMatchPathHint => Loc.Get("SearchMatchPathHint");
+
+    /// <summary>Match Case</summary>
+    public static string SearchMatchCase => Loc.Get("SearchMatchCase");
+
+    /// <summary>Tell capital and small letters apart</summary>
+    public static string SearchMatchCaseHint => Loc.Get("SearchMatchCaseHint");
+
+    /// <summary>Path</summary>
+    public static string ColumnPath => Loc.Get("ColumnPath");
+
+    /// <summary>Date modified</summary>
+    public static string ColumnModified => Loc.Get("ColumnModified");
+
+    /// <summary>Open file</summary>
+    public static string SearchOpen => Loc.Get("SearchOpen");
+
+    /// <summary>Open folder in File Explorer</summary>
+    public static string SearchOpenFolder => Loc.Get("SearchOpenFolder");
+
+    /// <summary>This is a folder. Everything inside it goes too.</summary>
+    public static string SearchFolderWarning => Loc.Get("SearchFolderWarning");
+
+    /// <summary>Found: {0}</summary>
+    public static string SearchFound => Loc.Get("SearchFound");
+
+    /// <summary>Found: {0}. Showing the first {1}.</summary>
+    public static string SearchFoundMany => Loc.Get("SearchFoundMany");
+
+    /// <summary>Nothing found</summary>
+    public static string SearchNothing => Loc.Get("SearchNothing");
+
+    /// <summary>Everything isn't installed</summary>
+    public static string SearchNotInstalled => Loc.Get("SearchNotInstalled");
+
+    /// <summary>Fast Search uses Everything, a free app by voidtools that finds files instantly. Install it, then try again.</summary>
+    public static string SearchNotInstalledHint => Loc.Get("SearchNotInstalledHint");
+
+    /// <summary>Everything isn't running</summary>
+    public static string SearchNotRunning => Loc.Get("SearchNotRunning");
+
+    /// <summary>Fast Search needs it running in the background. Start it and the search continues by itself.</summary>
+    public static string SearchNotRunningHint => Loc.Get("SearchNotRunningHint");
+
+    /// <summary>Everything isn't responding</summary>
+    public static string SearchNotResponding => Loc.Get("SearchNotResponding");
+
+    /// <summary>It may still be indexing your drives or busy with a big search. Results will appear when it's done.</summary>
+    public static string SearchNotRespondingHint => Loc.Get("SearchNotRespondingHint");
+
+    /// <summary>Start Everything</summary>
+    public static string SearchStart => Loc.Get("SearchStart");
+
+    /// <summary>Get Everything</summary>
+    public static string SearchDownload => Loc.Get("SearchDownload");
+
+    /// <summary>Try again</summary>
+    public static string SearchRetry => Loc.Get("SearchRetry");
+
+    /// <summary>Updates live</summary>
+    public static string SearchLive => Loc.Get("SearchLive");
+
+    /// <summary>Hide future dates</summary>
+    public static string SearchHideFuture => Loc.Get("SearchHideFuture");
+
+    /// <summary>Leave out files with a wrong date, like 2080 or 2147, so the newest ones are on top</summary>
+    public static string SearchHideFutureHint => Loc.Get("SearchHideFutureHint");
+
+    /// <summary>Tools</summary>
+    public static string TabTools => Loc.Get("TabTools");
+
+    /// <summary>Find</summary>
+    public static string ToolFind => Loc.Get("ToolFind");
+
+    /// <summary>Stop</summary>
+    public static string ToolStop => Loc.Get("ToolStop");
+
+    /// <summary>Refresh</summary>
+    public static string ToolRefresh => Loc.Get("ToolRefresh");
+
+    /// <summary>Working…</summary>
+    public static string ToolWorking => Loc.Get("ToolWorking");
+
+    /// <summary>Stopped</summary>
+    public static string ToolStopped => Loc.Get("ToolStopped");
+
+    /// <summary>Nothing found</summary>
+    public static string ToolNothing => Loc.Get("ToolNothing");
+
+    /// <summary>That folder doesn't exist</summary>
+    public static string ToolNoFolder => Loc.Get("ToolNoFolder");
+
+    /// <summary>Choose a folder</summary>
+    public static string ToolPickFolder => Loc.Get("ToolPickFolder");
+
+    /// <summary>Choose a file</summary>
+    public static string ToolPickFile => Loc.Get("ToolPickFile");
+
+    /// <summary>Tick all extra copies</summary>
+    public static string ToolTickAll => Loc.Get("ToolTickAll");
+
+    /// <summary>Removed: {0} · {1}.</summary>
+    public static string ToolRemoved => Loc.Get("ToolRemoved");
+
+    /// <summary>Skipped: {0}, in use or changed.</summary>
+    public static string ToolNotRemoved => Loc.Get("ToolNotRemoved");
+
+    /// <summary>Duplicate files</summary>
+    public static string ToolDuplicates => Loc.Get("ToolDuplicates");
+
+    /// <summary>Finds files with exactly the same content. One copy always stays. Program and project folders are skipped.</summary>
+    public static string ToolDuplicatesHint => Loc.Get("ToolDuplicatesHint");
+
+    /// <summary>All duplicates from 1 MB</summary>
+    public static string DupByContent => Loc.Get("DupByContent");
+
+    /// <summary>Copies like (1), (2)</summary>
+    public static string DupByName => Loc.Get("DupByName");
+
+    /// <summary>{0} compared</summary>
+    public static string DupCompared => Loc.Get("DupCompared");
+
+    /// <summary>{0} extra</summary>
+    public static string DupExtra => Loc.Get("DupExtra");
+
+    /// <summary>One copy has to stay</summary>
+    public static string DupKeepOne => Loc.Get("DupKeepOne");
+
+    /// <summary>Downloads</summary>
+    public static string ToolDownloads => Loc.Get("ToolDownloads");
+
+    /// <summary>What's lying in Downloads, by type or by age. Telegram's downloads are listed file by file.</summary>
+    public static string ToolDownloadsHint => Loc.Get("ToolDownloadsHint");
+
+    /// <summary>By type</summary>
+    public static string DownByType => Loc.Get("DownByType");
+
+    /// <summary>By age</summary>
+    public static string DownByAge => Loc.Get("DownByAge");
+
+    /// <summary>This week</summary>
+    public static string DownWeek => Loc.Get("DownWeek");
+
+    /// <summary>This month</summary>
+    public static string DownMonth => Loc.Get("DownMonth");
+
+    /// <summary>Up to half a year</summary>
+    public static string DownHalfYear => Loc.Get("DownHalfYear");
+
+    /// <summary>Older</summary>
+    public static string DownOlder => Loc.Get("DownOlder");
+
+    /// <summary>Developer caches</summary>
+    public static string ToolDev => Loc.Get("ToolDev");
+
+    /// <summary>Shared tool caches, and build folders of the projects in the folder below. Tools download or build them again.</summary>
+    public static string ToolDevHint => Loc.Get("ToolDevHint");
+
+    /// <summary>Shared caches</summary>
+    public static string DevShared => Loc.Get("DevShared");
+
+    /// <summary>Build folders in projects</summary>
+    public static string DevProjects => Loc.Get("DevProjects");
+
+    /// <summary>AI models: downloaded again only when you ask</summary>
+    public static string DevModels => Loc.Get("DevModels");
+
+    /// <summary>project changed {0}</summary>
+    public static string DevTouched => Loc.Get("DevTouched");
+
+    /// <summary>Programs</summary>
+    public static string ToolPrograms => Loc.Get("ToolPrograms");
+
+    /// <summary>Starts the program's own uninstaller, then looks for folders it left behind.</summary>
+    public static string ToolProgramsHint => Loc.Get("ToolProgramsHint");
+
+    /// <summary>Installed</summary>
+    public static string ProgInstalled => Loc.Get("ProgInstalled");
+
+    /// <summary>Uninstall</summary>
+    public static string ProgUninstall => Loc.Get("ProgUninstall");
+
+    /// <summary>Uninstall {0}?</summary>
+    public static string ProgConfirm => Loc.Get("ProgConfirm");
+
+    /// <summary>The program's own uninstaller will open.</summary>
+    public static string ProgConfirmBody => Loc.Get("ProgConfirmBody");
+
+    /// <summary>Left behind by {0}</summary>
+    public static string ProgLeftovers => Loc.Get("ProgLeftovers");
+
+    /// <summary>Move these leftovers to the Recycle Bin?</summary>
+    public static string ProgLeftoversConfirm => Loc.Get("ProgLeftoversConfirm");
+
+    /// <summary>{0} is gone, nothing left behind</summary>
+    public static string ProgGone => Loc.Get("ProgGone");
+
+    /// <summary>What grew</summary>
+    public static string ToolGrowth => Loc.Get("ToolGrowth");
+
+    /// <summary>Compares folder sizes with an earlier scan. Every scan here and in Space map is remembered on this PC for two months.</summary>
+    public static string ToolGrowthHint => Loc.Get("ToolGrowthHint");
+
+    /// <summary>First scan saved. Come back later and scan again to see what changed.</summary>
+    public static string GrowFirst => Loc.Get("GrowFirst");
+
+    /// <summary>Since {0}</summary>
+    public static string GrowSince => Loc.Get("GrowSince");
+
+    /// <summary>Grew</summary>
+    public static string GrowGrew => Loc.Get("GrowGrew");
+
+    /// <summary>Shrank</summary>
+    public static string GrowShrank => Loc.Get("GrowShrank");
+
+    /// <summary>No folder changed by 50 MB or more</summary>
+    public static string GrowSame => Loc.Get("GrowSame");
+
+    /// <summary>What's writing to disk</summary>
+    public static string ToolActivity => Loc.Get("ToolActivity");
+
+    /// <summary>Shows live which program writes which file. Windows asks for admin rights, because only an administrator may see this.</summary>
+    public static string ToolActivityHint => Loc.Get("ToolActivityHint");
+
+    /// <summary>Start</summary>
+    public static string ActStart => Loc.Get("ActStart");
+
+    /// <summary>Waiting for files…</summary>
+    public static string ActWaiting => Loc.Get("ActWaiting");
+
+    /// <summary>Files so far: {0}</summary>
+    public static string ActListening => Loc.Get("ActListening");
+
+    /// <summary>Startup</summary>
+    public static string ToolStartup => Loc.Get("ToolStartup");
+
+    /// <summary>Programs that start with Windows. Turning one off is the same as in Task Manager and deletes nothing.</summary>
+    public static string ToolStartupHint => Loc.Get("ToolStartupHint");
+
+    /// <summary>Just for you</summary>
+    public static string StartMine => Loc.Get("StartMine");
+
+    /// <summary>For all users: changed in Windows Settings</summary>
+    public static string StartEveryone => Loc.Get("StartEveryone");
+
+    /// <summary>Off</summary>
+    public static string StartOff => Loc.Get("StartOff");
+
+    /// <summary>Settings</summary>
+    public static string StartSettings => Loc.Get("StartSettings");
+
+    /// <summary>Who's using a file</summary>
+    public static string ToolLocks => Loc.Get("ToolLocks");
+
+    /// <summary>Shows which program has a file or folder open, when it can't be deleted or moved.</summary>
+    public static string ToolLocksHint => Loc.Get("ToolLocksHint");
+
+    /// <summary>Choose a file or folder first</summary>
+    public static string LockPick => Loc.Get("LockPick");
+
+    /// <summary>No program is using it</summary>
+    public static string LockFree => Loc.Get("LockFree");
+
+    /// <summary>Close it</summary>
+    public static string LockClose => Loc.Get("LockClose");
+
+    /// <summary>{0} has no window to close. End it in Task Manager if you're sure.</summary>
+    public static string LockNoWindow => Loc.Get("LockNoWindow");
+
+    /// <summary>{0} is still open. It may be asking to save something.</summary>
+    public static string LockStillOpen => Loc.Get("LockStillOpen");
+
+    /// <summary>Overview</summary>
+    public static string TabOverview => Loc.Get("TabOverview");
+
+    /// <summary>More</summary>
+    public static string OverMore => Loc.Get("OverMore");
+
+    /// <summary>Nothing here</summary>
+    public static string OverNothing => Loc.Get("OverNothing");
+
+    /// <summary>System, locked</summary>
+    public static string OverSystem => Loc.Get("OverSystem");
+
+    /// <summary>Caches and temp files</summary>
+    public static string OverCache => Loc.Get("OverCache");
+
+    /// <summary>Safe to clean, apps make them again</summary>
+    public static string OverCacheHint => Loc.Get("OverCacheHint");
+
+    /// <summary>Files from 100 MB up</summary>
+    public static string OverBigHint => Loc.Get("OverBigHint");
+
+    /// <summary>Everything in your Downloads folder</summary>
+    public static string OverDownloadsHint => Loc.Get("OverDownloadsHint");
+
+    /// <summary>Sizes as the installers report them</summary>
+    public static string OverProgramsHint => Loc.Get("OverProgramsHint");
+
+    /// <summary>Still takes up space until emptied</summary>
+    public static string OverBinHint => Loc.Get("OverBinHint");
+
+    /// <summary>Empty</summary>
+    public static string OverEmptyBin => Loc.Get("OverEmptyBin");
+
+    /// <summary>Empty the Recycle Bin?</summary>
+    public static string OverEmptyBinConfirm => Loc.Get("OverEmptyBinConfirm");
+
+    /// <summary>Extra copies</summary>
+    public static string OverCopies => Loc.Get("OverCopies");
+
+    /// <summary>Like (1) and (2), with the same content</summary>
+    public static string OverCopiesHint => Loc.Get("OverCopiesHint");
+
+    /// <summary>Big files</summary>
+    public static string ToolBigFiles => Loc.Get("ToolBigFiles");
+
+    /// <summary>The biggest files on the drive picked on Overview or Space map. Look before you delete: some belong to programs.</summary>
+    public static string ToolBigFilesHint => Loc.Get("ToolBigFilesHint");
+
+    /// <summary>From {0}</summary>
+    public static string BigFrom => Loc.Get("BigFrom");
+
+    /// <summary>All types</summary>
+    public static string BigAllTypes => Loc.Get("BigAllTypes");
+
+    /// <summary>Recycle Bin</summary>
+    public static string ToolBin => Loc.Get("ToolBin");
+
+    /// <summary>What's in the Recycle Bin. Put single items back, or delete them for good.</summary>
+    public static string ToolBinHint => Loc.Get("ToolBinHint");
+
+    /// <summary>Tick all</summary>
+    public static string BinTickAll => Loc.Get("BinTickAll");
+
+    /// <summary>deleted {0}</summary>
+    public static string BinDeleted => Loc.Get("BinDeleted");
+
+    /// <summary>Restore</summary>
+    public static string BinRestore => Loc.Get("BinRestore");
+
+    /// <summary>The Recycle Bin is empty</summary>
+    public static string BinEmpty => Loc.Get("BinEmpty");
+
+    /// <summary>Restored: {0}</summary>
+    public static string BinRestored => Loc.Get("BinRestored");
+
+    /// <summary>Can't restore {0}: there's already something with that name</summary>
+    public static string BinOccupied => Loc.Get("BinOccupied");
 }

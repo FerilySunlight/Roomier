@@ -439,12 +439,6 @@
   <data name="CantMapDrive" xml:space="preserve">
     <value>无法绘制该磁盘的空间地图：</value>
   </data>
-  <data name="SystemFiles" xml:space="preserve">
-    <value>系统文件（页面文件、休眠文件等）</value>
-  </data>
-  <data name="FilesInFolder" xml:space="preserve">
-    <value>此文件夹中的文件（{0}）</value>
-  </data>
   <data name="DockerDisk" xml:space="preserve">
     <value>Docker 的磁盘。请在 Docker 中管理。</value>
   </data>
@@ -456,6 +450,66 @@
   </data>
   <data name="LockedSystemFiles" xml:space="preserve">
     <value>被锁定的系统文件，Roomy 无法查看其中的内容</value>
+  </data>
+  <data name="ColumnName" xml:space="preserve">
+    <value>名称</value>
+  </data>
+  <data name="ColumnSize" xml:space="preserve">
+    <value>大小</value>
+  </data>
+  <data name="ColumnPercent" xml:space="preserve">
+    <value>占上级 %</value>
+  </data>
+  <data name="ColumnFiles" xml:space="preserve">
+    <value>文件数</value>
+  </data>
+  <data name="TabFolders" xml:space="preserve">
+    <value>文件夹</value>
+  </data>
+  <data name="SmallerFiles" xml:space="preserve">
+    <value>较小的文件（{0}）</value>
+  </data>
+  <data name="DiskMap" xml:space="preserve">
+    <value>磁盘地图</value>
+  </data>
+  <data name="DiskMapHint" xml:space="preserve">
+    <value>双击进入文件夹或打开文件，按 Backspace 返回上级</value>
+  </data>
+  <data name="HighlightKind" xml:space="preserve">
+    <value>仅突出显示此类型</value>
+  </data>
+  <data name="MovedToBin" xml:space="preserve">
+    <value>已移至回收站：{0}</value>
+  </data>
+  <data name="CantRecycle" xml:space="preserve">
+    <value>无法将 {0} 移至回收站，它可能正在使用中。</value>
+  </data>
+  <data name="KindVideo" xml:space="preserve">
+    <value>视频</value>
+  </data>
+  <data name="KindImage" xml:space="preserve">
+    <value>图片</value>
+  </data>
+  <data name="KindAudio" xml:space="preserve">
+    <value>音频</value>
+  </data>
+  <data name="KindArchive" xml:space="preserve">
+    <value>压缩包</value>
+  </data>
+  <data name="KindApp" xml:space="preserve">
+    <value>程序</value>
+  </data>
+  <data name="KindDocument" xml:space="preserve">
+    <value>文档</value>
+  </data>
+  <data name="KindCode" xml:space="preserve">
+    <value>代码</value>
+  </data>
+  <data name="KindData" xml:space="preserve">
+    <value>数据</value>
+  </data>
+  <data name="KindOther" xml:space="preserve">
+    <value>其他</value>
   </data>
   <data name="Today" xml:space="preserve">
     <value>今天</value>
@@ -816,5 +870,563 @@
   </data>
   <data name="CheckForUpdatesHint" xml:space="preserve">
     <value>Roomy 打开时会向 GitHub 查询最新版本号。不会下载或安装任何内容，也不会发送你电脑的任何信息。</value>
+  </data>
+  <data name="TabDeepClean" xml:space="preserve">
+    <value>深度清理</value>
+  </data>
+  <data name="DeepApply" xml:space="preserve">
+    <value>应用</value>
+  </data>
+  <data name="DeepSelected" xml:space="preserve">
+    <value>已选：{0} · {1}</value>
+  </data>
+  <data name="DeepMeasuring" xml:space="preserve">
+    <value>正在计算大小…</value>
+  </data>
+  <data name="DeepCleaning" xml:space="preserve">
+    <value>正在清理…</value>
+  </data>
+  <data name="DeepAlreadyClean" xml:space="preserve">
+    <value>已干净</value>
+  </data>
+  <data name="DeepSizeUnknown" xml:space="preserve">
+    <value>需管理员查看大小</value>
+  </data>
+  <data name="DeepNeedsAdmin" xml:space="preserve">
+    <value>Windows 将请求管理员权限</value>
+  </data>
+  <data name="DeepConfirmTitle" xml:space="preserve">
+    <value>清理所选项目？</value>
+  </data>
+  <data name="DeepConfirmBody" xml:space="preserve">
+    <value>此操作无法撤消。正在使用的文件将被跳过。</value>
+  </data>
+  <data name="DeepConfirmAdmin" xml:space="preserve">
+    <value>部分项目需要管理员权限，Windows 会进行询问。</value>
+  </data>
+  <data name="DeepDone" xml:space="preserve">
+    <value>完成，已释放 {0}。</value>
+  </data>
+  <data name="DeepDeclined" xml:space="preserve">
+    <value>需要管理员权限的项目已跳过。</value>
+  </data>
+  <data name="DeepGroupCaches" xml:space="preserve">
+    <value>应用缓存</value>
+  </data>
+  <data name="DeepGroupCachesHint" xml:space="preserve">
+    <value>会自动重建。先关闭应用可清理更多。</value>
+  </data>
+  <data name="DeepGroupWindows" xml:space="preserve">
+    <value>Windows</value>
+  </data>
+  <data name="DeepGroupWindowsHint" xml:space="preserve">
+    <value>只有管理员才能清理的临时文件和日志。</value>
+  </data>
+  <data name="DeepGroupHistory" xml:space="preserve">
+    <value>活动历史</value>
+  </data>
+  <data name="DeepGroupHistoryHint" xml:space="preserve">
+    <value>几乎不释放空间，主要用于保护隐私。</value>
+  </data>
+  <data name="DeepTemp" xml:space="preserve">
+    <value>临时文件</value>
+  </data>
+  <data name="DeepTempDesc" xml:space="preserve">
+    <value>您的 Temp 文件夹。保留一天内的文件。</value>
+  </data>
+  <data name="DeepBrowsers" xml:space="preserve">
+    <value>浏览器缓存</value>
+  </data>
+  <data name="DeepBrowsersDesc" xml:space="preserve">
+    <value>Chrome、Edge、Brave、Vivaldi、Yandex、Opera、Firefox 等。保留密码、Cookie 和历史记录。</value>
+  </data>
+  <data name="DeepShaders" xml:space="preserve">
+    <value>显卡着色器缓存</value>
+  </data>
+  <data name="DeepShadersDesc" xml:space="preserve">
+    <value>DirectX、NVIDIA 和 AMD。游戏首次运行可能卡顿或加载较慢。</value>
+  </data>
+  <data name="DeepSteam" xml:space="preserve">
+    <value>Steam 缓存和日志</value>
+  </data>
+  <data name="DeepSteamDesc" xml:space="preserve">
+    <value>库封面、头像、网页缓存、日志和崩溃转储。不影响游戏和存档。</value>
+  </data>
+  <data name="DeepApps" xml:space="preserve">
+    <value>Discord 和 Origin</value>
+  </data>
+  <data name="DeepAppsDesc" xml:space="preserve">
+    <value>缓存的图片和页面。保持登录状态。</value>
+  </data>
+  <data name="DeepInternet" xml:space="preserve">
+    <value>Windows 网络缓存</value>
+  </data>
+  <data name="DeepInternetDesc" xml:space="preserve">
+    <value>Windows 应用保存的网页文件和已下载的证书列表。</value>
+  </data>
+  <data name="DeepThumbnails" xml:space="preserve">
+    <value>缩略图和图标</value>
+  </data>
+  <data name="DeepThumbnailsDesc" xml:space="preserve">
+    <value>资源管理器会重新生成，因此照片文件夹起初打开较慢。</value>
+  </data>
+  <data name="DeepAppLogs" xml:space="preserve">
+    <value>应用日志</value>
+  </data>
+  <data name="DeepAppLogsDesc" xml:space="preserve">
+    <value>.NET 使用日志、跟踪和崩溃报告。</value>
+  </data>
+  <data name="DeepWindowsTemp" xml:space="preserve">
+    <value>Windows 临时文件夹</value>
+  </data>
+  <data name="DeepWindowsTempDesc" xml:space="preserve">
+    <value>C:\Windows\Temp。保留一天内的文件。</value>
+  </data>
+  <data name="DeepUpdates" xml:space="preserve">
+    <value>已下载的更新</value>
+  </data>
+  <data name="DeepUpdatesDesc" xml:space="preserve">
+    <value>Windows 更新会重新下载仍需要的内容。</value>
+  </data>
+  <data name="DeepDelivery" xml:space="preserve">
+    <value>传递优化</value>
+  </data>
+  <data name="DeepDeliveryDesc" xml:space="preserve">
+    <value>为与其他电脑共享而保留的更新文件及其日志。</value>
+  </data>
+  <data name="DeepWindowsLogs" xml:space="preserve">
+    <value>Windows 日志文件</value>
+  </data>
+  <data name="DeepWindowsLogsDesc" xml:space="preserve">
+    <value>安装、更新和组件日志。仅在排查问题时有用。</value>
+  </data>
+  <data name="DeepDumps" xml:space="preserve">
+    <value>系统崩溃转储</value>
+  </data>
+  <data name="DeepDumpsDesc" xml:space="preserve">
+    <value>如果正在排查蓝屏，请勿勾选。</value>
+  </data>
+  <data name="DeepDrivers" xml:space="preserve">
+    <value>驱动安装残留</value>
+  </data>
+  <data name="DeepDriversDesc" xml:space="preserve">
+    <value>C:\AMD、C:\NVIDIA 和 C:\Intel 中的解压文件。不影响已安装的驱动。</value>
+  </data>
+  <data name="DeepPrefetch" xml:space="preserve">
+    <value>预读取文件</value>
+  </data>
+  <data name="DeepPrefetchDesc" xml:space="preserve">
+    <value>通常建议保留：在 Windows 重建之前，应用启动会变慢。</value>
+  </data>
+  <data name="DeepEventLogs" xml:space="preserve">
+    <value>事件日志</value>
+  </data>
+  <data name="DeepEventLogsDesc" xml:space="preserve">
+    <value>应用程序、系统和 PowerShell。之后将无法查看过去的错误。保留安全日志。</value>
+  </data>
+  <data name="DeepRecent" xml:space="preserve">
+    <value>最近使用的文件</value>
+  </data>
+  <data name="DeepRecentDesc" xml:space="preserve">
+    <value>最近打开的文件列表。保留文件本身和固定项。</value>
+  </data>
+  <data name="DeepRunSearch" xml:space="preserve">
+    <value>运行和搜索历史</value>
+  </data>
+  <data name="DeepRunSearchDesc" xml:space="preserve">
+    <value>Win+R 中输入的命令和资源管理器中的搜索。</value>
+  </data>
+  <data name="DeepAppUsage" xml:space="preserve">
+    <value>应用启动历史</value>
+  </data>
+  <data name="DeepAppUsageDesc" xml:space="preserve">
+    <value>启动次数、应用名称缓存和兼容性记录。会重置“开始”菜单中的最常用应用。</value>
+  </data>
+  <data name="DeepDoneNoSpace" xml:space="preserve">
+    <value>完成。</value>
+  </data>
+  <data name="DeepTiles" xml:space="preserve">
+    <value>动态磁贴缓存</value>
+  </data>
+  <data name="DeepTilesDesc" xml:space="preserve">
+    <value>适用于 Windows 10 的“开始”菜单。重新登录后会重建磁贴。</value>
+  </data>
+  <data name="DeepDiagnostics" xml:space="preserve">
+    <value>诊断文件</value>
+  </data>
+  <data name="DeepDiagnosticsDesc" xml:space="preserve">
+    <value>Windows 安装日志和已记录的跟踪 (.etl)。仅在排查问题时有用。</value>
+  </data>
+  <data name="DeepWindowsSetup" xml:space="preserve">
+    <value>Windows 安装残留</value>
+  </data>
+  <data name="DeepWindowsSetupDesc" xml:space="preserve">
+    <value>升级期间或可能要回退到以前的 Windows 版本时，请勿勾选。</value>
+  </data>
+  <data name="TabFastSearch" xml:space="preserve">
+    <value>快速搜索</value>
+  </data>
+  <data name="SearchPlaceholder" xml:space="preserve">
+    <value>搜索文件和文件夹</value>
+  </data>
+  <data name="SearchRegex" xml:space="preserve">
+    <value>正则</value>
+  </data>
+  <data name="SearchRegexHint" xml:space="preserve">
+    <value>将文本视为正则表达式</value>
+  </data>
+  <data name="SearchMatchPath" xml:space="preserve">
+    <value>匹配路径</value>
+  </data>
+  <data name="SearchMatchPathHint" xml:space="preserve">
+    <value>搜索完整路径，而不仅是名称</value>
+  </data>
+  <data name="SearchMatchCase" xml:space="preserve">
+    <value>区分大小写</value>
+  </data>
+  <data name="SearchMatchCaseHint" xml:space="preserve">
+    <value>区分大写和小写字母</value>
+  </data>
+  <data name="ColumnPath" xml:space="preserve">
+    <value>路径</value>
+  </data>
+  <data name="ColumnModified" xml:space="preserve">
+    <value>修改日期</value>
+  </data>
+  <data name="SearchOpen" xml:space="preserve">
+    <value>打开文件</value>
+  </data>
+  <data name="SearchOpenFolder" xml:space="preserve">
+    <value>在资源管理器中打开文件夹</value>
+  </data>
+  <data name="SearchFolderWarning" xml:space="preserve">
+    <value>这是文件夹，其中的所有内容也会一起移动。</value>
+  </data>
+  <data name="SearchFound" xml:space="preserve">
+    <value>找到：{0}</value>
+  </data>
+  <data name="SearchFoundMany" xml:space="preserve">
+    <value>找到：{0}。显示前 {1} 项。</value>
+  </data>
+  <data name="SearchNothing" xml:space="preserve">
+    <value>未找到任何内容</value>
+  </data>
+  <data name="SearchNotInstalled" xml:space="preserve">
+    <value>未安装 Everything</value>
+  </data>
+  <data name="SearchNotInstalledHint" xml:space="preserve">
+    <value>快速搜索使用 voidtools 的免费应用 Everything 即时查找文件。安装后请重试。</value>
+  </data>
+  <data name="SearchNotRunning" xml:space="preserve">
+    <value>Everything 未运行</value>
+  </data>
+  <data name="SearchNotRunningHint" xml:space="preserve">
+    <value>快速搜索需要它在后台运行。启动后搜索会自动继续。</value>
+  </data>
+  <data name="SearchNotResponding" xml:space="preserve">
+    <value>Everything 没有响应</value>
+  </data>
+  <data name="SearchNotRespondingHint" xml:space="preserve">
+    <value>它可能仍在为驱动器建立索引或正忙于大型搜索。完成后会显示结果。</value>
+  </data>
+  <data name="SearchStart" xml:space="preserve">
+    <value>启动 Everything</value>
+  </data>
+  <data name="SearchDownload" xml:space="preserve">
+    <value>获取 Everything</value>
+  </data>
+  <data name="SearchRetry" xml:space="preserve">
+    <value>重试</value>
+  </data>
+  <data name="SearchLive" xml:space="preserve">
+    <value>实时更新</value>
+  </data>
+  <data name="SearchHideFuture" xml:space="preserve">
+    <value>隐藏未来日期</value>
+  </data>
+  <data name="SearchHideFutureHint" xml:space="preserve">
+    <value>隐藏日期错误的文件（如 2080 或 2147 年），让最新文件显示在最上方</value>
+  </data>
+  <data name="TabTools" xml:space="preserve">
+    <value>Tools</value>
+  </data>
+  <data name="ToolFind" xml:space="preserve">
+    <value>Find</value>
+  </data>
+  <data name="ToolStop" xml:space="preserve">
+    <value>Stop</value>
+  </data>
+  <data name="ToolRefresh" xml:space="preserve">
+    <value>Refresh</value>
+  </data>
+  <data name="ToolWorking" xml:space="preserve">
+    <value>Working…</value>
+  </data>
+  <data name="ToolStopped" xml:space="preserve">
+    <value>Stopped</value>
+  </data>
+  <data name="ToolNothing" xml:space="preserve">
+    <value>Nothing found</value>
+  </data>
+  <data name="ToolNoFolder" xml:space="preserve">
+    <value>That folder doesn't exist</value>
+  </data>
+  <data name="ToolPickFolder" xml:space="preserve">
+    <value>Choose a folder</value>
+  </data>
+  <data name="ToolPickFile" xml:space="preserve">
+    <value>Choose a file</value>
+  </data>
+  <data name="ToolTickAll" xml:space="preserve">
+    <value>Tick all extra copies</value>
+  </data>
+  <data name="ToolRemoved" xml:space="preserve">
+    <value>Removed: {0} · {1}.</value>
+  </data>
+  <data name="ToolNotRemoved" xml:space="preserve">
+    <value>Skipped: {0}, in use or changed.</value>
+  </data>
+  <data name="ToolDuplicates" xml:space="preserve">
+    <value>Duplicate files</value>
+  </data>
+  <data name="ToolDuplicatesHint" xml:space="preserve">
+    <value>Finds files with exactly the same content. One copy always stays. Program and project folders are skipped.</value>
+  </data>
+  <data name="DupByContent" xml:space="preserve">
+    <value>All duplicates from 1 MB</value>
+  </data>
+  <data name="DupByName" xml:space="preserve">
+    <value>Copies like (1), (2)</value>
+  </data>
+  <data name="DupCompared" xml:space="preserve">
+    <value>{0} compared</value>
+  </data>
+  <data name="DupExtra" xml:space="preserve">
+    <value>{0} extra</value>
+  </data>
+  <data name="DupKeepOne" xml:space="preserve">
+    <value>One copy has to stay</value>
+  </data>
+  <data name="ToolDownloads" xml:space="preserve">
+    <value>Downloads</value>
+  </data>
+  <data name="ToolDownloadsHint" xml:space="preserve">
+    <value>What's lying in Downloads, by type or by age. Telegram's downloads are listed file by file.</value>
+  </data>
+  <data name="DownByType" xml:space="preserve">
+    <value>By type</value>
+  </data>
+  <data name="DownByAge" xml:space="preserve">
+    <value>By age</value>
+  </data>
+  <data name="DownWeek" xml:space="preserve">
+    <value>This week</value>
+  </data>
+  <data name="DownMonth" xml:space="preserve">
+    <value>This month</value>
+  </data>
+  <data name="DownHalfYear" xml:space="preserve">
+    <value>Up to half a year</value>
+  </data>
+  <data name="DownOlder" xml:space="preserve">
+    <value>Older</value>
+  </data>
+  <data name="ToolDev" xml:space="preserve">
+    <value>Developer caches</value>
+  </data>
+  <data name="ToolDevHint" xml:space="preserve">
+    <value>Shared tool caches, and build folders of the projects in the folder below. Tools download or build them again.</value>
+  </data>
+  <data name="DevShared" xml:space="preserve">
+    <value>Shared caches</value>
+  </data>
+  <data name="DevProjects" xml:space="preserve">
+    <value>Build folders in projects</value>
+  </data>
+  <data name="DevModels" xml:space="preserve">
+    <value>AI models: downloaded again only when you ask</value>
+  </data>
+  <data name="DevTouched" xml:space="preserve">
+    <value>project changed {0}</value>
+  </data>
+  <data name="ToolPrograms" xml:space="preserve">
+    <value>Programs</value>
+  </data>
+  <data name="ToolProgramsHint" xml:space="preserve">
+    <value>Starts the program's own uninstaller, then looks for folders it left behind.</value>
+  </data>
+  <data name="ProgInstalled" xml:space="preserve">
+    <value>Installed</value>
+  </data>
+  <data name="ProgUninstall" xml:space="preserve">
+    <value>Uninstall</value>
+  </data>
+  <data name="ProgConfirm" xml:space="preserve">
+    <value>Uninstall {0}?</value>
+  </data>
+  <data name="ProgConfirmBody" xml:space="preserve">
+    <value>The program's own uninstaller will open.</value>
+  </data>
+  <data name="ProgLeftovers" xml:space="preserve">
+    <value>Left behind by {0}</value>
+  </data>
+  <data name="ProgLeftoversConfirm" xml:space="preserve">
+    <value>Move these leftovers to the Recycle Bin?</value>
+  </data>
+  <data name="ProgGone" xml:space="preserve">
+    <value>{0} is gone, nothing left behind</value>
+  </data>
+  <data name="ToolGrowth" xml:space="preserve">
+    <value>What grew</value>
+  </data>
+  <data name="ToolGrowthHint" xml:space="preserve">
+    <value>Compares folder sizes with an earlier scan. Every scan here and in Space map is remembered on this PC for two months.</value>
+  </data>
+  <data name="GrowFirst" xml:space="preserve">
+    <value>First scan saved. Come back later and scan again to see what changed.</value>
+  </data>
+  <data name="GrowSince" xml:space="preserve">
+    <value>Since {0}</value>
+  </data>
+  <data name="GrowGrew" xml:space="preserve">
+    <value>Grew</value>
+  </data>
+  <data name="GrowShrank" xml:space="preserve">
+    <value>Shrank</value>
+  </data>
+  <data name="GrowSame" xml:space="preserve">
+    <value>No folder changed by 50 MB or more</value>
+  </data>
+  <data name="ToolActivity" xml:space="preserve">
+    <value>What's writing to disk</value>
+  </data>
+  <data name="ToolActivityHint" xml:space="preserve">
+    <value>Shows live which program writes which file. Windows asks for admin rights, because only an administrator may see this.</value>
+  </data>
+  <data name="ActStart" xml:space="preserve">
+    <value>Start</value>
+  </data>
+  <data name="ActWaiting" xml:space="preserve">
+    <value>Waiting for files…</value>
+  </data>
+  <data name="ActListening" xml:space="preserve">
+    <value>Files so far: {0}</value>
+  </data>
+  <data name="ToolStartup" xml:space="preserve">
+    <value>Startup</value>
+  </data>
+  <data name="ToolStartupHint" xml:space="preserve">
+    <value>Programs that start with Windows. Turning one off is the same as in Task Manager and deletes nothing.</value>
+  </data>
+  <data name="StartMine" xml:space="preserve">
+    <value>Just for you</value>
+  </data>
+  <data name="StartEveryone" xml:space="preserve">
+    <value>For all users: changed in Windows Settings</value>
+  </data>
+  <data name="StartOff" xml:space="preserve">
+    <value>Off</value>
+  </data>
+  <data name="StartSettings" xml:space="preserve">
+    <value>Settings</value>
+  </data>
+  <data name="ToolLocks" xml:space="preserve">
+    <value>Who's using a file</value>
+  </data>
+  <data name="ToolLocksHint" xml:space="preserve">
+    <value>Shows which program has a file or folder open, when it can't be deleted or moved.</value>
+  </data>
+  <data name="LockPick" xml:space="preserve">
+    <value>Choose a file or folder first</value>
+  </data>
+  <data name="LockFree" xml:space="preserve">
+    <value>No program is using it</value>
+  </data>
+  <data name="LockClose" xml:space="preserve">
+    <value>Close it</value>
+  </data>
+  <data name="LockNoWindow" xml:space="preserve">
+    <value>{0} has no window to close. End it in Task Manager if you're sure.</value>
+  </data>
+  <data name="LockStillOpen" xml:space="preserve">
+    <value>{0} is still open. It may be asking to save something.</value>
+  </data>
+  <data name="TabOverview" xml:space="preserve">
+    <value>Overview</value>
+  </data>
+  <data name="OverMore" xml:space="preserve">
+    <value>More</value>
+  </data>
+  <data name="OverNothing" xml:space="preserve">
+    <value>Nothing here</value>
+  </data>
+  <data name="OverSystem" xml:space="preserve">
+    <value>System, locked</value>
+  </data>
+  <data name="OverCache" xml:space="preserve">
+    <value>Caches and temp files</value>
+  </data>
+  <data name="OverCacheHint" xml:space="preserve">
+    <value>Safe to clean, apps make them again</value>
+  </data>
+  <data name="OverBigHint" xml:space="preserve">
+    <value>Files from 100 MB up</value>
+  </data>
+  <data name="OverDownloadsHint" xml:space="preserve">
+    <value>Everything in your Downloads folder</value>
+  </data>
+  <data name="OverProgramsHint" xml:space="preserve">
+    <value>Sizes as the installers report them</value>
+  </data>
+  <data name="OverBinHint" xml:space="preserve">
+    <value>Still takes up space until emptied</value>
+  </data>
+  <data name="OverEmptyBin" xml:space="preserve">
+    <value>Empty</value>
+  </data>
+  <data name="OverEmptyBinConfirm" xml:space="preserve">
+    <value>Empty the Recycle Bin?</value>
+  </data>
+  <data name="OverCopies" xml:space="preserve">
+    <value>Extra copies</value>
+  </data>
+  <data name="OverCopiesHint" xml:space="preserve">
+    <value>Like (1) and (2), with the same content</value>
+  </data>
+  <data name="ToolBigFiles" xml:space="preserve">
+    <value>Big files</value>
+  </data>
+  <data name="ToolBigFilesHint" xml:space="preserve">
+    <value>The biggest files on the drive picked on Overview or Space map. Look before you delete: some belong to programs.</value>
+  </data>
+  <data name="BigFrom" xml:space="preserve">
+    <value>From {0}</value>
+  </data>
+  <data name="BigAllTypes" xml:space="preserve">
+    <value>All types</value>
+  </data>
+  <data name="ToolBin" xml:space="preserve">
+    <value>Recycle Bin</value>
+  </data>
+  <data name="ToolBinHint" xml:space="preserve">
+    <value>What's in the Recycle Bin. Put single items back, or delete them for good.</value>
+  </data>
+  <data name="BinTickAll" xml:space="preserve">
+    <value>Tick all</value>
+  </data>
+  <data name="BinDeleted" xml:space="preserve">
+    <value>deleted {0}</value>
+  </data>
+  <data name="BinRestore" xml:space="preserve">
+    <value>Restore</value>
+  </data>
+  <data name="BinEmpty" xml:space="preserve">
+    <value>The Recycle Bin is empty</value>
+  </data>
+  <data name="BinRestored" xml:space="preserve">
+    <value>Restored: {0}</value>
+  </data>
+  <data name="BinOccupied" xml:space="preserve">
+    <value>Can't restore {0}: there's already something with that name</value>
   </data>
 </root>

@@ -48,6 +48,18 @@ public partial class App : Application
             Shutdown();
             return;
         }
+        // The elevated half of Deep Clean, started by a normal Roomy that waits for the exit code.
+        if (args is [DeepClean.Argument, var ids])
+        {
+            Shutdown(await Task.Run(() => { try { return DeepClean.RunFromCommandLine(ids); } catch { return -1; } }));
+            return;
+        }
+        // The elevated half of "What's writing to disk".
+        if (args is [FileActivity.Argument, var pipe])
+        {
+            Shutdown(await Task.Run(() => { try { return FileActivity.RunHelper(pipe); } catch { return -1; } }));
+            return;
+        }
         string? Arg(string name)
         {
             var i = Array.IndexOf(args, name);

@@ -32,6 +32,8 @@ public sealed class DesktopController : IDisposable
         _vm = vm;
         _quit = quit;
         Preferences = vm.IsDemo || Admin.IsElevated ? new() : _store.Load();
+        _vm.FastSearch.HideFuture = Preferences.HideFutureDates;
+        _vm.FastSearch.PropertyChanged += OnSearchChanged;
         _monitor = new(() => Preferences,
             () => _disposed || _vm.State is AppState.Scanning or AppState.Cleaning || _vm.SpaceMap.IsScanning,
             (title, body, tag) => !IsDemo && _notifications.Show(title, body, tag), Save);
@@ -41,6 +43,13 @@ public sealed class DesktopController : IDisposable
         _vm.SpaceMap.PropertyChanged += OnActivity;
         _vm.SettingsRequested += (_, _) => OpenSettings();
         Refresh();
+    }
+
+    void OnSearchChanged(object? sender, PropertyChangedEventArgs e)
+    {
+        if (e.PropertyName != nameof(FastSearchVM.HideFuture) || !CanConfigure) return;
+        try { Save(Preferences with { HideFutureDates = _vm.FastSearch.HideFuture }); }
+        catch (Exception ex) when (ex is IOException or UnauthorizedAccessException) { /* still works until Roomy is closed */ }
     }
 
     public void RegisterNotificationActivation() => _notifications.Initialize();

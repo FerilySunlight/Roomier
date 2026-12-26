@@ -29,7 +29,9 @@ public static class LeftoverFinder
         "Riot Games", "GOG.com", "Roomy", "Framecalm", "SquirrelTemp", "Downloaded Installations", "ElevatedDiagnostics",
     };
 
-    static string Norm(string s) => new(s.ToLowerInvariant().Where(char.IsLetterOrDigit).ToArray());
+    internal static bool IsShared(string folderName) => Never.Contains(folderName);
+
+    internal static string Norm(string s) => new(s.ToLowerInvariant().Where(char.IsLetterOrDigit).ToArray());
 
     /// <summary>Everything Windows knows is installed, as normalized names to match folders against.</summary>
     public static HashSet<string> InstalledNames()

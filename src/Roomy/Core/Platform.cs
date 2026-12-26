@@ -42,6 +42,37 @@ public static class Shell
         catch { }
     }
 
+    /// <summary>
+    /// Opens a file the way a double-click in File Explorer does: started from its own folder, and with
+    /// "How do you want to open this?" when no app is set for its type.
+    /// </summary>
+    public static void OpenFile(string path)
+    {
+        const int noAppForThisType = 1155; // ERROR_NO_ASSOCIATION
+        try
+        {
+            Process.Start(new ProcessStartInfo(path) { UseShellExecute = true, WorkingDirectory = Path.GetDirectoryName(path) ?? "" })?.Dispose();
+        }
+        catch (System.ComponentModel.Win32Exception ex) when (ex.NativeErrorCode == noAppForThisType)
+        {
+            // Takes the rest of the command line as the path, so no quotes.
+            try { Process.Start(Path.Combine(Environment.SystemDirectory, "rundll32.exe"), $"shell32.dll,OpenAs_RunDLL {path}")?.Dispose(); }
+            catch { }
+        }
+        catch { }
+    }
+
+    /// <summary>Shows a file or folder selected in the folder it's in.</summary>
+    public static void Select(string path)
+    {
+        try
+        {
+            if (Path.GetPathRoot(path) == path) Open(path); // a drive isn't in any folder
+            else if (FileOps.Exists(path)) Process.Start("explorer.exe", $"/select,\"{path}\"");
+        }
+        catch { }
+    }
+
     public static void Reveal(string path)
     {
         try

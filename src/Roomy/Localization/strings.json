@@ -1161,22 +1161,6 @@
       "pt-BR": "Não foi possível mapear essa unidade: "
     },
     {
-      "key": "SystemFiles",
-      "en": "System files (pagefile, hibernation & co.)",
-      "ru": "Системные файлы (файл подкачки, гибернация и др.)",
-      "zh-Hans": "系统文件（页面文件、休眠文件等）",
-      "vi": "Tệp hệ thống (pagefile, ngủ đông…)",
-      "pt-BR": "Arquivos do sistema (arquivo de paginação, hibernação etc.)"
-    },
-    {
-      "key": "FilesInFolder",
-      "en": "Files in this folder ({0})",
-      "ru": "Файлы в этой папке ({0})",
-      "zh-Hans": "此文件夹中的文件（{0}）",
-      "vi": "Tệp trong thư mục này ({0})",
-      "pt-BR": "Arquivos nesta pasta ({0})"
-    },
-    {
       "key": "DockerDisk",
       "en": "Docker's disk. Manage it in Docker.",
       "ru": "Диск Docker. Управляйте им в Docker.",
@@ -1207,6 +1191,166 @@
       "zh-Hans": "被锁定的系统文件，Roomy 无法查看其中的内容",
       "vi": "Tệp hệ thống bị khóa (không thể xem)",
       "pt-BR": "Arquivos do sistema bloqueados que o Roomy não consegue abrir"
+    },
+    {
+      "key": "ColumnName",
+      "en": "Name",
+      "ru": "Имя",
+      "zh-Hans": "名称",
+      "vi": "Tên",
+      "pt-BR": "Nome"
+    },
+    {
+      "key": "ColumnSize",
+      "en": "Size",
+      "ru": "Размер",
+      "zh-Hans": "大小",
+      "vi": "Kích thước",
+      "pt-BR": "Tamanho"
+    },
+    {
+      "key": "ColumnPercent",
+      "en": "% of parent",
+      "ru": "% от папки",
+      "zh-Hans": "占上级 %",
+      "vi": "% thư mục mẹ",
+      "pt-BR": "% da pasta"
+    },
+    {
+      "key": "ColumnFiles",
+      "en": "Files",
+      "ru": "Файлов",
+      "zh-Hans": "文件数",
+      "vi": "Số tệp",
+      "pt-BR": "Arquivos"
+    },
+    {
+      "key": "TabFolders",
+      "en": "Folders",
+      "ru": "Папки",
+      "zh-Hans": "文件夹",
+      "vi": "Thư mục",
+      "pt-BR": "Pastas"
+    },
+    {
+      "key": "SmallerFiles",
+      "en": "Smaller files ({0})",
+      "ru": "Мелкие файлы ({0})",
+      "zh-Hans": "较小的文件（{0}）",
+      "vi": "Các tệp nhỏ ({0})",
+      "pt-BR": "Arquivos menores ({0})"
+    },
+    {
+      "key": "DiskMap",
+      "en": "Disk map",
+      "ru": "Карта диска",
+      "zh-Hans": "磁盘地图",
+      "vi": "Bản đồ ổ đĩa",
+      "pt-BR": "Mapa do disco"
+    },
+    {
+      "key": "DiskMapHint",
+      "en": "Double-click to zoom in or open a file, Backspace to go up",
+      "ru": "Двойной щелчок — внутрь папки или открыть файл, Backspace — назад",
+      "zh-Hans": "双击进入文件夹或打开文件，按 Backspace 返回上级",
+      "vi": "Nhấp đúp để vào thư mục hoặc mở tệp, Backspace để quay lên",
+      "pt-BR": "Clique duplo para entrar ou abrir um arquivo, Backspace para subir"
+    },
+    {
+      "key": "HighlightKind",
+      "en": "Show only this type",
+      "ru": "Показать только этот тип",
+      "zh-Hans": "仅突出显示此类型",
+      "vi": "Chỉ hiện loại này",
+      "pt-BR": "Mostrar só este tipo"
+    },
+    {
+      "key": "MovedToBin",
+      "en": "Moved to the Recycle Bin: {0}",
+      "ru": "Перемещено в корзину: {0}",
+      "zh-Hans": "已移至回收站：{0}",
+      "vi": "Đã chuyển vào Thùng rác: {0}",
+      "pt-BR": "Movido para a Lixeira: {0}"
+    },
+    {
+      "key": "CantRecycle",
+      "en": "Couldn't move {0} to the Recycle Bin. It may be in use.",
+      "ru": "Не удалось переместить {0} в корзину. Возможно, объект используется.",
+      "zh-Hans": "无法将 {0} 移至回收站，它可能正在使用中。",
+      "vi": "Không thể chuyển {0} vào Thùng rác. Có thể mục này đang được sử dụng.",
+      "pt-BR": "Não foi possível mover {0} para a Lixeira. O item pode estar em uso."
+    },
+    {
+      "key": "KindVideo",
+      "en": "Video",
+      "ru": "Видео",
+      "zh-Hans": "视频",
+      "vi": "Video",
+      "pt-BR": "Vídeo"
+    },
+    {
+      "key": "KindImage",
+      "en": "Images",
+      "ru": "Изображения",
+      "zh-Hans": "图片",
+      "vi": "Hình ảnh",
+      "pt-BR": "Imagens"
+    },
+    {
+      "key": "KindAudio",
+      "en": "Audio",
+      "ru": "Аудио",
+      "zh-Hans": "音频",
+      "vi": "Âm thanh",
+      "pt-BR": "Áudio"
+    },
+    {
+      "key": "KindArchive",
+      "en": "Archives",
+      "ru": "Архивы",
+      "zh-Hans": "压缩包",
+      "vi": "Tệp nén",
+      "pt-BR": "Compactados"
+    },
+    {
+      "key": "KindApp",
+      "en": "Programs",
+      "ru": "Программы",
+      "zh-Hans": "程序",
+      "vi": "Chương trình",
+      "pt-BR": "Programas"
+    },
+    {
+      "key": "KindDocument",
+      "en": "Documents",
+      "ru": "Документы",
+      "zh-Hans": "文档",
+      "vi": "Tài liệu",
+      "pt-BR": "Documentos"
+    },
+    {
+      "key": "KindCode",
+      "en": "Code",
+      "ru": "Код",
+      "zh-Hans": "代码",
+      "vi": "Mã nguồn",
+      "pt-BR": "Código"
+    },
+    {
+      "key": "KindData",
+      "en": "Data",
+      "ru": "Данные",
+      "zh-Hans": "数据",
+      "vi": "Dữ liệu",
+      "pt-BR": "Dados"
+    },
+    {
+      "key": "KindOther",
+      "en": "Other",
+      "ru": "Другое",
+      "zh-Hans": "其他",
+      "vi": "Khác",
+      "pt-BR": "Outros"
     },
     {
       "key": "Today",
@@ -2167,6 +2311,1212 @@
       "zh-Hans": "Roomy 打开时会向 GitHub 查询最新版本号。不会下载或安装任何内容，也不会发送你电脑的任何信息。",
       "vi": "Khi mở, Roomy hỏi GitHub số phiên bản mới nhất. Không tải hay cài đặt gì, và không gửi thông tin nào về máy của bạn.",
       "pt-BR": "Quando abre, o Roomy pergunta ao GitHub qual é a versão mais recente. Nada é baixado ou instalado, e nada sobre o seu PC é enviado."
+    },
+    {
+      "key": "TabDeepClean",
+      "en": "Deep Clean",
+      "ru": "Глубокая очистка",
+      "zh-Hans": "深度清理",
+      "vi": "Dọn sâu",
+      "pt-BR": "Limpeza profunda"
+    },
+    {
+      "key": "DeepApply",
+      "en": "Apply",
+      "ru": "Применить",
+      "zh-Hans": "应用",
+      "vi": "Áp dụng",
+      "pt-BR": "Aplicar"
+    },
+    {
+      "key": "DeepSelected",
+      "en": "Selected: {0} · {1}",
+      "ru": "Выбрано: {0} · {1}",
+      "zh-Hans": "已选：{0} · {1}",
+      "vi": "Đã chọn: {0} · {1}",
+      "pt-BR": "Selecionados: {0} · {1}"
+    },
+    {
+      "key": "DeepMeasuring",
+      "en": "Checking sizes…",
+      "ru": "Считаем размеры…",
+      "zh-Hans": "正在计算大小…",
+      "vi": "Đang tính dung lượng…",
+      "pt-BR": "Calculando tamanhos…"
+    },
+    {
+      "key": "DeepCleaning",
+      "en": "Cleaning…",
+      "ru": "Очищаем…",
+      "zh-Hans": "正在清理…",
+      "vi": "Đang dọn…",
+      "pt-BR": "Limpando…"
+    },
+    {
+      "key": "DeepAlreadyClean",
+      "en": "Clean",
+      "ru": "Чисто",
+      "zh-Hans": "已干净",
+      "vi": "Đã sạch",
+      "pt-BR": "Limpo"
+    },
+    {
+      "key": "DeepSizeUnknown",
+      "en": "Size needs admin",
+      "ru": "Размер виден админу",
+      "zh-Hans": "需管理员查看大小",
+      "vi": "Cần quyền admin",
+      "pt-BR": "Tamanho requer admin"
+    },
+    {
+      "key": "DeepNeedsAdmin",
+      "en": "Windows will ask for admin rights",
+      "ru": "Windows запросит права администратора",
+      "zh-Hans": "Windows 将请求管理员权限",
+      "vi": "Windows sẽ hỏi quyền quản trị",
+      "pt-BR": "O Windows pedirá permissão de administrador"
+    },
+    {
+      "key": "DeepConfirmTitle",
+      "en": "Clean the selected items?",
+      "ru": "Очистить выбранное?",
+      "zh-Hans": "清理所选项目？",
+      "vi": "Dọn các mục đã chọn?",
+      "pt-BR": "Limpar os itens selecionados?"
+    },
+    {
+      "key": "DeepConfirmBody",
+      "en": "This can't be undone. Files in use are skipped.",
+      "ru": "Отменить это нельзя. Занятые файлы будут пропущены.",
+      "zh-Hans": "此操作无法撤消。正在使用的文件将被跳过。",
+      "vi": "Không thể hoàn tác. Các tệp đang dùng sẽ được bỏ qua.",
+      "pt-BR": "Isso não pode ser desfeito. Arquivos em uso são ignorados."
+    },
+    {
+      "key": "DeepConfirmAdmin",
+      "en": "Windows will ask for admin rights for some items.",
+      "ru": "Для части пунктов Windows запросит права администратора.",
+      "zh-Hans": "部分项目需要管理员权限，Windows 会进行询问。",
+      "vi": "Windows sẽ hỏi quyền quản trị cho một số mục.",
+      "pt-BR": "O Windows pedirá permissão de administrador para alguns itens."
+    },
+    {
+      "key": "DeepDone",
+      "en": "Done, {0} freed.",
+      "ru": "Готово, освобождено {0}.",
+      "zh-Hans": "完成，已释放 {0}。",
+      "vi": "Xong, đã giải phóng {0}.",
+      "pt-BR": "Pronto, {0} liberados."
+    },
+    {
+      "key": "DeepDeclined",
+      "en": "Items that need admin rights were skipped.",
+      "ru": "Пункты, требующие прав администратора, пропущены.",
+      "zh-Hans": "需要管理员权限的项目已跳过。",
+      "vi": "Đã bỏ qua các mục cần quyền quản trị.",
+      "pt-BR": "Os itens que exigem administrador foram ignorados."
+    },
+    {
+      "key": "DeepGroupCaches",
+      "en": "App caches",
+      "ru": "Кэши программ",
+      "zh-Hans": "应用缓存",
+      "vi": "Bộ nhớ đệm ứng dụng",
+      "pt-BR": "Caches de aplicativos"
+    },
+    {
+      "key": "DeepGroupCachesHint",
+      "en": "Rebuilt automatically. Close the apps first to clean more.",
+      "ru": "Создаются заново сами. Закройте программы, чтобы очистить больше.",
+      "zh-Hans": "会自动重建。先关闭应用可清理更多。",
+      "vi": "Tự tạo lại. Hãy đóng ứng dụng trước để dọn được nhiều hơn.",
+      "pt-BR": "Recriados automaticamente. Feche os aplicativos antes para limpar mais."
+    },
+    {
+      "key": "DeepGroupWindows",
+      "en": "Windows",
+      "ru": "Windows",
+      "zh-Hans": "Windows",
+      "vi": "Windows",
+      "pt-BR": "Windows"
+    },
+    {
+      "key": "DeepGroupWindowsHint",
+      "en": "Temporary files and logs that only an administrator can clean.",
+      "ru": "Временные файлы и журналы, которые может очистить только администратор.",
+      "zh-Hans": "只有管理员才能清理的临时文件和日志。",
+      "vi": "Tệp tạm và nhật ký chỉ quản trị viên mới dọn được.",
+      "pt-BR": "Arquivos temporários e logs que só um administrador pode limpar."
+    },
+    {
+      "key": "DeepGroupHistory",
+      "en": "Activity history",
+      "ru": "История действий",
+      "zh-Hans": "活动历史",
+      "vi": "Lịch sử hoạt động",
+      "pt-BR": "Histórico de atividades"
+    },
+    {
+      "key": "DeepGroupHistoryHint",
+      "en": "Frees almost no space. This is about privacy.",
+      "ru": "Места почти не освобождает. Это про приватность.",
+      "zh-Hans": "几乎不释放空间，主要用于保护隐私。",
+      "vi": "Hầu như không giải phóng dung lượng, chủ yếu vì quyền riêng tư.",
+      "pt-BR": "Quase não libera espaço. É uma questão de privacidade."
+    },
+    {
+      "key": "DeepTemp",
+      "en": "Temporary files",
+      "ru": "Временные файлы",
+      "zh-Hans": "临时文件",
+      "vi": "Tệp tạm",
+      "pt-BR": "Arquivos temporários"
+    },
+    {
+      "key": "DeepTempDesc",
+      "en": "Your Temp folder. Files newer than a day are kept.",
+      "ru": "Ваша папка Temp. Файлы новее суток остаются.",
+      "zh-Hans": "您的 Temp 文件夹。保留一天内的文件。",
+      "vi": "Thư mục Temp của bạn. Giữ lại tệp mới hơn một ngày.",
+      "pt-BR": "Sua pasta Temp. Arquivos com menos de um dia são mantidos."
+    },
+    {
+      "key": "DeepBrowsers",
+      "en": "Browser caches",
+      "ru": "Кэши браузеров",
+      "zh-Hans": "浏览器缓存",
+      "vi": "Bộ nhớ đệm trình duyệt",
+      "pt-BR": "Caches de navegadores"
+    },
+    {
+      "key": "DeepBrowsersDesc",
+      "en": "Chrome, Edge, Brave, Vivaldi, Yandex, Opera, Firefox and others. Passwords, cookies and history are kept.",
+      "ru": "Chrome, Edge, Brave, Vivaldi, Яндекс, Opera, Firefox и другие. Пароли, cookie и история остаются.",
+      "zh-Hans": "Chrome、Edge、Brave、Vivaldi、Yandex、Opera、Firefox 等。保留密码、Cookie 和历史记录。",
+      "vi": "Chrome, Edge, Brave, Vivaldi, Yandex, Opera, Firefox và các trình duyệt khác. Giữ mật khẩu, cookie và lịch sử.",
+      "pt-BR": "Chrome, Edge, Brave, Vivaldi, Yandex, Opera, Firefox e outros. Senhas, cookies e histórico são mantidos."
+    },
+    {
+      "key": "DeepShaders",
+      "en": "Graphics shader caches",
+      "ru": "Кэши шейдеров",
+      "zh-Hans": "显卡着色器缓存",
+      "vi": "Bộ nhớ đệm shader",
+      "pt-BR": "Caches de shaders"
+    },
+    {
+      "key": "DeepShadersDesc",
+      "en": "DirectX, NVIDIA and AMD. Games may stutter or load longer the first time.",
+      "ru": "DirectX, NVIDIA и AMD. Первый запуск игр может быть дольше или с подтормаживаниями.",
+      "zh-Hans": "DirectX、NVIDIA 和 AMD。游戏首次运行可能卡顿或加载较慢。",
+      "vi": "DirectX, NVIDIA và AMD. Trò chơi có thể giật hoặc tải lâu hơn ở lần đầu.",
+      "pt-BR": "DirectX, NVIDIA e AMD. Os jogos podem travar ou demorar mais na primeira vez."
+    },
+    {
+      "key": "DeepSteam",
+      "en": "Steam cache and logs",
+      "ru": "Кэш и логи Steam",
+      "zh-Hans": "Steam 缓存和日志",
+      "vi": "Bộ nhớ đệm và nhật ký Steam",
+      "pt-BR": "Cache e logs do Steam"
+    },
+    {
+      "key": "DeepSteamDesc",
+      "en": "Library covers, avatars, web cache, logs and crash dumps. Games and saves aren't touched.",
+      "ru": "Обложки, аватары, веб-кэш, логи и дампы сбоев. Игры и сохранения не затрагиваются.",
+      "zh-Hans": "库封面、头像、网页缓存、日志和崩溃转储。不影响游戏和存档。",
+      "vi": "Ảnh bìa, ảnh đại diện, bộ nhớ đệm web, nhật ký và tệp lỗi. Không đụng đến trò chơi và bản lưu.",
+      "pt-BR": "Capas, avatares, cache web, logs e despejos de falhas. Jogos e saves não são afetados."
+    },
+    {
+      "key": "DeepApps",
+      "en": "Discord and Origin",
+      "ru": "Discord и Origin",
+      "zh-Hans": "Discord 和 Origin",
+      "vi": "Discord và Origin",
+      "pt-BR": "Discord e Origin"
+    },
+    {
+      "key": "DeepAppsDesc",
+      "en": "Cached images and pages. You stay signed in.",
+      "ru": "Кэш картинок и страниц. Вход в аккаунт сохраняется.",
+      "zh-Hans": "缓存的图片和页面。保持登录状态。",
+      "vi": "Hình ảnh và trang đã lưu đệm. Bạn vẫn đăng nhập.",
+      "pt-BR": "Imagens e páginas em cache. Você continua conectado."
+    },
+    {
+      "key": "DeepInternet",
+      "en": "Windows internet cache",
+      "ru": "Интернет-кэш Windows",
+      "zh-Hans": "Windows 网络缓存",
+      "vi": "Bộ nhớ đệm internet của Windows",
+      "pt-BR": "Cache de internet do Windows"
+    },
+    {
+      "key": "DeepInternetDesc",
+      "en": "Web files saved by Windows apps, and downloaded certificate lists.",
+      "ru": "Веб-файлы, сохранённые приложениями Windows, и загруженные списки сертификатов.",
+      "zh-Hans": "Windows 应用保存的网页文件和已下载的证书列表。",
+      "vi": "Tệp web do ứng dụng Windows lưu và danh sách chứng chỉ đã tải.",
+      "pt-BR": "Arquivos web salvos por apps do Windows e listas de certificados baixadas."
+    },
+    {
+      "key": "DeepThumbnails",
+      "en": "Thumbnails and icons",
+      "ru": "Эскизы и значки",
+      "zh-Hans": "缩略图和图标",
+      "vi": "Hình thu nhỏ và biểu tượng",
+      "pt-BR": "Miniaturas e ícones"
+    },
+    {
+      "key": "DeepThumbnailsDesc",
+      "en": "File Explorer redraws them, so folders with photos open slower at first.",
+      "ru": "Проводник создаст их заново, поэтому папки с фото сначала будут открываться медленнее.",
+      "zh-Hans": "资源管理器会重新生成，因此照片文件夹起初打开较慢。",
+      "vi": "File Explorer sẽ tạo lại nên ban đầu thư mục ảnh mở chậm hơn.",
+      "pt-BR": "O Explorador os recria, então pastas com fotos abrem mais devagar no início."
+    },
+    {
+      "key": "DeepAppLogs",
+      "en": "App logs",
+      "ru": "Логи программ",
+      "zh-Hans": "应用日志",
+      "vi": "Nhật ký ứng dụng",
+      "pt-BR": "Logs de aplicativos"
+    },
+    {
+      "key": "DeepAppLogsDesc",
+      "en": ".NET usage logs, traces and crash reports.",
+      "ru": "Логи .NET, трассировки и отчёты о сбоях.",
+      "zh-Hans": ".NET 使用日志、跟踪和崩溃报告。",
+      "vi": "Nhật ký .NET, dấu vết và báo cáo lỗi.",
+      "pt-BR": "Logs de uso do .NET, rastreamentos e relatórios de falhas."
+    },
+    {
+      "key": "DeepWindowsTemp",
+      "en": "Windows temp folder",
+      "ru": "Временная папка Windows",
+      "zh-Hans": "Windows 临时文件夹",
+      "vi": "Thư mục tạm của Windows",
+      "pt-BR": "Pasta temporária do Windows"
+    },
+    {
+      "key": "DeepWindowsTempDesc",
+      "en": "C:\\Windows\\Temp. Files newer than a day are kept.",
+      "ru": "C:\\Windows\\Temp. Файлы новее суток остаются.",
+      "zh-Hans": "C:\\Windows\\Temp。保留一天内的文件。",
+      "vi": "C:\\Windows\\Temp. Giữ lại tệp mới hơn một ngày.",
+      "pt-BR": "C:\\Windows\\Temp. Arquivos com menos de um dia são mantidos."
+    },
+    {
+      "key": "DeepUpdates",
+      "en": "Downloaded updates",
+      "ru": "Загруженные обновления",
+      "zh-Hans": "已下载的更新",
+      "vi": "Bản cập nhật đã tải",
+      "pt-BR": "Atualizações baixadas"
+    },
+    {
+      "key": "DeepUpdatesDesc",
+      "en": "Windows Update downloads again whatever it still needs.",
+      "ru": "Если что-то ещё нужно, Windows Update скачает это снова.",
+      "zh-Hans": "Windows 更新会重新下载仍需要的内容。",
+      "vi": "Windows Update sẽ tải lại những gì còn cần.",
+      "pt-BR": "O Windows Update baixa de novo o que ainda precisar."
+    },
+    {
+      "key": "DeepDelivery",
+      "en": "Delivery Optimization",
+      "ru": "Оптимизация доставки",
+      "zh-Hans": "传递优化",
+      "vi": "Tối ưu hóa phân phối",
+      "pt-BR": "Otimização de Entrega"
+    },
+    {
+      "key": "DeepDeliveryDesc",
+      "en": "Update files kept to share with other PCs, and their logs.",
+      "ru": "Файлы обновлений для раздачи другим ПК и их логи.",
+      "zh-Hans": "为与其他电脑共享而保留的更新文件及其日志。",
+      "vi": "Tệp cập nhật giữ lại để chia sẻ với PC khác và nhật ký.",
+      "pt-BR": "Arquivos de atualização guardados para compartilhar com outros PCs, e seus logs."
+    },
+    {
+      "key": "DeepWindowsLogs",
+      "en": "Windows log files",
+      "ru": "Файлы логов Windows",
+      "zh-Hans": "Windows 日志文件",
+      "vi": "Tệp nhật ký Windows",
+      "pt-BR": "Arquivos de log do Windows"
+    },
+    {
+      "key": "DeepWindowsLogsDesc",
+      "en": "Setup, update and component logs. Only useful when looking into a problem.",
+      "ru": "Логи установки, обновлений и компонентов. Нужны только при поиске неполадок.",
+      "zh-Hans": "安装、更新和组件日志。仅在排查问题时有用。",
+      "vi": "Nhật ký cài đặt, cập nhật và thành phần. Chỉ hữu ích khi tìm lỗi.",
+      "pt-BR": "Logs de instalação, atualização e componentes. Úteis só para investigar problemas."
+    },
+    {
+      "key": "DeepDumps",
+      "en": "System crash dumps",
+      "ru": "Дампы системных сбоев",
+      "zh-Hans": "系统崩溃转储",
+      "vi": "Tệp kết xuất lỗi hệ thống",
+      "pt-BR": "Despejos de falhas do sistema"
+    },
+    {
+      "key": "DeepDumpsDesc",
+      "en": "Leave this off if you're looking into blue screens.",
+      "ru": "Не включайте, если разбираетесь с синими экранами.",
+      "zh-Hans": "如果正在排查蓝屏，请勿勾选。",
+      "vi": "Đừng chọn nếu bạn đang tìm nguyên nhân màn hình xanh.",
+      "pt-BR": "Deixe desmarcado se estiver investigando telas azuis."
+    },
+    {
+      "key": "DeepDrivers",
+      "en": "Driver installer leftovers",
+      "ru": "Остатки установщиков драйверов",
+      "zh-Hans": "驱动安装残留",
+      "vi": "Tệp cài driver còn lại",
+      "pt-BR": "Restos de instaladores de drivers"
+    },
+    {
+      "key": "DeepDriversDesc",
+      "en": "Unpacked files in C:\\AMD, C:\\NVIDIA and C:\\Intel. Installed drivers aren't touched.",
+      "ru": "Распакованные файлы в C:\\AMD, C:\\NVIDIA и C:\\Intel. Установленные драйверы не затрагиваются.",
+      "zh-Hans": "C:\\AMD、C:\\NVIDIA 和 C:\\Intel 中的解压文件。不影响已安装的驱动。",
+      "vi": "Tệp giải nén trong C:\\AMD, C:\\NVIDIA và C:\\Intel. Không đụng đến driver đã cài.",
+      "pt-BR": "Arquivos extraídos em C:\\AMD, C:\\NVIDIA e C:\\Intel. Os drivers instalados não são afetados."
+    },
+    {
+      "key": "DeepPrefetch",
+      "en": "Prefetch",
+      "ru": "Prefetch",
+      "zh-Hans": "预读取文件",
+      "vi": "Prefetch",
+      "pt-BR": "Prefetch"
+    },
+    {
+      "key": "DeepPrefetchDesc",
+      "en": "Usually best left alone: apps start slower until Windows rebuilds it.",
+      "ru": "Обычно лучше не трогать: программы запускаются медленнее, пока Windows не создаст его заново.",
+      "zh-Hans": "通常建议保留：在 Windows 重建之前，应用启动会变慢。",
+      "vi": "Thường nên giữ: ứng dụng mở chậm hơn cho đến khi Windows tạo lại.",
+      "pt-BR": "Em geral é melhor manter: os apps abrem mais devagar até o Windows recriá-lo."
+    },
+    {
+      "key": "DeepEventLogs",
+      "en": "Event logs",
+      "ru": "Журналы событий",
+      "zh-Hans": "事件日志",
+      "vi": "Nhật ký sự kiện",
+      "pt-BR": "Logs de eventos"
+    },
+    {
+      "key": "DeepEventLogsDesc",
+      "en": "Application, System and PowerShell. Past errors can't be looked up afterwards. The Security log is kept.",
+      "ru": "Приложение, Система и PowerShell. Прошлые ошибки посмотреть уже не получится. Журнал безопасности остаётся.",
+      "zh-Hans": "应用程序、系统和 PowerShell。之后将无法查看过去的错误。保留安全日志。",
+      "vi": "Application, System và PowerShell. Sau đó không thể xem lại lỗi cũ. Giữ nhật ký Security.",
+      "pt-BR": "Aplicativo, Sistema e PowerShell. Depois não dá para consultar erros antigos. O log de Segurança é mantido."
+    },
+    {
+      "key": "DeepRecent",
+      "en": "Recent files",
+      "ru": "Недавние файлы",
+      "zh-Hans": "最近使用的文件",
+      "vi": "Tệp gần đây",
+      "pt-BR": "Arquivos recentes"
+    },
+    {
+      "key": "DeepRecentDesc",
+      "en": "The list of recently opened files. The files and pinned items stay.",
+      "ru": "Список недавно открытых файлов. Сами файлы и закреплённые элементы остаются.",
+      "zh-Hans": "最近打开的文件列表。保留文件本身和固定项。",
+      "vi": "Danh sách tệp mở gần đây. Giữ nguyên tệp và mục đã ghim.",
+      "pt-BR": "A lista de arquivos abertos recentemente. Os arquivos e itens fixados ficam."
+    },
+    {
+      "key": "DeepRunSearch",
+      "en": "Run and search history",
+      "ru": "История «Выполнить» и поиска",
+      "zh-Hans": "运行和搜索历史",
+      "vi": "Lịch sử Run và tìm kiếm",
+      "pt-BR": "Histórico de Executar e pesquisa"
+    },
+    {
+      "key": "DeepRunSearchDesc",
+      "en": "Commands typed in Win+R and searches in File Explorer.",
+      "ru": "Команды из Win+R и поисковые запросы в Проводнике.",
+      "zh-Hans": "Win+R 中输入的命令和资源管理器中的搜索。",
+      "vi": "Lệnh đã gõ trong Win+R và nội dung tìm trong File Explorer.",
+      "pt-BR": "Comandos digitados em Win+R e pesquisas no Explorador."
+    },
+    {
+      "key": "DeepAppUsage",
+      "en": "App launch history",
+      "ru": "История запуска программ",
+      "zh-Hans": "应用启动历史",
+      "vi": "Lịch sử mở ứng dụng",
+      "pt-BR": "Histórico de uso de apps"
+    },
+    {
+      "key": "DeepAppUsageDesc",
+      "en": "Launch counts, cached app names and compatibility records. Resets the most used apps in Start.",
+      "ru": "Счётчики запусков, кэш имён программ и записи совместимости. Сбросит часто используемые в меню «Пуск».",
+      "zh-Hans": "启动次数、应用名称缓存和兼容性记录。会重置“开始”菜单中的最常用应用。",
+      "vi": "Số lần mở, tên ứng dụng đã lưu và bản ghi tương thích. Đặt lại ứng dụng hay dùng trong Start.",
+      "pt-BR": "Contagens de abertura, nomes em cache e registros de compatibilidade. Redefine os mais usados do Iniciar."
+    },
+    {
+      "key": "DeepDoneNoSpace",
+      "en": "Done.",
+      "ru": "Готово.",
+      "zh-Hans": "完成。",
+      "vi": "Xong.",
+      "pt-BR": "Pronto."
+    },
+    {
+      "key": "DeepTiles",
+      "en": "Live tile cache",
+      "ru": "Кэш живых плиток",
+      "zh-Hans": "动态磁贴缓存",
+      "vi": "Bộ nhớ đệm ô động",
+      "pt-BR": "Cache de blocos dinâmicos"
+    },
+    {
+      "key": "DeepTilesDesc",
+      "en": "For Start in Windows 10. Tiles are rebuilt after you sign in again.",
+      "ru": "Для меню «Пуск» в Windows 10. Плитки обновятся после повторного входа в систему.",
+      "zh-Hans": "适用于 Windows 10 的“开始”菜单。重新登录后会重建磁贴。",
+      "vi": "Dành cho Start của Windows 10. Các ô được tạo lại sau khi đăng nhập lại.",
+      "pt-BR": "Para o Iniciar do Windows 10. Os blocos são recriados quando você entra de novo."
+    },
+    {
+      "key": "DeepDiagnostics",
+      "en": "Diagnostic files",
+      "ru": "Файлы диагностики",
+      "zh-Hans": "诊断文件",
+      "vi": "Tệp chẩn đoán",
+      "pt-BR": "Arquivos de diagnóstico"
+    },
+    {
+      "key": "DeepDiagnosticsDesc",
+      "en": "Windows setup logs and recorded traces (.etl). Only useful when looking into a problem.",
+      "ru": "Логи установки Windows и записанные трассировки (.etl). Нужны только при поиске неполадок.",
+      "zh-Hans": "Windows 安装日志和已记录的跟踪 (.etl)。仅在排查问题时有用。",
+      "vi": "Nhật ký cài đặt Windows và dấu vết đã ghi (.etl). Chỉ hữu ích khi tìm lỗi.",
+      "pt-BR": "Logs de instalação do Windows e rastreamentos gravados (.etl). Úteis só para investigar problemas."
+    },
+    {
+      "key": "DeepWindowsSetup",
+      "en": "Windows setup leftovers",
+      "ru": "Остатки установки Windows",
+      "zh-Hans": "Windows 安装残留",
+      "vi": "Tệp cài đặt Windows còn lại",
+      "pt-BR": "Restos da instalação do Windows"
+    },
+    {
+      "key": "DeepWindowsSetupDesc",
+      "en": "Leave this off during an upgrade, or if you may want to go back to the previous version of Windows.",
+      "ru": "Не включайте во время обновления или если можете захотеть вернуться к предыдущей версии Windows.",
+      "zh-Hans": "升级期间或可能要回退到以前的 Windows 版本时，请勿勾选。",
+      "vi": "Đừng chọn khi đang nâng cấp hoặc nếu bạn có thể muốn quay lại phiên bản Windows trước.",
+      "pt-BR": "Deixe desmarcado durante uma atualização ou se talvez queira voltar à versão anterior do Windows."
+    },
+    {
+      "key": "TabFastSearch",
+      "en": "Fast Search",
+      "ru": "Быстрый поиск",
+      "zh-Hans": "快速搜索",
+      "vi": "Tìm nhanh",
+      "pt-BR": "Busca rápida"
+    },
+    {
+      "key": "SearchPlaceholder",
+      "en": "Search files and folders",
+      "ru": "Поиск файлов и папок",
+      "zh-Hans": "搜索文件和文件夹",
+      "vi": "Tìm tệp và thư mục",
+      "pt-BR": "Buscar arquivos e pastas"
+    },
+    {
+      "key": "SearchRegex",
+      "en": "RegEx",
+      "ru": "RegEx",
+      "zh-Hans": "正则",
+      "vi": "RegEx",
+      "pt-BR": "RegEx"
+    },
+    {
+      "key": "SearchRegexHint",
+      "en": "Treat the text as a regular expression",
+      "ru": "Искать по регулярному выражению",
+      "zh-Hans": "将文本视为正则表达式",
+      "vi": "Xem nội dung là biểu thức chính quy",
+      "pt-BR": "Tratar o texto como expressão regular"
+    },
+    {
+      "key": "SearchMatchPath",
+      "en": "Match Path",
+      "ru": "Полный путь",
+      "zh-Hans": "匹配路径",
+      "vi": "Khớp đường dẫn",
+      "pt-BR": "No caminho"
+    },
+    {
+      "key": "SearchMatchPathHint",
+      "en": "Search the whole path, not only the name",
+      "ru": "Искать по всему пути, а не только по имени",
+      "zh-Hans": "搜索完整路径，而不仅是名称",
+      "vi": "Tìm trong cả đường dẫn, không chỉ tên",
+      "pt-BR": "Buscar no caminho inteiro, não só no nome"
+    },
+    {
+      "key": "SearchMatchCase",
+      "en": "Match Case",
+      "ru": "Регистр",
+      "zh-Hans": "区分大小写",
+      "vi": "Phân biệt hoa thường",
+      "pt-BR": "Maiúsc./minúsc."
+    },
+    {
+      "key": "SearchMatchCaseHint",
+      "en": "Tell capital and small letters apart",
+      "ru": "Учитывать заглавные и строчные буквы",
+      "zh-Hans": "区分大写和小写字母",
+      "vi": "Phân biệt chữ hoa và chữ thường",
+      "pt-BR": "Diferenciar maiúsculas de minúsculas"
+    },
+    {
+      "key": "ColumnPath",
+      "en": "Path",
+      "ru": "Путь",
+      "zh-Hans": "路径",
+      "vi": "Đường dẫn",
+      "pt-BR": "Caminho"
+    },
+    {
+      "key": "ColumnModified",
+      "en": "Date modified",
+      "ru": "Дата изменения",
+      "zh-Hans": "修改日期",
+      "vi": "Ngày sửa đổi",
+      "pt-BR": "Data de modificação"
+    },
+    {
+      "key": "SearchOpen",
+      "en": "Open file",
+      "ru": "Открыть файл",
+      "zh-Hans": "打开文件",
+      "vi": "Mở tệp",
+      "pt-BR": "Abrir arquivo"
+    },
+    {
+      "key": "SearchOpenFolder",
+      "en": "Open folder in File Explorer",
+      "ru": "Открыть папку в Проводнике",
+      "zh-Hans": "在资源管理器中打开文件夹",
+      "vi": "Mở thư mục trong File Explorer",
+      "pt-BR": "Abrir pasta no Explorador de Arquivos"
+    },
+    {
+      "key": "SearchFolderWarning",
+      "en": "This is a folder. Everything inside it goes too.",
+      "ru": "Это папка. Всё её содержимое тоже переместится.",
+      "zh-Hans": "这是文件夹，其中的所有内容也会一起移动。",
+      "vi": "Đây là thư mục. Mọi thứ bên trong cũng sẽ được chuyển.",
+      "pt-BR": "É uma pasta. Tudo dentro dela também vai."
+    },
+    {
+      "key": "SearchFound",
+      "en": "Found: {0}",
+      "ru": "Найдено: {0}",
+      "zh-Hans": "找到：{0}",
+      "vi": "Tìm thấy: {0}",
+      "pt-BR": "Encontrados: {0}"
+    },
+    {
+      "key": "SearchFoundMany",
+      "en": "Found: {0}. Showing the first {1}.",
+      "ru": "Найдено: {0}. Показаны первые {1}.",
+      "zh-Hans": "找到：{0}。显示前 {1} 项。",
+      "vi": "Tìm thấy: {0}. Hiện {1} mục đầu.",
+      "pt-BR": "Encontrados: {0}. Mostrando os primeiros {1}."
+    },
+    {
+      "key": "SearchNothing",
+      "en": "Nothing found",
+      "ru": "Ничего не найдено",
+      "zh-Hans": "未找到任何内容",
+      "vi": "Không tìm thấy gì",
+      "pt-BR": "Nada encontrado"
+    },
+    {
+      "key": "SearchNotInstalled",
+      "en": "Everything isn't installed",
+      "ru": "Everything не установлен",
+      "zh-Hans": "未安装 Everything",
+      "vi": "Chưa cài Everything",
+      "pt-BR": "O Everything não está instalado"
+    },
+    {
+      "key": "SearchNotInstalledHint",
+      "en": "Fast Search uses Everything, a free app by voidtools that finds files instantly. Install it, then try again.",
+      "ru": "Быстрый поиск работает через Everything — бесплатную программу voidtools для мгновенного поиска файлов. Установите её и повторите попытку.",
+      "zh-Hans": "快速搜索使用 voidtools 的免费应用 Everything 即时查找文件。安装后请重试。",
+      "vi": "Tìm nhanh dùng Everything, ứng dụng miễn phí của voidtools giúp tìm tệp tức thì. Hãy cài đặt rồi thử lại.",
+      "pt-BR": "A busca rápida usa o Everything, um app gratuito da voidtools que encontra arquivos na hora. Instale-o e tente de novo."
+    },
+    {
+      "key": "SearchNotRunning",
+      "en": "Everything isn't running",
+      "ru": "Everything не запущен",
+      "zh-Hans": "Everything 未运行",
+      "vi": "Everything chưa chạy",
+      "pt-BR": "O Everything não está em execução"
+    },
+    {
+      "key": "SearchNotRunningHint",
+      "en": "Fast Search needs it running in the background. Start it and the search continues by itself.",
+      "ru": "Для быстрого поиска он должен работать в фоне. Запустите его, и поиск продолжится сам.",
+      "zh-Hans": "快速搜索需要它在后台运行。启动后搜索会自动继续。",
+      "vi": "Tìm nhanh cần ứng dụng này chạy nền. Hãy mở nó và việc tìm kiếm sẽ tự tiếp tục.",
+      "pt-BR": "A busca rápida precisa dele em segundo plano. Inicie-o e a busca continua sozinha."
+    },
+    {
+      "key": "SearchNotResponding",
+      "en": "Everything isn't responding",
+      "ru": "Everything не отвечает",
+      "zh-Hans": "Everything 没有响应",
+      "vi": "Everything không phản hồi",
+      "pt-BR": "O Everything não está respondendo"
+    },
+    {
+      "key": "SearchNotRespondingHint",
+      "en": "It may still be indexing your drives or busy with a big search. Results will appear when it's done.",
+      "ru": "Возможно, он ещё индексирует диски или занят большим поиском. Результаты появятся, когда он закончит.",
+      "zh-Hans": "它可能仍在为驱动器建立索引或正忙于大型搜索。完成后会显示结果。",
+      "vi": "Có thể nó đang lập chỉ mục ổ đĩa hoặc bận tìm kiếm lớn. Kết quả sẽ hiện khi xong.",
+      "pt-BR": "Ele pode ainda estar indexando as unidades ou ocupado com uma busca grande. Os resultados aparecem quando terminar."
+    },
+    {
+      "key": "SearchStart",
+      "en": "Start Everything",
+      "ru": "Запустить Everything",
+      "zh-Hans": "启动 Everything",
+      "vi": "Mở Everything",
+      "pt-BR": "Iniciar o Everything"
+    },
+    {
+      "key": "SearchDownload",
+      "en": "Get Everything",
+      "ru": "Скачать Everything",
+      "zh-Hans": "获取 Everything",
+      "vi": "Tải Everything",
+      "pt-BR": "Baixar o Everything"
+    },
+    {
+      "key": "SearchRetry",
+      "en": "Try again",
+      "ru": "Повторить",
+      "zh-Hans": "重试",
+      "vi": "Thử lại",
+      "pt-BR": "Tentar de novo"
+    },
+    {
+      "key": "SearchLive",
+      "en": "Updates live",
+      "ru": "Обновляется в реальном времени",
+      "zh-Hans": "实时更新",
+      "vi": "Cập nhật trực tiếp",
+      "pt-BR": "Atualiza em tempo real"
+    },
+    {
+      "key": "SearchHideFuture",
+      "en": "Hide future dates",
+      "ru": "Без будущих дат",
+      "zh-Hans": "隐藏未来日期",
+      "vi": "Ẩn ngày tương lai",
+      "pt-BR": "Ocultar datas futuras"
+    },
+    {
+      "key": "SearchHideFutureHint",
+      "en": "Leave out files with a wrong date, like 2080 or 2147, so the newest ones are on top",
+      "ru": "Скрыть файлы с неверной датой, например 2080 или 2147 года, чтобы сверху были действительно новые",
+      "zh-Hans": "隐藏日期错误的文件（如 2080 或 2147 年），让最新文件显示在最上方",
+      "vi": "Ẩn các tệp có ngày sai, như 2080 hoặc 2147, để tệp mới nhất ở trên cùng",
+      "pt-BR": "Ocultar arquivos com data errada, como 2080 ou 2147, para que os mais novos fiquem no topo"
+    },
+    {
+      "key": "TabTools",
+      "en": "Tools",
+      "ru": "Инструменты"
+    },
+    {
+      "key": "ToolFind",
+      "en": "Find",
+      "ru": "Найти"
+    },
+    {
+      "key": "ToolStop",
+      "en": "Stop",
+      "ru": "Остановить"
+    },
+    {
+      "key": "ToolRefresh",
+      "en": "Refresh",
+      "ru": "Обновить"
+    },
+    {
+      "key": "ToolWorking",
+      "en": "Working…",
+      "ru": "Работаем…"
+    },
+    {
+      "key": "ToolStopped",
+      "en": "Stopped",
+      "ru": "Остановлено"
+    },
+    {
+      "key": "ToolNothing",
+      "en": "Nothing found",
+      "ru": "Ничего не найдено"
+    },
+    {
+      "key": "ToolNoFolder",
+      "en": "That folder doesn't exist",
+      "ru": "Такой папки нет"
+    },
+    {
+      "key": "ToolPickFolder",
+      "en": "Choose a folder",
+      "ru": "Выбрать папку"
+    },
+    {
+      "key": "ToolPickFile",
+      "en": "Choose a file",
+      "ru": "Выбрать файл"
+    },
+    {
+      "key": "ToolTickAll",
+      "en": "Tick all extra copies",
+      "ru": "Отметить все лишние"
+    },
+    {
+      "key": "ToolRemoved",
+      "en": "Removed: {0} · {1}.",
+      "ru": "Удалено: {0} · {1}."
+    },
+    {
+      "key": "ToolNotRemoved",
+      "en": "Skipped: {0}, in use or changed.",
+      "ru": "Пропущено: {0} — заняты или изменились."
+    },
+    {
+      "key": "ToolDuplicates",
+      "en": "Duplicate files",
+      "ru": "Дубликаты файлов"
+    },
+    {
+      "key": "ToolDuplicatesHint",
+      "en": "Finds files with exactly the same content. One copy always stays. Program and project folders are skipped.",
+      "ru": "Находит файлы с полностью одинаковым содержимым. Одна копия всегда остаётся. Папки программ и проектов пропускаются."
+    },
+    {
+      "key": "DupByContent",
+      "en": "All duplicates from 1 MB",
+      "ru": "Все дубликаты от 1 МБ"
+    },
+    {
+      "key": "DupByName",
+      "en": "Copies like (1), (2)",
+      "ru": "Копии вида (1), (2)"
+    },
+    {
+      "key": "DupCompared",
+      "en": "{0} compared",
+      "ru": "сверено {0}"
+    },
+    {
+      "key": "DupExtra",
+      "en": "{0} extra",
+      "ru": "лишних {0}"
+    },
+    {
+      "key": "DupKeepOne",
+      "en": "One copy has to stay",
+      "ru": "Одна копия должна остаться"
+    },
+    {
+      "key": "ToolDownloads",
+      "en": "Downloads",
+      "ru": "Загрузки"
+    },
+    {
+      "key": "ToolDownloadsHint",
+      "en": "What's lying in Downloads, by type or by age. Telegram's downloads are listed file by file.",
+      "ru": "Что лежит в загрузках — по типу или по давности. Загрузки Telegram показаны отдельными файлами."
+    },
+    {
+      "key": "DownByType",
+      "en": "By type",
+      "ru": "По типу"
+    },
+    {
+      "key": "DownByAge",
+      "en": "By age",
+      "ru": "По давности"
+    },
+    {
+      "key": "DownWeek",
+      "en": "This week",
+      "ru": "За неделю"
+    },
+    {
+      "key": "DownMonth",
+      "en": "This month",
+      "ru": "За месяц"
+    },
+    {
+      "key": "DownHalfYear",
+      "en": "Up to half a year",
+      "ru": "До полугода"
+    },
+    {
+      "key": "DownOlder",
+      "en": "Older",
+      "ru": "Старше"
+    },
+    {
+      "key": "ToolDev",
+      "en": "Developer caches",
+      "ru": "Кэши разработчика"
+    },
+    {
+      "key": "ToolDevHint",
+      "en": "Shared tool caches, and build folders of the projects in the folder below. Tools download or build them again.",
+      "ru": "Общие кэши инструментов и папки сборки проектов из папки ниже. Инструменты скачают или соберут их заново."
+    },
+    {
+      "key": "DevShared",
+      "en": "Shared caches",
+      "ru": "Общие кэши"
+    },
+    {
+      "key": "DevProjects",
+      "en": "Build folders in projects",
+      "ru": "Папки сборки в проектах"
+    },
+    {
+      "key": "DevModels",
+      "en": "AI models: downloaded again only when you ask",
+      "ru": "Модели ИИ: заново скачиваются только вручную"
+    },
+    {
+      "key": "DevTouched",
+      "en": "project changed {0}",
+      "ru": "проект менялся {0}"
+    },
+    {
+      "key": "ToolPrograms",
+      "en": "Programs",
+      "ru": "Программы"
+    },
+    {
+      "key": "ToolProgramsHint",
+      "en": "Starts the program's own uninstaller, then looks for folders it left behind.",
+      "ru": "Запускает штатное удаление программы, а потом ищет оставшиеся после неё папки."
+    },
+    {
+      "key": "ProgInstalled",
+      "en": "Installed",
+      "ru": "Установлены"
+    },
+    {
+      "key": "ProgUninstall",
+      "en": "Uninstall",
+      "ru": "Удалить"
+    },
+    {
+      "key": "ProgConfirm",
+      "en": "Uninstall {0}?",
+      "ru": "Удалить {0}?"
+    },
+    {
+      "key": "ProgConfirmBody",
+      "en": "The program's own uninstaller will open.",
+      "ru": "Откроется программа удаления от самого разработчика."
+    },
+    {
+      "key": "ProgLeftovers",
+      "en": "Left behind by {0}",
+      "ru": "Осталось после {0}"
+    },
+    {
+      "key": "ProgLeftoversConfirm",
+      "en": "Move these leftovers to the Recycle Bin?",
+      "ru": "Переместить эти остатки в корзину?"
+    },
+    {
+      "key": "ProgGone",
+      "en": "{0} is gone, nothing left behind",
+      "ru": "{0} удалена, остатков нет"
+    },
+    {
+      "key": "ToolGrowth",
+      "en": "What grew",
+      "ru": "Что выросло"
+    },
+    {
+      "key": "ToolGrowthHint",
+      "en": "Compares folder sizes with an earlier scan. Every scan here and in Space map is remembered on this PC for two months.",
+      "ru": "Сравнивает размеры папок с прошлым сканированием. Каждое сканирование здесь и на карте места хранится на этом ПК два месяца."
+    },
+    {
+      "key": "GrowFirst",
+      "en": "First scan saved. Come back later and scan again to see what changed.",
+      "ru": "Первое сканирование сохранено. Вернитесь позже и повторите, чтобы увидеть изменения."
+    },
+    {
+      "key": "GrowSince",
+      "en": "Since {0}",
+      "ru": "С {0}"
+    },
+    {
+      "key": "GrowGrew",
+      "en": "Grew",
+      "ru": "Выросли"
+    },
+    {
+      "key": "GrowShrank",
+      "en": "Shrank",
+      "ru": "Уменьшились"
+    },
+    {
+      "key": "GrowSame",
+      "en": "No folder changed by 50 MB or more",
+      "ru": "Ни одна папка не изменилась на 50 МБ и больше"
+    },
+    {
+      "key": "ToolActivity",
+      "en": "What's writing to disk",
+      "ru": "Кто пишет на диск"
+    },
+    {
+      "key": "ToolActivityHint",
+      "en": "Shows live which program writes which file. Windows asks for admin rights, because only an administrator may see this.",
+      "ru": "Показывает вживую, какая программа какой файл записывает. Windows запросит права администратора: без них это не видно."
+    },
+    {
+      "key": "ActStart",
+      "en": "Start",
+      "ru": "Начать"
+    },
+    {
+      "key": "ActWaiting",
+      "en": "Waiting for files…",
+      "ru": "Ждём файлы…"
+    },
+    {
+      "key": "ActListening",
+      "en": "Files so far: {0}",
+      "ru": "Файлов: {0}"
+    },
+    {
+      "key": "ToolStartup",
+      "en": "Startup",
+      "ru": "Автозагрузка"
+    },
+    {
+      "key": "ToolStartupHint",
+      "en": "Programs that start with Windows. Turning one off is the same as in Task Manager and deletes nothing.",
+      "ru": "Программы, которые запускаются вместе с Windows. Выключение работает как в Диспетчере задач и ничего не удаляет."
+    },
+    {
+      "key": "StartMine",
+      "en": "Just for you",
+      "ru": "Только для вас"
+    },
+    {
+      "key": "StartEveryone",
+      "en": "For all users: changed in Windows Settings",
+      "ru": "Для всех пользователей: меняется в «Параметрах» Windows"
+    },
+    {
+      "key": "StartOff",
+      "en": "Off",
+      "ru": "Выключено"
+    },
+    {
+      "key": "StartSettings",
+      "en": "Settings",
+      "ru": "Параметры"
+    },
+    {
+      "key": "ToolLocks",
+      "en": "Who's using a file",
+      "ru": "Кто держит файл"
+    },
+    {
+      "key": "ToolLocksHint",
+      "en": "Shows which program has a file or folder open, when it can't be deleted or moved.",
+      "ru": "Показывает, какая программа открыла файл или папку, если их не удаётся удалить или переместить."
+    },
+    {
+      "key": "LockPick",
+      "en": "Choose a file or folder first",
+      "ru": "Сначала выберите файл или папку"
+    },
+    {
+      "key": "LockFree",
+      "en": "No program is using it",
+      "ru": "Ни одна программа это не использует"
+    },
+    {
+      "key": "LockClose",
+      "en": "Close it",
+      "ru": "Закрыть"
+    },
+    {
+      "key": "LockNoWindow",
+      "en": "{0} has no window to close. End it in Task Manager if you're sure.",
+      "ru": "У {0} нет окна. Если уверены, завершите её в Диспетчере задач."
+    },
+    {
+      "key": "LockStillOpen",
+      "en": "{0} is still open. It may be asking to save something.",
+      "ru": "{0} всё ещё открыта. Возможно, она предлагает сохранить данные."
+    },
+    {
+      "key": "TabOverview",
+      "en": "Overview",
+      "ru": "Обзор"
+    },
+    {
+      "key": "OverMore",
+      "en": "More",
+      "ru": "Ещё"
+    },
+    {
+      "key": "OverNothing",
+      "en": "Nothing here",
+      "ru": "Здесь пусто"
+    },
+    {
+      "key": "OverSystem",
+      "en": "System, locked",
+      "ru": "Система, закрыто"
+    },
+    {
+      "key": "OverCache",
+      "en": "Caches and temp files",
+      "ru": "Кэш и временные файлы"
+    },
+    {
+      "key": "OverCacheHint",
+      "en": "Safe to clean, apps make them again",
+      "ru": "Можно удалять: программы создадут их заново"
+    },
+    {
+      "key": "OverBigHint",
+      "en": "Files from 100 MB up",
+      "ru": "Файлы от 100 МБ"
+    },
+    {
+      "key": "OverDownloadsHint",
+      "en": "Everything in your Downloads folder",
+      "ru": "Всё, что лежит в папке загрузок"
+    },
+    {
+      "key": "OverProgramsHint",
+      "en": "Sizes as the installers report them",
+      "ru": "Размеры по данным установщиков"
+    },
+    {
+      "key": "OverBinHint",
+      "en": "Still takes up space until emptied",
+      "ru": "Занимает место, пока не очищена"
+    },
+    {
+      "key": "OverEmptyBin",
+      "en": "Empty",
+      "ru": "Очистить"
+    },
+    {
+      "key": "OverEmptyBinConfirm",
+      "en": "Empty the Recycle Bin?",
+      "ru": "Очистить корзину?"
+    },
+    {
+      "key": "OverCopies",
+      "en": "Extra copies",
+      "ru": "Лишние копии"
+    },
+    {
+      "key": "OverCopiesHint",
+      "en": "Like (1) and (2), with the same content",
+      "ru": "Вида (1) и (2), с тем же содержимым"
+    },
+    {
+      "key": "ToolBigFiles",
+      "en": "Big files",
+      "ru": "Большие файлы"
+    },
+    {
+      "key": "ToolBigFilesHint",
+      "en": "The biggest files on the drive picked on Overview or Space map. Look before you delete: some belong to programs.",
+      "ru": "Самые большие файлы на диске, выбранном в обзоре или на карте. Проверяйте перед удалением: часть из них нужна программам."
+    },
+    {
+      "key": "BigFrom",
+      "en": "From {0}",
+      "ru": "От {0}"
+    },
+    {
+      "key": "BigAllTypes",
+      "en": "All types",
+      "ru": "Все типы"
+    },
+    {
+      "key": "ToolBin",
+      "en": "Recycle Bin",
+      "ru": "Корзина"
+    },
+    {
+      "key": "ToolBinHint",
+      "en": "What's in the Recycle Bin. Put single items back, or delete them for good.",
+      "ru": "Что лежит в корзине. Можно вернуть отдельные файлы или удалить их навсегда."
+    },
+    {
+      "key": "BinTickAll",
+      "en": "Tick all",
+      "ru": "Отметить все"
+    },
+    {
+      "key": "BinDeleted",
+      "en": "deleted {0}",
+      "ru": "удалено {0}"
+    },
+    {
+      "key": "BinRestore",
+      "en": "Restore",
+      "ru": "Восстановить"
+    },
+    {
+      "key": "BinEmpty",
+      "en": "The Recycle Bin is empty",
+      "ru": "Корзина пуста"
+    },
+    {
+      "key": "BinRestored",
+      "en": "Restored: {0}",
+      "ru": "Восстановлено: {0}"
+    },
+    {
+      "key": "BinOccupied",
+      "en": "Can't restore {0}: there's already something with that name",
+      "ru": "Не удалось восстановить {0}: на этом месте уже есть файл с таким именем"
     }
   ]
 }

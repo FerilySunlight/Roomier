@@ -154,28 +154,10 @@ public static class Scanner
         ("Chromium", Env.L("Chromium", "User Data")),
     ];
 
-    static IEnumerable<string> ChromiumCaches(string userData)
-    {
-        if (!Directory.Exists(userData)) yield break;
-        yield return Path.Combine(userData, "ShaderCache");
-        yield return Path.Combine(userData, "GrShaderCache");
-        yield return Path.Combine(userData, "GraphiteDawnCache");
-        foreach (var dir in Subdirs(userData))
-        {
-            var n = Path.GetFileName(dir);
-            if (n == "Default" || n == "Guest Profile" || n.StartsWith("Profile ", StringComparison.Ordinal))
-            {
-                yield return Path.Combine(dir, "Cache");
-                yield return Path.Combine(dir, "Code Cache");
-                yield return Path.Combine(dir, "GPUCache");
-            }
-        }
-    }
-
     static CleanupCategory Browsers(ScanContext c)
     {
         var cat = Catalog.Create("browser");
-        foreach (var (name, ud) in Chromium) Add(cat, Item(name, null, c.Token, ChromiumCaches(ud)));
+        foreach (var (name, ud) in Chromium) Add(cat, Item(name, null, c.Token, CacheFinder.ChromiumProfileCaches(ud)));
         Add(cat, Item(S.ItemFirefox, null, c.Token,
             Subdirs(Env.L("Mozilla", "Firefox", "Profiles")).Select(p => Path.Combine(p, "cache2"))));
         Add(cat, Item(S.ItemOpera, null, c.Token,

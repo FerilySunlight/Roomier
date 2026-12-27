@@ -863,13 +863,13 @@
     <value>Roomier уже освободил на этом ПК {0}.</value>
   </data>
   <data name="UpdateAvailable" xml:space="preserve">
-    <value>Вышел Roomier {0}. Скачать новую версию</value>
+    <value>Вышел Roomier {0}</value>
   </data>
   <data name="CheckForUpdates" xml:space="preserve">
     <value>Сообщать о новой версии</value>
   </data>
   <data name="CheckForUpdatesHint" xml:space="preserve">
-    <value>При запуске Roomier узнаёт у GitHub номер последней версии. Ничего не скачивается и не устанавливается, данные о вашем ПК не отправляются.</value>
+    <value>При запуске Roomier узнаёт у GitHub последнюю версию. Ничего не скачивается, пока вы не нажмёте «Обновить», данные о вашем ПК не отправляются.</value>
   </data>
   <data name="TabDeepClean" xml:space="preserve">
     <value>Глубокая очистка</value>
@@ -1428,5 +1428,32 @@
   </data>
   <data name="BinOccupied" xml:space="preserve">
     <value>Не удалось восстановить {0}: на этом месте уже есть файл с таким именем</value>
+  </data>
+  <data name="UpdateNow" xml:space="preserve">
+    <value>Обновить</value>
+  </data>
+  <data name="UpdateNews" xml:space="preserve">
+    <value>Что нового</value>
+  </data>
+  <data name="UpdateConfirm" xml:space="preserve">
+    <value>Обновить до Roomier {0}?</value>
+  </data>
+  <data name="UpdateConfirmBody" xml:space="preserve">
+    <value>Roomier скачает {0} с GitHub, проверит файл и перезапустится. Настройки сохранятся.</value>
+  </data>
+  <data name="UpdateStarting" xml:space="preserve">
+    <value>Начинаем загрузку…</value>
+  </data>
+  <data name="UpdateDownloading" xml:space="preserve">
+    <value>Скачиваем: {0}%</value>
+  </data>
+  <data name="UpdateChecking" xml:space="preserve">
+    <value>Проверяем новую версию…</value>
+  </data>
+  <data name="UpdateBusy" xml:space="preserve">
+    <value>Roomier ещё работает. Обновите, когда закончит.</value>
+  </data>
+  <data name="UpdateFailed" xml:space="preserve">
+    <value>Обновить не удалось, всё осталось как было. Новую версию можно скачать со страницы релиза.</value>
   </data>
 </root>

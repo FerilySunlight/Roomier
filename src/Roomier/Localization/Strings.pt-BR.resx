@@ -863,13 +863,13 @@
     <value>O Roomier já liberou {0} neste PC.</value>
   </data>
   <data name="UpdateAvailable" xml:space="preserve">
-    <value>O Roomier {0} saiu. Baixar a nova versão</value>
+    <value>Saiu o Roomier {0}</value>
   </data>
   <data name="CheckForUpdates" xml:space="preserve">
     <value>Avisar quando houver uma nova versão</value>
   </data>
   <data name="CheckForUpdatesHint" xml:space="preserve">
-    <value>Quando abre, o Roomier pergunta ao GitHub qual é a versão mais recente. Nada é baixado ou instalado, e nada sobre o seu PC é enviado.</value>
+    <value>Quando abre, o Roomier pergunta ao GitHub qual é a versão mais recente. Nada é baixado até você clicar em Atualizar, e nada sobre o seu PC é enviado.</value>
   </data>
   <data name="TabDeepClean" xml:space="preserve">
     <value>Limpeza profunda</value>
@@ -1428,5 +1428,32 @@
   </data>
   <data name="BinOccupied" xml:space="preserve">
     <value>Can't restore {0}: there's already something with that name</value>
+  </data>
+  <data name="UpdateNow" xml:space="preserve">
+    <value>Atualizar</value>
+  </data>
+  <data name="UpdateNews" xml:space="preserve">
+    <value>Novidades</value>
+  </data>
+  <data name="UpdateConfirm" xml:space="preserve">
+    <value>Atualizar para o Roomier {0}?</value>
+  </data>
+  <data name="UpdateConfirmBody" xml:space="preserve">
+    <value>O Roomier baixa {0} do GitHub, verifica o arquivo e reinicia. Suas configurações ficam.</value>
+  </data>
+  <data name="UpdateStarting" xml:space="preserve">
+    <value>Iniciando o download…</value>
+  </data>
+  <data name="UpdateDownloading" xml:space="preserve">
+    <value>Baixando: {0}%</value>
+  </data>
+  <data name="UpdateChecking" xml:space="preserve">
+    <value>Verificando a nova versão…</value>
+  </data>
+  <data name="UpdateBusy" xml:space="preserve">
+    <value>O Roomier ainda está trabalhando. Atualize quando terminar.</value>
+  </data>
+  <data name="UpdateFailed" xml:space="preserve">
+    <value>A atualização falhou e nada foi alterado. Você pode baixá-la na página da versão.</value>
   </data>
 </root>

@@ -60,6 +60,23 @@ public partial class App : Application
             Shutdown(await Task.Run(() => { try { return FileActivity.RunHelper(pipe); } catch { return -1; } }));
             return;
         }
+        // A new version proving that it starts, before it replaces the old one. No windows, no message boxes.
+        if (args is [UpdateInstaller.SelfTest])
+        {
+            try
+            {
+                var test = new MainWindow(new MainVM(demo: true));
+                test.Measure(new Size(1160, 780));
+                test.Arrange(new Rect(0, 0, 1160, 780));
+                Shutdown(0);
+            }
+            catch (Exception ex)
+            {
+                CrashLog.Write(ex, "self-test");
+                Shutdown(1);
+            }
+            return;
+        }
         string? Arg(string name)
         {
             var i = Array.IndexOf(args, name);
@@ -120,6 +137,7 @@ public partial class App : Application
         if (record != null) shots = null;
         var demo = shots != null || record != null || args.Contains("--demo");
         var automation = shots != null || record != null;
+        if (Arg(UpdateInstaller.AfterUpdate) is { } oldProcess) await UpdateInstaller.WaitForOldAsync(oldProcess);
         var notificationLaunch = args.Contains("-ToastActivated");
         var background = args.Contains("--background");
         if (!automation)
@@ -150,6 +168,7 @@ public partial class App : Application
                 return;
             }
         }
+        if (!demo) _ = Task.Run(() => UpdateInstaller.CleanUp(UpdateInstaller.ReplaceableExe()));
         if (!demo) RoomyImport.Run(RoomyImport.OldFolder, RoomyImport.NewFolder);
         var vm = new MainVM(demo);
         var window = new MainWindow(vm);

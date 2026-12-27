@@ -863,13 +863,13 @@
     <value>Roomier has freed {0} on this PC so far.</value>
   </data>
   <data name="UpdateAvailable" xml:space="preserve">
-    <value>Roomier {0} is out. Get the new version</value>
+    <value>Roomier {0} is out</value>
   </data>
   <data name="CheckForUpdates" xml:space="preserve">
     <value>Tell me when there's a new version</value>
   </data>
   <data name="CheckForUpdatesHint" xml:space="preserve">
-    <value>When Roomier opens, it asks GitHub for the latest version number. Nothing is downloaded or installed, and nothing about your PC is sent.</value>
+    <value>When Roomier opens, it asks GitHub for the latest version. Nothing is downloaded until you click Update, and nothing about your PC is sent.</value>
   </data>
   <data name="TabDeepClean" xml:space="preserve">
     <value>Deep Clean</value>
@@ -1428,5 +1428,32 @@
   </data>
   <data name="BinOccupied" xml:space="preserve">
     <value>Can't restore {0}: there's already something with that name</value>
+  </data>
+  <data name="UpdateNow" xml:space="preserve">
+    <value>Update</value>
+  </data>
+  <data name="UpdateNews" xml:space="preserve">
+    <value>What's new</value>
+  </data>
+  <data name="UpdateConfirm" xml:space="preserve">
+    <value>Update to Roomier {0}?</value>
+  </data>
+  <data name="UpdateConfirmBody" xml:space="preserve">
+    <value>Roomier downloads {0} from GitHub, checks the file and restarts. Your settings stay.</value>
+  </data>
+  <data name="UpdateStarting" xml:space="preserve">
+    <value>Starting the download…</value>
+  </data>
+  <data name="UpdateDownloading" xml:space="preserve">
+    <value>Downloading: {0}%</value>
+  </data>
+  <data name="UpdateChecking" xml:space="preserve">
+    <value>Checking the new version…</value>
+  </data>
+  <data name="UpdateBusy" xml:space="preserve">
+    <value>Roomier is still working. Update when it's done.</value>
+  </data>
+  <data name="UpdateFailed" xml:space="preserve">
+    <value>The update didn't work, so nothing was changed. You can get it from the release page.</value>
   </data>
 </root>

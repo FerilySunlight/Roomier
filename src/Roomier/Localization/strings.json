@@ -2290,11 +2290,11 @@
     },
     {
       "key": "UpdateAvailable",
-      "en": "Roomier {0} is out. Get the new version",
-      "ru": "Вышел Roomier {0}. Скачать новую версию",
-      "zh-Hans": "Roomier {0} 已发布。获取新版本",
-      "vi": "Đã có Roomier {0}. Tải phiên bản mới",
-      "pt-BR": "O Roomier {0} saiu. Baixar a nova versão"
+      "en": "Roomier {0} is out",
+      "ru": "Вышел Roomier {0}",
+      "zh-Hans": "Roomier {0} 已发布",
+      "vi": "Đã có Roomier {0}",
+      "pt-BR": "Saiu o Roomier {0}"
     },
     {
       "key": "CheckForUpdates",
@@ -2306,11 +2306,11 @@
     },
     {
       "key": "CheckForUpdatesHint",
-      "en": "When Roomier opens, it asks GitHub for the latest version number. Nothing is downloaded or installed, and nothing about your PC is sent.",
-      "ru": "При запуске Roomier узнаёт у GitHub номер последней версии. Ничего не скачивается и не устанавливается, данные о вашем ПК не отправляются.",
-      "zh-Hans": "Roomier 打开时会向 GitHub 查询最新版本号。不会下载或安装任何内容，也不会发送你电脑的任何信息。",
-      "vi": "Khi mở, Roomier hỏi GitHub số phiên bản mới nhất. Không tải hay cài đặt gì, và không gửi thông tin nào về máy của bạn.",
-      "pt-BR": "Quando abre, o Roomier pergunta ao GitHub qual é a versão mais recente. Nada é baixado ou instalado, e nada sobre o seu PC é enviado."
+      "en": "When Roomier opens, it asks GitHub for the latest version. Nothing is downloaded until you click Update, and nothing about your PC is sent.",
+      "ru": "При запуске Roomier узнаёт у GitHub последнюю версию. Ничего не скачивается, пока вы не нажмёте «Обновить», данные о вашем ПК не отправляются.",
+      "zh-Hans": "Roomier 打开时会向 GitHub 查询最新版本。在你点击“更新”之前不会下载任何内容，也不会发送你电脑的任何信息。",
+      "vi": "Khi mở, Roomier hỏi GitHub phiên bản mới nhất. Không tải gì cho đến khi bạn bấm Cập nhật, và không gửi thông tin nào về máy của bạn.",
+      "pt-BR": "Quando abre, o Roomier pergunta ao GitHub qual é a versão mais recente. Nada é baixado até você clicar em Atualizar, e nada sobre o seu PC é enviado."
     },
     {
       "key": "TabDeepClean",
@@ -3517,6 +3517,78 @@
       "key": "BinOccupied",
       "en": "Can't restore {0}: there's already something with that name",
       "ru": "Не удалось восстановить {0}: на этом месте уже есть файл с таким именем"
+    },
+    {
+      "key": "UpdateNow",
+      "en": "Update",
+      "ru": "Обновить",
+      "zh-Hans": "更新",
+      "vi": "Cập nhật",
+      "pt-BR": "Atualizar"
+    },
+    {
+      "key": "UpdateNews",
+      "en": "What's new",
+      "ru": "Что нового",
+      "zh-Hans": "新功能",
+      "vi": "Có gì mới",
+      "pt-BR": "Novidades"
+    },
+    {
+      "key": "UpdateConfirm",
+      "en": "Update to Roomier {0}?",
+      "ru": "Обновить до Roomier {0}?",
+      "zh-Hans": "更新到 Roomier {0}？",
+      "vi": "Cập nhật lên Roomier {0}?",
+      "pt-BR": "Atualizar para o Roomier {0}?"
+    },
+    {
+      "key": "UpdateConfirmBody",
+      "en": "Roomier downloads {0} from GitHub, checks the file and restarts. Your settings stay.",
+      "ru": "Roomier скачает {0} с GitHub, проверит файл и перезапустится. Настройки сохранятся.",
+      "zh-Hans": "Roomier 将从 GitHub 下载 {0}，检查文件并重新启动。设置会保留。",
+      "vi": "Roomier sẽ tải {0} từ GitHub, kiểm tra tệp rồi khởi động lại. Cài đặt được giữ nguyên.",
+      "pt-BR": "O Roomier baixa {0} do GitHub, verifica o arquivo e reinicia. Suas configurações ficam."
+    },
+    {
+      "key": "UpdateStarting",
+      "en": "Starting the download…",
+      "ru": "Начинаем загрузку…",
+      "zh-Hans": "正在开始下载…",
+      "vi": "Đang bắt đầu tải…",
+      "pt-BR": "Iniciando o download…"
+    },
+    {
+      "key": "UpdateDownloading",
+      "en": "Downloading: {0}%",
+      "ru": "Скачиваем: {0}%",
+      "zh-Hans": "正在下载：{0}%",
+      "vi": "Đang tải: {0}%",
+      "pt-BR": "Baixando: {0}%"
+    },
+    {
+      "key": "UpdateChecking",
+      "en": "Checking the new version…",
+      "ru": "Проверяем новую версию…",
+      "zh-Hans": "正在检查新版本…",
+      "vi": "Đang kiểm tra phiên bản mới…",
+      "pt-BR": "Verificando a nova versão…"
+    },
+    {
+      "key": "UpdateBusy",
+      "en": "Roomier is still working. Update when it's done.",
+      "ru": "Roomier ещё работает. Обновите, когда закончит.",
+      "zh-Hans": "Roomier 仍在工作，完成后再更新。",
+      "vi": "Roomier vẫn đang làm việc. Hãy cập nhật khi xong.",
+      "pt-BR": "O Roomier ainda está trabalhando. Atualize quando terminar."
+    },
+    {
+      "key": "UpdateFailed",
+      "en": "The update didn't work, so nothing was changed. You can get it from the release page.",
+      "ru": "Обновить не удалось, всё осталось как было. Новую версию можно скачать со страницы релиза.",
+      "zh-Hans": "更新失败，未做任何更改。你可以从发布页面下载。",
+      "vi": "Cập nhật không thành công, không có gì thay đổi. Bạn có thể tải từ trang phát hành.",
+      "pt-BR": "A atualização falhou e nada foi alterado. Você pode baixá-la na página da versão."
     }
   ]
 }

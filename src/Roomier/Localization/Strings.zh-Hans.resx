@@ -863,13 +863,13 @@
     <value>Roomier 已在这台电脑上累计释放 {0}。</value>
   </data>
   <data name="UpdateAvailable" xml:space="preserve">
-    <value>Roomier {0} 已发布。获取新版本</value>
+    <value>Roomier {0} 已发布</value>
   </data>
   <data name="CheckForUpdates" xml:space="preserve">
     <value>有新版本时提醒我</value>
   </data>
   <data name="CheckForUpdatesHint" xml:space="preserve">
-    <value>Roomier 打开时会向 GitHub 查询最新版本号。不会下载或安装任何内容，也不会发送你电脑的任何信息。</value>
+    <value>Roomier 打开时会向 GitHub 查询最新版本。在你点击“更新”之前不会下载任何内容，也不会发送你电脑的任何信息。</value>
   </data>
   <data name="TabDeepClean" xml:space="preserve">
     <value>深度清理</value>
@@ -1428,5 +1428,32 @@
   </data>
   <data name="BinOccupied" xml:space="preserve">
     <value>Can't restore {0}: there's already something with that name</value>
+  </data>
+  <data name="UpdateNow" xml:space="preserve">
+    <value>更新</value>
+  </data>
+  <data name="UpdateNews" xml:space="preserve">
+    <value>新功能</value>
+  </data>
+  <data name="UpdateConfirm" xml:space="preserve">
+    <value>更新到 Roomier {0}？</value>
+  </data>
+  <data name="UpdateConfirmBody" xml:space="preserve">
+    <value>Roomier 将从 GitHub 下载 {0}，检查文件并重新启动。设置会保留。</value>
+  </data>
+  <data name="UpdateStarting" xml:space="preserve">
+    <value>正在开始下载…</value>
+  </data>
+  <data name="UpdateDownloading" xml:space="preserve">
+    <value>正在下载：{0}%</value>
+  </data>
+  <data name="UpdateChecking" xml:space="preserve">
+    <value>正在检查新版本…</value>
+  </data>
+  <data name="UpdateBusy" xml:space="preserve">
+    <value>Roomier 仍在工作，完成后再更新。</value>
+  </data>
+  <data name="UpdateFailed" xml:space="preserve">
+    <value>更新失败，未做任何更改。你可以从发布页面下载。</value>
   </data>
 </root>

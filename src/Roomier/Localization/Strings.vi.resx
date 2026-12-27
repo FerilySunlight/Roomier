@@ -863,13 +863,13 @@
     <value>Roomier đã giải phóng {0} trên máy này.</value>
   </data>
   <data name="UpdateAvailable" xml:space="preserve">
-    <value>Đã có Roomier {0}. Tải phiên bản mới</value>
+    <value>Đã có Roomier {0}</value>
   </data>
   <data name="CheckForUpdates" xml:space="preserve">
     <value>Báo cho tôi khi có phiên bản mới</value>
   </data>
   <data name="CheckForUpdatesHint" xml:space="preserve">
-    <value>Khi mở, Roomier hỏi GitHub số phiên bản mới nhất. Không tải hay cài đặt gì, và không gửi thông tin nào về máy của bạn.</value>
+    <value>Khi mở, Roomier hỏi GitHub phiên bản mới nhất. Không tải gì cho đến khi bạn bấm Cập nhật, và không gửi thông tin nào về máy của bạn.</value>
   </data>
   <data name="TabDeepClean" xml:space="preserve">
     <value>Dọn sâu</value>
@@ -1428,5 +1428,32 @@
   </data>
   <data name="BinOccupied" xml:space="preserve">
     <value>Can't restore {0}: there's already something with that name</value>
+  </data>
+  <data name="UpdateNow" xml:space="preserve">
+    <value>Cập nhật</value>
+  </data>
+  <data name="UpdateNews" xml:space="preserve">
+    <value>Có gì mới</value>
+  </data>
+  <data name="UpdateConfirm" xml:space="preserve">
+    <value>Cập nhật lên Roomier {0}?</value>
+  </data>
+  <data name="UpdateConfirmBody" xml:space="preserve">
+    <value>Roomier sẽ tải {0} từ GitHub, kiểm tra tệp rồi khởi động lại. Cài đặt được giữ nguyên.</value>
+  </data>
+  <data name="UpdateStarting" xml:space="preserve">
+    <value>Đang bắt đầu tải…</value>
+  </data>
+  <data name="UpdateDownloading" xml:space="preserve">
+    <value>Đang tải: {0}%</value>
+  </data>
+  <data name="UpdateChecking" xml:space="preserve">
+    <value>Đang kiểm tra phiên bản mới…</value>
+  </data>
+  <data name="UpdateBusy" xml:space="preserve">
+    <value>Roomier vẫn đang làm việc. Hãy cập nhật khi xong.</value>
+  </data>
+  <data name="UpdateFailed" xml:space="preserve">
+    <value>Cập nhật không thành công, không có gì thay đổi. Bạn có thể tải từ trang phát hành.</value>
   </data>
 </root>

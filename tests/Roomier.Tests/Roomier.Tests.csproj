@@ -29,6 +29,7 @@
     <Compile Include="../../src/Roomier/Core/DiskLabel.cs" Link="Core/DiskLabel.cs" />
     <Compile Include="../../src/Roomier/Core/DeepClean.cs" Link="Core/DeepClean.cs" />
     <Compile Include="../../src/Roomier/Core/Steam.cs" Link="Core/Steam.cs" />
+    <Compile Include="../../src/Roomier/Core/UpdateInstaller.cs" Link="Core/UpdateInstaller.cs" />
     <Compile Include="../../src/Roomier/Core/RoomyImport.cs" Link="Core/RoomyImport.cs" />
     <Compile Include="../../src/Roomier/Core/SpaceSummary.cs" Link="Core/SpaceSummary.cs" />
     <Compile Include="../../src/Roomier/Core/RecycleBin.cs" Link="Core/RecycleBin.cs" />

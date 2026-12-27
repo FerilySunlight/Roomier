@@ -55,6 +55,7 @@ static class Program
         {
             window.Show();
             await CheckSettings(desktop, window, snapshot);
+            await CheckUpdateCard(vm, window);
             await CheckHome(vm);
             await CheckOverview(vm, window);
             await CheckTools(vm, window);
@@ -430,6 +431,37 @@ static class Program
             n += (child is T ? 1 : 0) + Count<T>(child);
         }
         return n;
+    }
+
+    static async Task CheckUpdateCard(MainVM vm, MainWindow window)
+    {
+        var offer = typeof(MainVM).GetMethod("Offer", System.Reflection.BindingFlags.NonPublic | System.Reflection.BindingFlags.Instance)!;
+        var button = Find(b => b.Command == vm.InstallUpdateCommand);
+        Require(!button.IsVisible, "Without a new version there's nothing to offer.");
+        offer.Invoke(vm, [new Release(new Version(99, 0, 0), null, 0, null)]);
+        double before = window.Height;
+        foreach (var height in new[] { window.MinHeight, before })
+        {
+            window.Height = height;
+            await Dispatcher.Yield(DispatcherPriority.ApplicationIdle);
+            window.UpdateLayout();
+            double bottom = button.TranslatePoint(new Point(0, button.ActualHeight), window).Y;
+            Require(button.IsVisible && bottom > 0 && bottom < window.ActualHeight - 20, $"The update button should be in view at a height of {height}, its end is at {bottom:0}.");
+        }
+        offer.Invoke(vm, [null]);
+        Require(!vm.HasUpdate, "The card should go away again.");
+        Console.WriteLine("PASS: the update card is visible at every window height.");
+
+        Button Find(Func<Button, bool> match)
+        {
+            var todo = new Stack<DependencyObject>([window]);
+            while (todo.TryPop(out var d))
+            {
+                if (d is Button b && match(b)) return b;
+                for (int i = 0; i < VisualTreeHelper.GetChildrenCount(d); i++) todo.Push(VisualTreeHelper.GetChild(d, i));
+            }
+            throw new InvalidOperationException("Button not found.");
+        }
     }
 
     static async Task CheckHome(MainVM vm)

@@ -865,13 +865,13 @@ public static class S
     /// <summary>Roomier has freed {0} on this PC so far.</summary>
     public static string LifetimeFreed => Loc.Get("LifetimeFreed");
 
-    /// <summary>Roomier {0} is out. Get the new version</summary>
+    /// <summary>Roomier {0} is out</summary>
     public static string UpdateAvailable => Loc.Get("UpdateAvailable");
 
     /// <summary>Tell me when there's a new version</summary>
     public static string CheckForUpdates => Loc.Get("CheckForUpdates");
 
-    /// <summary>When Roomier opens, it asks GitHub for the latest version number. Nothing is downloaded or installed, and nothing about your PC is sent.</summary>
+    /// <summary>When Roomier opens, it asks GitHub for the latest version. Nothing is downloaded until you click Update, and nothing about your PC is sent.</summary>
     public static string CheckForUpdatesHint => Loc.Get("CheckForUpdatesHint");
 
     /// <summary>Deep Clean</summary>
@@ -1431,4 +1431,31 @@ public static class S
 
     /// <summary>Can't restore {0}: there's already something with that name</summary>
     public static string BinOccupied => Loc.Get("BinOccupied");
+
+    /// <summary>Update</summary>
+    public static string UpdateNow => Loc.Get("UpdateNow");
+
+    /// <summary>What's new</summary>
+    public static string UpdateNews => Loc.Get("UpdateNews");
+
+    /// <summary>Update to Roomier {0}?</summary>
+    public static string UpdateConfirm => Loc.Get("UpdateConfirm");
+
+    /// <summary>Roomier downloads {0} from GitHub, checks the file and restarts. Your settings stay.</summary>
+    public static string UpdateConfirmBody => Loc.Get("UpdateConfirmBody");
+
+    /// <summary>Starting the download…</summary>
+    public static string UpdateStarting => Loc.Get("UpdateStarting");
+
+    /// <summary>Downloading: {0}%</summary>
+    public static string UpdateDownloading => Loc.Get("UpdateDownloading");
+
+    /// <summary>Checking the new version…</summary>
+    public static string UpdateChecking => Loc.Get("UpdateChecking");
+
+    /// <summary>Roomier is still working. Update when it's done.</summary>
+    public static string UpdateBusy => Loc.Get("UpdateBusy");
+
+    /// <summary>The update didn't work, so nothing was changed. You can get it from the release page.</summary>
+    public static string UpdateFailed => Loc.Get("UpdateFailed");
 }

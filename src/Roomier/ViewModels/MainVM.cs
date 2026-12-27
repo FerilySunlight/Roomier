@@ -31,6 +31,7 @@ public sealed class MainVM : ObservableObject
         DeepClean = new DeepCleanVM(this);
         FastSearch = new FastSearchVM(this, demo ? new DemoSearch() : new EverythingBackend());
         OpenUpdateCommand = new RelayCommand(() => Shell.Open(UpdateCheck.ReleasesPage));
+        InstallUpdateCommand = new RelayCommand(() => _ = InstallUpdateAsync());
         OpenSearchCommand = new RelayCommand(() => OpenWithoutScan(Tab.Search));
         OpenToolsCommand = new RelayCommand(() => OpenWithoutScan(Tab.Tools));
         _lifetimeFreed = demo ? 84_200_000_000 : new LifetimeStats(LifetimeStats.DefaultPath).Freed;
@@ -53,22 +54,64 @@ public sealed class MainVM : ObservableObject
         Raise(nameof(LifetimeFreedText));
     }
 
-    string? _newVersion;
-    public bool HasUpdate => _newVersion != null;
-    public string UpdateText => Loc.Format("UpdateAvailable", _newVersion ?? "");
+    Release? _newer;
+    bool _updating;
+    public bool HasUpdate => _newer != null;
+    public string UpdateText => Loc.Format("UpdateAvailable", _newer?.Version.ToString(3) ?? "");
+    string _updateProgress = "";
+    /// <summary>What the update is doing right now. Empty when it isn't running.</summary>
+    public string UpdateProgress { get => _updateProgress; private set { if (Set(ref _updateProgress, value)) Raise(nameof(CanUpdate)); } }
+    public bool CanUpdate => UpdateProgress.Length == 0;
     public RelayCommand OpenUpdateCommand { get; }
+    public RelayCommand InstallUpdateCommand { get; }
+
+    static Version CurrentVersion => typeof(MainVM).Assembly.GetName().Version ?? new(0, 0, 0);
 
     /// <summary>One check per launch. Skipped in demo mode, when turned off, and for the Store version.</summary>
     public async Task CheckForUpdatesAsync(bool enabled, bool packaged)
     {
         if (IsDemo || !enabled || packaged) return;
-        var current = typeof(MainVM).Assembly.GetName().Version;
-        if (current is null) return;
-        var newer = await UpdateCheck.NewerVersionAsync(current);
-        if (newer is null) return;
-        _newVersion = newer.ToString(3);
+        Offer(await UpdateCheck.NewerAsync(CurrentVersion));
+    }
+
+    internal void Offer(Release? newer)
+    {
+        _newer = newer;
         Raise(nameof(HasUpdate));
         Raise(nameof(UpdateText));
+    }
+
+    async Task InstallUpdateAsync()
+    {
+        if (_newer is not { } release || _updating) return;
+        // A developer's build, or a release without a checksum: only the page can help.
+        if (!release.CanInstall || UpdateInstaller.ReplaceableExe() is not { } exe) { Shell.Open(UpdateCheck.ReleasesPage); return; }
+        if (_busy || Tools.Tools.Any(t => t.IsBusy) || SpaceMap.IsScanning) { ShowToast(S.UpdateBusy); return; }
+        if (!await ConfirmAsync(Loc.Format("UpdateConfirm", release.Version.ToString(3)), Loc.Format("UpdateConfirmBody", Format.Bytes(release.Size)), S.UpdateNow)) return;
+        if (_busy || _updating) return;
+
+        // Nothing may be cleaning up when Roomier restarts.
+        _updating = _busy = true;
+        UpdateProgress = S.UpdateStarting;
+        try
+        {
+            using var http = UpdateCheck.Client(CurrentVersion);
+            var progress = new Progress<double>(p => { if (_updating) UpdateProgress = p < 1 ? Loc.Format("UpdateDownloading", $"{p * 100:0}") : S.UpdateChecking; });
+            await Task.Run(() => UpdateInstaller.InstallAsync(release, exe, http, progress));
+            UpdateInstaller.UpdateInstalledVersion(exe, release.Version);
+            UpdateInstaller.Restart(exe);
+            Application.Current.Shutdown();
+        }
+        catch (Exception ex)
+        {
+            CrashLog.Write(ex, "update");
+            ShowToast(S.UpdateFailed);
+        }
+        finally
+        {
+            _updating = _busy = false;
+            UpdateProgress = "";
+        }
     }
 
     public bool IsDemo { get; }

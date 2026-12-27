@@ -2,6 +2,12 @@
 
 Roomier is an unofficial fork of [Roomy](https://github.com/krezio/roomy) by krezio. Everything up to 0.1.9 is Roomy's own changelog.
 
+## 1.1.0
+
+- **Update with one click.** When a new version is out, the home screen offers *Update*. Roomier downloads it from GitHub, checks its size and checksum, tries that it starts, and only then replaces itself and restarts. If anything is off, the old version stays. Nothing is downloaded before you click.
+- **The home screen scrolls in small windows** instead of being cut off at the bottom.
+- Coming from 1.0.0? That version can't update itself yet, so download this one by hand once.
+
 ## 1.0.0
 
 - **Roomier.** New name and icon. Settings, the all-time total and scan history are copied from Roomy on the first start; both apps can be installed side by side.

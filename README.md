@@ -26,7 +26,7 @@
 - **Your folders and Windows are blocked.** Windows, and Documents, Pictures, Downloads or Program Files as a whole, can't be removed.
 - **Recycle Bin or for good?** Files from the map, search, big files, duplicates and Downloads go to the Recycle Bin. Caches and logs are deleted permanently.
 - **Links are never followed,** and files in use are skipped.
-- **No telemetry.** The only request goes to GitHub when Roomier opens, to ask for the latest version number. Turn it off in Settings.
+- **No telemetry.** The only request goes to GitHub when Roomier opens, to ask for the latest version. Updates are downloaded only when you click *Update*, and checked against GitHub's checksum. Turn the check off in Settings.
 - **Admin rights only where needed,** and Windows asks each time.
 
 ## Install

@@ -181,7 +181,22 @@
 
                 <!-- ============ HOME ============ -->
                 <Grid x:Name="HomeView">
-                    <StackPanel MaxWidth="780" Margin="48,0,48,44" VerticalAlignment="Center">
+                    <ScrollViewer VerticalScrollBarVisibility="Auto" HorizontalScrollBarVisibility="Disabled">
+                    <StackPanel MaxWidth="780" Margin="48,8,48,28" VerticalAlignment="Center">
+                        <Border Style="{StaticResource Card}" CornerRadius="14" Padding="18,10,10,10" Margin="0,0,0,18" HorizontalAlignment="Left"
+                                Visibility="{Binding HasUpdate, Converter={StaticResource VisIf}}">
+                            <StackPanel Orientation="Horizontal">
+                                <TextBlock Text="{Binding UpdateText}" FontSize="13.5" FontWeight="SemiBold" VerticalAlignment="Center" Margin="0,0,16,0" />
+                                <StackPanel Orientation="Horizontal" Visibility="{Binding CanUpdate, Converter={StaticResource VisIf}}">
+                                    <Button Style="{StaticResource PrimaryButton}" Padding="16,8" FontSize="13" Content="{x:Static loc:S.UpdateNow}" Command="{Binding InstallUpdateCommand}" />
+                                    <Button Style="{StaticResource SecondaryButton}" Padding="14,7" FontSize="13" Margin="8,0,0,0" Content="{x:Static loc:S.UpdateNews}" Command="{Binding OpenUpdateCommand}" />
+                                </StackPanel>
+                                <StackPanel Orientation="Horizontal" Height="34" Margin="0,0,8,0" Visibility="{Binding CanUpdate, Converter={StaticResource VisIfNot}}">
+                                    <c:Spinner Width="16" Height="16" Thickness="2" />
+                                    <TextBlock Text="{Binding UpdateProgress}" FontSize="13" Foreground="{StaticResource MutedBrush}" VerticalAlignment="Center" Margin="10,0,0,0" />
+                                </StackPanel>
+                            </StackPanel>
+                        </Border>
                         <TextBlock Text="{x:Static loc:S.HeroTitle}" FontSize="44" FontWeight="Bold"
                                    FontFamily="{StaticResource DisplayFont}" />
                         <TextBlock Margin="0,10,0,30" FontSize="16.5" Foreground="{StaticResource MutedBrush}" TextWrapping="Wrap"
@@ -264,10 +279,8 @@
                                    Foreground="{StaticResource FaintBrush}" FontSize="13" Margin="0,14,0,0" TextWrapping="Wrap" />
                         <TextBlock Text="{Binding LifetimeFreedText}" Foreground="{StaticResource FaintBrush}" FontSize="13" Margin="0,22,0,0"
                                    Visibility="{Binding HasLifetimeFreed, Converter={StaticResource VisIf}}" />
-                        <TextBlock FontSize="13" Margin="0,8,0,0" Visibility="{Binding HasUpdate, Converter={StaticResource VisIf}}">
-                            <Hyperlink Command="{Binding OpenUpdateCommand}" Foreground="{StaticResource AccentBrush}"><Run Text="{Binding UpdateText, Mode=OneWay}" /></Hyperlink>
-                        </TextBlock>
                     </StackPanel>
+                    </ScrollViewer>
                 </Grid>
 
                 <!-- ============ SCANNING ============ -->

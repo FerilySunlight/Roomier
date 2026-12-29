@@ -11,11 +11,11 @@
     <AssemblyName>Roomier</AssemblyName>
     <Version>1.1.0</Version>
     <Product>Roomier</Product>
-    <Company>GrazySmash</Company>
-    <Authors>GrazySmash, krezio</Authors>
+    <Company>Ferily</Company>
+    <Authors>Ferily, krezio</Authors>
     <Description>Find out what's filling up your PC and free up space safely.</Description>
-    <Copyright>© 2026 krezio (Roomy), GrazySmash (Roomier)</Copyright>
-    <RepositoryUrl>https://github.com/GrazySmash/Roomier</RepositoryUrl>
+    <Copyright>© 2026 krezio (Roomy), Ferily (Roomier)</Copyright>
+    <RepositoryUrl>https://github.com/FerilySunlight/Roomier</RepositoryUrl>
     <ApplicationManifest>app.manifest</ApplicationManifest>
     <SatelliteResourceLanguages>en;ru;zh-Hans;vi;pt-BR</SatelliteResourceLanguages>
     <!-- WPF owns DPI awareness; Windows Forms is only used for the tray icon. -->

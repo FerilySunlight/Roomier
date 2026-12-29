@@ -7,9 +7,9 @@
 AppId={{3C6E3A2D-F208-4E0D-B281-6B8DE69B8587}
 AppName=Roomier
 AppVersion={#AppVersion}
-AppPublisher=GrazySmash
-AppPublisherURL=https://github.com/GrazySmash/Roomier
-AppSupportURL=https://github.com/GrazySmash/Roomier/issues
+AppPublisher=Ferily
+AppPublisherURL=https://github.com/FerilySunlight/Roomier
+AppSupportURL=https://github.com/FerilySunlight/Roomier/issues
 DefaultDirName={localappdata}\Programs\Roomier
 DefaultGroupName=Roomier
 DisableProgramGroupPage=yes

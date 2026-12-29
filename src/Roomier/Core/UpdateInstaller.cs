@@ -132,7 +132,7 @@ public static class UpdateInstaller
             foreach (var name in root?.GetSubKeyNames() ?? [])
             {
                 using var key = root!.OpenSubKey(name);
-                if (key?.GetValue("InstallLocation") is not string folder || folder.Length == 0 || key.GetValue("Publisher") as string != "GrazySmash" ||
+                if (key?.GetValue("InstallLocation") is not string folder || folder.Length == 0 || key.GetValue("Publisher") as string is not ("Ferily" or "GrazySmash") ||
                     !string.Equals(folder.TrimEnd('\\'), Path.GetDirectoryName(exe), StringComparison.OrdinalIgnoreCase)) continue;
                 using var write = root.OpenSubKey(name, writable: true);
                 write?.SetValue("DisplayVersion", version.ToString(3));

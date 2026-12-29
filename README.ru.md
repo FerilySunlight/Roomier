@@ -27,10 +27,10 @@
 
 ## Установка
 
-Скачайте программу в [Releases](https://github.com/GrazySmash/Roomier/releases) или соберите сами (команды — в [английском README](README.md#install)). Нужна 64-битная Windows 10 версии 2004 и новее или Windows 11. Файлы не подписаны, поэтому SmartScreen может предупредить о неизвестном издателе.
+Скачайте программу в [Releases](https://github.com/FerilySunlight/Roomier/releases) или соберите сами (команды — в [английском README](README.md#install)). Нужна 64-битная Windows 10 версии 2004 и новее или Windows 11. Файлы не подписаны, поэтому SmartScreen может предупредить о неизвестном издателе.
 
 Настройки и история из Roomy копируются при первом запуске, сама Roomy продолжает работать рядом.
 
 ## Лицензия
 
-[MIT](LICENSE) © 2026 krezio (Roomy), GrazySmash (Roomier). Спасибо krezio и всем [участникам Roomy](https://github.com/krezio/roomy/graphs/contributors). Библиотеки: [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md).
+[MIT](LICENSE) © 2026 krezio (Roomy), Ferily (Roomier). Спасибо krezio и всем [участникам Roomy](https://github.com/krezio/roomy/graphs/contributors). Библиотеки: [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md).

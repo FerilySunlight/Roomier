@@ -16,9 +16,9 @@ public sealed record Release(Version Version, string? Url, long Size, string? Sh
 /// </summary>
 public static class UpdateCheck
 {
-    public const string ReleasesPage = "https://github.com/GrazySmash/Roomier/releases/latest";
-    const string Api = "https://api.github.com/repos/GrazySmash/Roomier/releases/latest";
-    const string Downloads = "https://github.com/GrazySmash/Roomier/releases/download/";
+    public const string ReleasesPage = "https://github.com/FerilySunlight/Roomier/releases/latest";
+    const string Api = "https://api.github.com/repos/FerilySunlight/Roomier/releases/latest";
+    const string Downloads = "https://github.com/FerilySunlight/Roomier/releases/download/";
     const string Asset = "Roomier-portable.exe";
     const long MaxSize = 500L << 20;
 

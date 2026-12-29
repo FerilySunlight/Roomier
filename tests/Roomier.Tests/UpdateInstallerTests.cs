@@ -23,7 +23,7 @@ public sealed class UpdateInstallerTests : IDisposable
             Task.FromResult(new HttpResponseMessage(code) { Content = new ByteArrayContent(body) });
     }
 
-    const string Url = "https://github.com/GrazySmash/Roomier/releases/download/v1.2.3/Roomier-portable.exe";
+    const string Url = "https://github.com/FerilySunlight/Roomier/releases/download/v1.2.3/Roomier-portable.exe";
     static readonly byte[] Body = Enumerable.Range(0, 300_000).Select(i => (byte)(i * 7)).ToArray();
     static string Sha(byte[] b) => Convert.ToHexStringLower(SHA256.HashData(b));
     static Release For(byte[] b, string? sha = null, long? size = null) => new(new(1, 2, 3), Url, size ?? b.Length, sha ?? Sha(b));
@@ -51,7 +51,7 @@ public sealed class UpdateInstallerTests : IDisposable
                  {
                      Json(), Json(digest: "md5:123"), Json(digest: "sha256:" + new string('z', 64)), Json(digest: Digest, size: "0"), Json(digest: Digest, size: "99999999999"),
                      Json(digest: Digest, name: "other.exe"), Json("https://github.com/somebody/else/releases/download/v1/Roomier-portable.exe", Digest),
-                     Json("http://github.com/GrazySmash/Roomier/releases/download/v1.2.3/Roomier-portable.exe", Digest), """{"tag_name":"v1.2.3"}""",
+                     Json("http://github.com/FerilySunlight/Roomier/releases/download/v1.2.3/Roomier-portable.exe", Digest), """{"tag_name":"v1.2.3"}""",
                  })
             Assert.False(Assert.IsType<Release>(UpdateCheck.Parse(json)).CanInstall, json);
         Assert.Null(UpdateCheck.Parse("""{"message":"Not Found"}"""));

@@ -80,7 +80,7 @@ public static class CrashLog
             e = e.InnerException;
         var what = e is null ? "" : $"{e.GetType().Name}: {e.Message}";
         return $"{intro}\n\n{what}\n\nDetails were saved to:\n{FilePath}\n\n" +
-               "Please open an issue at github.com/GrazySmash/Roomier/issues and attach that file. It stays on your PC unless you share it.";
+               "Please open an issue at github.com/FerilySunlight/Roomier/issues and attach that file. It stays on your PC unless you share it.";
     }
 
     [DllImport("user32.dll", CharSet = CharSet.Unicode)]

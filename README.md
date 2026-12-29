@@ -31,7 +31,7 @@
 
 ## Install
 
-Download it from [Releases](https://github.com/GrazySmash/Roomier/releases), or build it yourself. Windows 10 version 2004 or later, or Windows 11, 64-bit. The files aren't signed, so SmartScreen may warn about an unknown publisher.
+Download it from [Releases](https://github.com/FerilySunlight/Roomier/releases), or build it yourself. Windows 10 version 2004 or later, or Windows 11, 64-bit. The files aren't signed, so SmartScreen may warn about an unknown publisher.
 
 ```powershell
 dotnet run --project src/Roomier                 # needs the .NET 10 SDK
@@ -49,4 +49,4 @@ Coming from Roomy? Your settings and history are copied on the first start, and 
 
 ## License
 
-[MIT](LICENSE) © 2026 krezio (Roomy) and GrazySmash (Roomier). Thanks to krezio and everyone who [contributed to Roomy](https://github.com/krezio/roomy/graphs/contributors). Libraries: [third-party notices](THIRD-PARTY-NOTICES.md).
+[MIT](LICENSE) © 2026 krezio (Roomy) and Ferily (Roomier). Thanks to krezio and everyone who [contributed to Roomy](https://github.com/krezio/roomy/graphs/contributors). Libraries: [third-party notices](THIRD-PARTY-NOTICES.md).

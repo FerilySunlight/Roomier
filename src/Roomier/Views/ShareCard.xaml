@@ -50,7 +50,7 @@
             </Grid>
 
             <Grid Grid.Row="2">
-                <TextBlock Text="github.com/GrazySmash/Roomier" FontSize="26" FontWeight="SemiBold" Foreground="{StaticResource TextBrush}" />
+                <TextBlock Text="github.com/FerilySunlight/Roomier" FontSize="26" FontWeight="SemiBold" Foreground="{StaticResource TextBrush}" />
                 <TextBlock Text="{x:Static loc:S.ShareTagline}" FontSize="24" Foreground="{StaticResource MutedBrush}" HorizontalAlignment="Right" />
             </Grid>
         </Grid>
